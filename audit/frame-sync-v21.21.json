@@ -1,0 +1,802 @@
+{
+  "reference": "0df8cf37628a9485a0fc4272dd8c49d1c31a60e7",
+  "source_mouse": "26f150f4f90ea438f4d10b59300926ddaa838fe9cee7cdc9d01437df00e8f26a",
+  "controller": "90b0eef9a8e103069ff2cdac6abc37adb3abc6f8cdb97bac29269566e30997e5",
+  "controls_pass": true,
+  "scope": "Offline virtual oscillator only. No sensor write, hardware timing or observed V6S oscillator. No USB or RF. Nominal FPS are separate hypotheses.",
+  "design": "18,12,8 us target margins. Average FPS unchanged by the reference grid. First MOTION edge captured on a 16 MHz clock. A correction takes effect after the already scheduled frame. A null/invalid observation resets the estimator.",
+  "conditions": "4 starting phases x {-3000,0,+3000} ppm of period error. +/-2 us bounded read jitter, independently replayed. Per trial, 120 acquisition + 360 steady reads. Actuator quantum is hypothetical, in ns per frame. Off-pattern counts refer to an anchored rational grid, not packet loss.",
+  "sensor_1100dpi": [
+    {
+      "hz": 1000,
+      "competitive": 0,
+      "flag_20k": 0,
+      "cache": 14,
+      "writes": {
+        "06:53": "03",
+        "06:62": "01",
+        "07:42": "28"
+      }
+    },
+    {
+      "hz": 1000,
+      "competitive": 0,
+      "flag_20k": 1,
+      "cache": 12,
+      "writes": {
+        "06:53": "01",
+        "06:62": "01",
+        "07:42": "25"
+      }
+    },
+    {
+      "hz": 1000,
+      "competitive": 1,
+      "flag_20k": 0,
+      "cache": 10,
+      "writes": {
+        "06:53": "03",
+        "06:62": "02",
+        "07:42": "14"
+      }
+    },
+    {
+      "hz": 1000,
+      "competitive": 1,
+      "flag_20k": 1,
+      "cache": 12,
+      "writes": {
+        "06:53": "01",
+        "06:62": "01",
+        "07:42": "25"
+      }
+    },
+    {
+      "hz": 2000,
+      "competitive": 0,
+      "flag_20k": 0,
+      "cache": 4,
+      "writes": {
+        "06:53": "03",
+        "06:62": "01",
+        "07:42": "28"
+      }
+    },
+    {
+      "hz": 2000,
+      "competitive": 0,
+      "flag_20k": 1,
+      "cache": 12,
+      "writes": {
+        "06:53": "01",
+        "06:62": "01",
+        "07:42": "25"
+      }
+    },
+    {
+      "hz": 2000,
+      "competitive": 1,
+      "flag_20k": 0,
+      "cache": 10,
+      "writes": {
+        "06:53": "03",
+        "06:62": "02",
+        "07:42": "14"
+      }
+    },
+    {
+      "hz": 2000,
+      "competitive": 1,
+      "flag_20k": 1,
+      "cache": 12,
+      "writes": {
+        "06:53": "01",
+        "06:62": "01",
+        "07:42": "25"
+      }
+    }
+  ],
+  "results": [
+    {
+      "fps": "13000",
+      "hz": 1000,
+      "ratio": "13",
+      "ages_at_18us": [
+        18.0
+      ],
+      "mean_at_18us": 18.0,
+      "counts_at_18us": [
+        13
+      ],
+      "free": {
+        "reads": 4320,
+        "frame_age_us": {
+          "mean": 38.9356,
+          "p50": 38.4434,
+          "p99": 75.6526,
+          "maximum": 77.0709
+        },
+        "counts": [
+          12,
+          13,
+          14
+        ],
+        "off_pattern": 116,
+        "off_pattern_pct": 2.685,
+        "initial_off_pattern": 37,
+        "initial_reads": 1440,
+        "worst_case_off_pattern": 16,
+        "nonzero_trim": 0
+      },
+      "controls": {
+        "margin18_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 17.9305,
+            "p50": 17.9392,
+            "p99": 22.966,
+            "maximum": 25.404
+          },
+          "counts": [
+            13
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 3,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1626
+        },
+        "margin18_step1250": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 17.9098,
+            "p50": 18.3317,
+            "p99": 30.0054,
+            "maximum": 31.954
+          },
+          "counts": [
+            13
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 5,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 846
+        },
+        "margin12_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 11.9349,
+            "p50": 11.848,
+            "p99": 17.35,
+            "maximum": 20.3266
+          },
+          "counts": [
+            13
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 13,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1639
+        },
+        "margin8_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 7.9285,
+            "p50": 7.976,
+            "p99": 12.5855,
+            "maximum": 13.8846
+          },
+          "counts": [
+            13
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 22,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1608
+        }
+      },
+      "no_actuation_matches_free": true,
+      "after_missing_17_edges_us": {
+        "mean": 14.8216,
+        "p50": 13.198,
+        "p99": 43.778,
+        "maximum": 43.778
+      }
+    },
+    {
+      "fps": "13000",
+      "hz": 2000,
+      "ratio": "13/2",
+      "ages_at_18us": [
+        18.0,
+        56.4615
+      ],
+      "mean_at_18us": 37.2308,
+      "counts_at_18us": [
+        6,
+        7
+      ],
+      "free": {
+        "reads": 4320,
+        "frame_age_us": {
+          "mean": 38.8526,
+          "p50": 38.5968,
+          "p99": 75.6032,
+          "maximum": 77.136
+        },
+        "counts": [
+          6,
+          7
+        ],
+        "off_pattern": 2154,
+        "off_pattern_pct": 49.861,
+        "initial_off_pattern": 715,
+        "initial_reads": 1440,
+        "worst_case_off_pattern": 360,
+        "nonzero_trim": 0
+      },
+      "controls": {
+        "margin18_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 37.168,
+            "p50": 22.8846,
+            "p99": 59.5162,
+            "maximum": 61.0262
+          },
+          "counts": [
+            6,
+            7
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 29,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1583
+        },
+        "margin18_step1250": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 37.1727,
+            "p50": 25.9926,
+            "p99": 62.0425,
+            "maximum": 65.3235
+          },
+          "counts": [
+            6,
+            7
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 15,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 866
+        },
+        "margin12_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 31.1602,
+            "p50": 16.448,
+            "p99": 53.2352,
+            "maximum": 54.7146
+          },
+          "counts": [
+            6,
+            7
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 38,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1570
+        },
+        "margin8_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 27.1564,
+            "p50": 12.5394,
+            "p99": 49.5537,
+            "maximum": 51.3669
+          },
+          "counts": [
+            6,
+            7
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 40,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1536
+        }
+      },
+      "no_actuation_matches_free": true,
+      "after_missing_17_edges_us": {
+        "mean": 40.0332,
+        "p50": 37.5671,
+        "p99": 76.294,
+        "maximum": 76.294
+      }
+    },
+    {
+      "fps": "40000/3",
+      "hz": 1000,
+      "ratio": "40/3",
+      "ages_at_18us": [
+        18.0,
+        43.0,
+        68.0
+      ],
+      "mean_at_18us": 43.0,
+      "counts_at_18us": [
+        13,
+        13,
+        14
+      ],
+      "free": {
+        "reads": 4320,
+        "frame_age_us": {
+          "mean": 36.0958,
+          "p50": 34.7052,
+          "p99": 74.1528,
+          "maximum": 75.2083
+        },
+        "counts": [
+          13,
+          14
+        ],
+        "off_pattern": 1992,
+        "off_pattern_pct": 46.111,
+        "initial_off_pattern": 670,
+        "initial_reads": 1440,
+        "worst_case_off_pattern": 240,
+        "nonzero_trim": 0
+      },
+      "controls": {
+        "margin18_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 42.9235,
+            "p50": 43.1063,
+            "p99": 71.8822,
+            "maximum": 73.944
+          },
+          "counts": [
+            13,
+            14
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 33,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1467
+        },
+        "margin18_step1250": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 41.2685,
+            "p50": 42.95,
+            "p99": 73.7653,
+            "maximum": 74.9318
+          },
+          "counts": [
+            13,
+            14
+          ],
+          "off_pattern": 194,
+          "off_pattern_pct": 4.491,
+          "initial_off_pattern": 129,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 30,
+          "nonzero_trim": 613
+        },
+        "margin12_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 36.9271,
+            "p50": 37.1048,
+            "p99": 66.56,
+            "maximum": 68.076
+          },
+          "counts": [
+            13,
+            14
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 21,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1639
+        },
+        "margin8_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 32.9415,
+            "p50": 33.1868,
+            "p99": 62.2343,
+            "maximum": 74.784
+          },
+          "counts": [
+            13,
+            14
+          ],
+          "off_pattern": 2,
+          "off_pattern_pct": 0.046,
+          "initial_off_pattern": 28,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 2,
+          "nonzero_trim": 1480
+        }
+      },
+      "no_actuation_matches_free": true,
+      "after_missing_17_edges_us": {
+        "mean": 37.7728,
+        "p50": 37.9833,
+        "p99": 67.5933,
+        "maximum": 67.5933
+      }
+    },
+    {
+      "fps": "40000/3",
+      "hz": 2000,
+      "ratio": "20/3",
+      "ages_at_18us": [
+        18.0,
+        68.0,
+        43.0
+      ],
+      "mean_at_18us": 43.0,
+      "counts_at_18us": [
+        6,
+        7,
+        7
+      ],
+      "free": {
+        "reads": 4320,
+        "frame_age_us": {
+          "mean": 36.2534,
+          "p50": 34.8533,
+          "p99": 74.0607,
+          "maximum": 75.2198
+        },
+        "counts": [
+          6,
+          7
+        ],
+        "off_pattern": 1997,
+        "off_pattern_pct": 46.227,
+        "initial_off_pattern": 660,
+        "initial_reads": 1440,
+        "worst_case_off_pattern": 240,
+        "nonzero_trim": 0
+      },
+      "controls": {
+        "margin18_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 42.9303,
+            "p50": 42.8068,
+            "p99": 70.794,
+            "maximum": 72.46
+          },
+          "counts": [
+            6,
+            7
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 41,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1607
+        },
+        "margin18_step1250": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 42.8535,
+            "p50": 42.7948,
+            "p99": 73.0397,
+            "maximum": 74.756
+          },
+          "counts": [
+            6,
+            7
+          ],
+          "off_pattern": 10,
+          "off_pattern_pct": 0.231,
+          "initial_off_pattern": 29,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 6,
+          "nonzero_trim": 772
+        },
+        "margin12_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 36.9308,
+            "p50": 36.6608,
+            "p99": 64.6603,
+            "maximum": 66.832
+          },
+          "counts": [
+            6,
+            7
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 30,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1512
+        },
+        "margin8_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 32.9229,
+            "p50": 32.7107,
+            "p99": 60.8578,
+            "maximum": 62.746
+          },
+          "counts": [
+            6,
+            7
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 30,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1608
+        }
+      },
+      "no_actuation_matches_free": true,
+      "after_missing_17_edges_us": {
+        "mean": 42.5775,
+        "p50": 43.6343,
+        "p99": 73.2813,
+        "maximum": 73.2813
+      }
+    },
+    {
+      "fps": "20000",
+      "hz": 1000,
+      "ratio": "20",
+      "ages_at_18us": [
+        18.0
+      ],
+      "mean_at_18us": 18.0,
+      "counts_at_18us": [
+        20
+      ],
+      "free": {
+        "reads": 4320,
+        "frame_age_us": {
+          "mean": 25.4163,
+          "p50": 25.1135,
+          "p99": 49.4285,
+          "maximum": 50.1345
+        },
+        "counts": [
+          19,
+          20,
+          21
+        ],
+        "off_pattern": 171,
+        "off_pattern_pct": 3.958,
+        "initial_off_pattern": 60,
+        "initial_reads": 1440,
+        "worst_case_off_pattern": 22,
+        "nonzero_trim": 0
+      },
+      "controls": {
+        "margin18_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 17.9236,
+            "p50": 17.8295,
+            "p99": 25.612,
+            "maximum": 28.904
+          },
+          "counts": [
+            20
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 7,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1131
+        },
+        "margin18_step1250": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 20.2382,
+            "p50": 20.0175,
+            "p99": 41.436,
+            "maximum": 48.704
+          },
+          "counts": [
+            19,
+            20,
+            21
+          ],
+          "off_pattern": 46,
+          "off_pattern_pct": 1.065,
+          "initial_off_pattern": 78,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 17,
+          "nonzero_trim": 498
+        },
+        "margin12_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 11.9638,
+            "p50": 12.1575,
+            "p99": 19.466,
+            "maximum": 21.5
+          },
+          "counts": [
+            20
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 22,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1174
+        },
+        "margin8_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 7.918,
+            "p50": 7.6155,
+            "p99": 15.824,
+            "maximum": 49.624
+          },
+          "counts": [
+            19,
+            20,
+            21
+          ],
+          "off_pattern": 2,
+          "off_pattern_pct": 0.046,
+          "initial_off_pattern": 51,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 2,
+          "nonzero_trim": 1209
+        }
+      },
+      "no_actuation_matches_free": true,
+      "after_missing_17_edges_us": {
+        "mean": 12.9664,
+        "p50": 13.1395,
+        "p99": 20.2775,
+        "maximum": 20.2775
+      }
+    },
+    {
+      "fps": "20000",
+      "hz": 2000,
+      "ratio": "10",
+      "ages_at_18us": [
+        18.0
+      ],
+      "mean_at_18us": 18.0,
+      "counts_at_18us": [
+        10
+      ],
+      "free": {
+        "reads": 4320,
+        "frame_age_us": {
+          "mean": 25.2559,
+          "p50": 24.9315,
+          "p99": 49.2315,
+          "maximum": 50.0625
+        },
+        "counts": [
+          9,
+          10,
+          11
+        ],
+        "off_pattern": 107,
+        "off_pattern_pct": 2.477,
+        "initial_off_pattern": 32,
+        "initial_reads": 1440,
+        "worst_case_off_pattern": 15,
+        "nonzero_trim": 0
+      },
+      "controls": {
+        "margin18_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 17.9282,
+            "p50": 17.9965,
+            "p99": 21.9145,
+            "maximum": 23.964
+          },
+          "counts": [
+            10
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 3,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1167
+        },
+        "margin18_step1250": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 17.9195,
+            "p50": 18.1645,
+            "p99": 26.3835,
+            "maximum": 30.278
+          },
+          "counts": [
+            10
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 3,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 622
+        },
+        "margin12_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 11.9261,
+            "p50": 11.9235,
+            "p99": 16.0065,
+            "maximum": 16.5
+          },
+          "counts": [
+            10
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 3,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1142
+        },
+        "margin8_step500": {
+          "reads": 4320,
+          "frame_age_us": {
+            "mean": 7.9302,
+            "p50": 7.9855,
+            "p99": 11.9885,
+            "maximum": 13.904
+          },
+          "counts": [
+            10
+          ],
+          "off_pattern": 0,
+          "off_pattern_pct": 0.0,
+          "initial_off_pattern": 9,
+          "initial_reads": 1440,
+          "worst_case_off_pattern": 0,
+          "nonzero_trim": 1174
+        }
+      },
+      "no_actuation_matches_free": true,
+      "after_missing_17_edges_us": {
+        "mean": 16.357,
+        "p50": 15.3195,
+        "p99": 46.6975,
+        "maximum": 46.6975
+      }
+    }
+  ]
+}

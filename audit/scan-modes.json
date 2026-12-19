@@ -1,0 +1,2467 @@
+{
+  "mouse_nordic": "26f150f4f90ea438f4d10b59300926ddaa838fe9cee7cdc9d01437df00e8f26a",
+  "mode": "synthetic wireless profile, slot 1",
+  "scope": "Calls to write routine for the selected preset, common tail excluded. No physical FPS or SPI measurements.",
+  "scenarios": 140,
+  "distinct_on_off": 132,
+  "toggle_2000hz_1100dpi": [
+    {
+      "competitive": 0,
+      "sample": 0,
+      "selected": 4,
+      "calls": 136,
+      "delayed_calls": 0
+    },
+    {
+      "competitive": 1,
+      "sample": 0,
+      "selected": 10,
+      "calls": 140,
+      "delayed_calls": 0
+    },
+    {
+      "competitive": 1,
+      "sample": 1,
+      "selected": 12,
+      "calls": 136,
+      "delayed_calls": 0
+    },
+    {
+      "competitive": 1,
+      "sample": 1,
+      "selected": 12,
+      "calls": 0,
+      "delayed_calls": 0
+    },
+    {
+      "competitive": 1,
+      "sample": 0,
+      "selected": 10,
+      "calls": 140,
+      "delayed_calls": 0
+    }
+  ],
+  "performance_2000hz_1100dpi": [
+    {
+      "performance": 1,
+      "sample": 0,
+      "cache_id": 10,
+      "delayed_calls": 140
+    },
+    {
+      "performance": 0,
+      "sample": 0,
+      "cache_id": 4,
+      "delayed_calls": 136
+    },
+    {
+      "performance": 1,
+      "sample": 1,
+      "cache_id": 12,
+      "delayed_calls": 0
+    },
+    {
+      "performance": 0,
+      "sample": 1,
+      "cache_id": 12,
+      "delayed_calls": 0
+    }
+  ],
+  "trace_digests": {
+    "755c11514800": "755c11514800b673dc12bad83f9a04c3b27aaddb0067ce605f7ddd0d46d310ee",
+    "a7b86d07589a": "a7b86d07589ab21ebdb11b50603734793ebfe8fbb9ee6d99118a85f4d2948a25",
+    "c1f8ab3f7e50": "c1f8ab3f7e506277d289fb465c57a1f974435a6a9c021cc7ab25ded998883c0f",
+    "d1dc30c7039e": "d1dc30c7039e386f6ef4b8117f6f61e7caaa7557707ad60a96f03d976e2102ee",
+    "2c15c4d0a7d5": "2c15c4d0a7d5c27c50f265557f49fbb18d247aecad56f6bece2758513385e7b5",
+    "b91fe4db196e": "b91fe4db196e8835b6ed5c6f56d70aa6f73131c2e00a9ae14c0aef7e89462af8",
+    "f4d6118cd79b": "f4d6118cd79b15fb9020d682676a52cfd706a2cec42ffe568bbd10db01c0028c",
+    "45848d2e7766": "45848d2e77660d35905d5486c738f35265a2e85dc974ffbbb68359f1f51903ac",
+    "4deff16653f5": "4deff16653f595c7e72da6c9cae1ee75a305a2a5c76ae6307842a710c69fcd2d",
+    "1e28e65bf4f5": "1e28e65bf4f5c996690df2494f1818213792b4744ac003800483fd9ba600cdcb",
+    "1129a240b6a6": "1129a240b6a66ec350747288ba2753040ef47e37568b4575fca41bb71e1a1730",
+    "b0cff7062d11": "b0cff7062d11f15206ea912e46829fa058c54525efd0e3ad832678e2c000a89c",
+    "c44a67c8320a": "c44a67c8320ad2f61d9adb1d22fb27548e92bddeeaa5c4028d44da175db7ed0b"
+  },
+  "cases": [
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 125,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 125,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 125,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 125,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 125,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 125,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 125,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 125,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 125,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 125,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": false
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 250,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 250,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 250,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 250,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 250,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 250,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 250,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 250,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 250,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 250,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": false
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 500,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 500,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 500,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 500,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 500,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 500,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 500,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 500,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 500,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 500,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": false
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 1000,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 1000,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 1000,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 1000,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 1000,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 1000,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 1000,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 1000,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 1000,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 14,
+        "write_calls": 139,
+        "sequence": "755c11514800"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 1000,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": false
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 2000,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 4,
+        "write_calls": 136,
+        "sequence": "2c15c4d0a7d5"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 2000,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 2000,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 4,
+        "write_calls": 136,
+        "sequence": "2c15c4d0a7d5"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 2000,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 2000,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 5,
+        "write_calls": 136,
+        "sequence": "b91fe4db196e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 2000,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 2000,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 5,
+        "write_calls": 136,
+        "sequence": "b91fe4db196e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 2000,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 2000,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 6,
+        "write_calls": 136,
+        "sequence": "f4d6118cd79b"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 2000,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": false
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 4000,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 7,
+        "write_calls": 136,
+        "sequence": "45848d2e7766"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 4000,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 4000,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 7,
+        "write_calls": 136,
+        "sequence": "45848d2e7766"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 4000,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 4000,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 8,
+        "write_calls": 136,
+        "sequence": "4deff16653f5"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 4000,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 4000,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 8,
+        "write_calls": 136,
+        "sequence": "4deff16653f5"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 4000,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 4000,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 9,
+        "write_calls": 136,
+        "sequence": "1e28e65bf4f5"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 4000,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": false
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 8000,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 8000,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 8000,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 8000,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 10,
+        "write_calls": 140,
+        "sequence": "c1f8ab3f7e50"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 8000,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 8000,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 8000,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 8000,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 11,
+        "write_calls": 136,
+        "sequence": "d1dc30c7039e"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 8000,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": false
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 8000,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "on": {
+        "cache_id": 12,
+        "write_calls": 136,
+        "sequence": "a7b86d07589a"
+      },
+      "different": false
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 125,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 125,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 125,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 125,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 125,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 125,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 125,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 125,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 125,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 125,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 250,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 250,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 250,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 250,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 250,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 250,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 250,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 250,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 250,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 250,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 500,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 500,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 500,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 500,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 500,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 500,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 500,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 500,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 500,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 500,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 1000,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 1000,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 1000,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 1000,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 1000,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 1000,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 1000,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 1000,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 1000,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 1000,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 0,
+        "write_calls": 100,
+        "sequence": "1129a240b6a6"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 2000,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 2000,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 2000,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 2000,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 2000,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 2000,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 2000,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 2000,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 2000,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 2000,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 4000,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 4000,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 4000,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 4000,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 4000,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 4000,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 4000,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 4000,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 4000,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 4000,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 8000,
+      "dpi": 1100,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 8000,
+      "dpi": 1100,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 8000,
+      "dpi": 4000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 8000,
+      "dpi": 4000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 8000,
+      "dpi": 4001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 8000,
+      "dpi": 4001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 8000,
+      "dpi": 10000,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 8000,
+      "dpi": 10000,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 8000,
+      "dpi": 10001,
+      "competitive": 0,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 8000,
+      "dpi": 10001,
+      "competitive": 1,
+      "off": {
+        "cache_id": 2,
+        "write_calls": 95,
+        "sequence": "c44a67c8320a"
+      },
+      "on": {
+        "cache_id": 3,
+        "write_calls": 95,
+        "sequence": "b0cff7062d11"
+      },
+      "different": true
+    }
+  ]
+}

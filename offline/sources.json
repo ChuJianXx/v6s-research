@@ -1,0 +1,359 @@
+{
+  "captured": "2026-12-18",
+  "files": [
+    {
+      "path": "2.5/app.js",
+      "url": "https://gaming.scyrox.net/app.js?v=1.0.61",
+      "sha256": "b3715ac006f5aa8507d9c5400fc601dc1192a7dc86f9725f5c001dcc172c1e8a",
+      "bytes": 145867
+    },
+    {
+      "path": "2.5/assets/logo.png",
+      "url": "https://gaming.scyrox.net/assets/logo.png",
+      "sha256": "e93c197ba4f06a954855157b4b9fcb88c3ffe2f1666e1988a7e384e53ff7f3ff",
+      "bytes": 19059
+    },
+    {
+      "path": "2.5/assets/scyrox/V6/mouse_black1.png",
+      "url": "https://gaming.scyrox.net/assets/scyrox/V6/mouse_black1.png",
+      "sha256": "f6bbf1d18ec946815148dc2464bc68cb47f123cbe44ef66344240784c78b118b",
+      "bytes": 78387
+    },
+    {
+      "path": "2.5/assets/scyrox/V6/mouse_white1.png",
+      "url": "https://gaming.scyrox.net/assets/scyrox/V6/mouse_white1.png",
+      "sha256": "56a443b8a43ff007553084f23d2ca862f0c7f920bcce4a49c2bd44b39d18ad85",
+      "bytes": 78405
+    },
+    {
+      "path": "2.5/assets/sensitivity-engine-By5Rny7j.js",
+      "url": "https://gaming.scyrox.net/assets/sensitivity-engine-By5Rny7j.js?v=1.0.61",
+      "sha256": "f8c036d7cec8ff1edab1bd63dddf568b9d3d7cc9d3b3259ee27b255199551549",
+      "bytes": 540114
+    },
+    {
+      "path": "2.5/background.css",
+      "url": "https://gaming.scyrox.net/background.css?v=1.0.61",
+      "sha256": "f08d41da6d06c82b33dbfeb414e7cacb982979cb89c26f072016d4cd2cb11121",
+      "bytes": 36972
+    },
+    {
+      "path": "2.5/background.js",
+      "url": "https://gaming.scyrox.net/background.js?v=1.0.61",
+      "sha256": "1479da7bc90b4a19bfe47c8cb44e49241d1d9246299d4d5d5f28bff78044dca9",
+      "bytes": 40550
+    },
+    {
+      "path": "2.5/brand.js",
+      "url": "https://gaming.scyrox.net/brand.js?v=1.0.61",
+      "sha256": "5d177ad51cb2b372a4a4a64eeecfa610689564153e075cdcde63d00b8f1327d6",
+      "bytes": 785
+    },
+    {
+      "path": "2.5/brand.json",
+      "url": "https://gaming.scyrox.net/brand.json",
+      "sha256": "054481f7dc86504742b1823c7328a2c6c1cb0fc1664511bb1c96c51ace1ab3b6",
+      "bytes": 2201
+    },
+    {
+      "path": "2.5/customer-language.js",
+      "url": "https://gaming.scyrox.net/customer-language.js?v=1.0.61",
+      "sha256": "36d58ad35a9ec4c3ff4630037e45308696efc4547384de33bf60aeea620f5d94",
+      "bytes": 684
+    },
+    {
+      "path": "2.5/customer-policy.js",
+      "url": "https://gaming.scyrox.net/customer-policy.js?v=1.0.61",
+      "sha256": "7bcf700d10055888fe4df89ed005dc8ae5fe851399d139885d61aa3ca158d3e4",
+      "bytes": 530
+    },
+    {
+      "path": "2.5/device-access.js",
+      "url": "https://gaming.scyrox.net/device-access.js?v=1.0.61",
+      "sha256": "dcbe898a25c6cc20e8ee5c58e7ff9915a716477d301c3418bf63e3d583657b92",
+      "bytes": 722
+    },
+    {
+      "path": "2.5/device-info.js",
+      "url": "https://gaming.scyrox.net/device-info.js?v=1.0.61",
+      "sha256": "03b65847751461f99d096607d15e32c06fd50bb13497f5a38cce778edcd41c1b",
+      "bytes": 2190
+    },
+    {
+      "path": "2.5/device-sessions.js",
+      "url": "https://gaming.scyrox.net/device-sessions.js?v=1.0.61",
+      "sha256": "435ad92c1ba8c8216974b16f269d30bcf41f3ada53d91e04b01197f7d646f880",
+      "bytes": 3807
+    },
+    {
+      "path": "2.5/firmware-diagnostic-ui.js",
+      "url": "https://gaming.scyrox.net/firmware-diagnostic-ui.js?v=1.0.61",
+      "sha256": "ac2ed8611b68414ed009ce5a4de94025131358310d1ed515a42edb89afb2bc5f",
+      "bytes": 7033
+    },
+    {
+      "path": "2.5/firmware-diagnostic.css",
+      "url": "https://gaming.scyrox.net/firmware-diagnostic.css?v=1.0.61",
+      "sha256": "92017fea4f7d28f0ba313da54ec29f294598e3ed2923a9959cf8f465b0caa62c",
+      "bytes": 2816
+    },
+    {
+      "path": "2.5/firmware-diagnostics.js",
+      "url": "https://gaming.scyrox.net/firmware-diagnostics.js?v=1.0.61",
+      "sha256": "6f517f639146ef9f6f8f763b0c916768a37eecef23be7af27bfb283eb26e78a4",
+      "bytes": 6124
+    },
+    {
+      "path": "2.5/firmware-notice.js",
+      "url": "https://gaming.scyrox.net/firmware-notice.js?v=1.0.61",
+      "sha256": "055f85bcd54e71cedc4ce641fa1085c1b5078bd294e28d58df015a1868aa5372",
+      "bytes": 21005
+    },
+    {
+      "path": "2.5/firmware-version.js",
+      "url": "https://gaming.scyrox.net/firmware-version.js?v=1.0.61",
+      "sha256": "3ae6ae5413d5db2a2d040c674da4355b1853bad7caeff49e75cccb9d6403a5f4",
+      "bytes": 665
+    },
+    {
+      "path": "2.5/firmware.js",
+      "url": "https://gaming.scyrox.net/firmware.js?v=1.0.61",
+      "sha256": "1cd86a902cea5529ccf100118190a15d4003795eae4cce57a24f85e87b1863ee",
+      "bytes": 54164
+    },
+    {
+      "path": "2.5/home-intro.js",
+      "url": "https://gaming.scyrox.net/home-intro.js?v=1.0.61",
+      "sha256": "400fd857daa956c71e67c761f20ac0d4f0d95609e4fc2db89e011569ee976081",
+      "bytes": 3378
+    },
+    {
+      "path": "2.5/home-language.js",
+      "url": "https://gaming.scyrox.net/home-language.js?v=1.0.61",
+      "sha256": "afbba6c08fb29ee29a161c5e59f11d1d305bf5f629da539ff8d5426494bdbf96",
+      "bytes": 1840
+    },
+    {
+      "path": "2.5/home-notice.js",
+      "url": "https://gaming.scyrox.net/home-notice.js?v=1.0.61",
+      "sha256": "29b206a212fe454ef7ea344365018692af9ef3e488e04cd83a1633cfccb794b9",
+      "bytes": 4414
+    },
+    {
+      "path": "2.5/home.css",
+      "url": "https://gaming.scyrox.net/home.css?v=1.0.61",
+      "sha256": "8ff6a141ed3345c230952d64dc23ca44db63f23114688a68568c1c84b7310d4b",
+      "bytes": 39345
+    },
+    {
+      "path": "2.5/home.js",
+      "url": "https://gaming.scyrox.net/home.js?v=1.0.61",
+      "sha256": "7a8376fbbcc896b301221c1a3c13de6134f2c31044eb67973b07d98f90c81477",
+      "bytes": 55942
+    },
+    {
+      "path": "2.5/i18n.js",
+      "url": "https://gaming.scyrox.net/i18n.js?v=1.0.61",
+      "sha256": "769842250a229c4796ff72a4709cb7b0bab97d8b29c279709be5a54ee1cf9bbb",
+      "bytes": 4880
+    },
+    {
+      "path": "2.5/index.html",
+      "url": "https://gaming.scyrox.net/",
+      "sha256": "73144c2e03f1c5858b942cad49366203ccaa4d0e23ed47e83c57baf8de9990ef",
+      "bytes": 17669
+    },
+    {
+      "path": "2.5/models.js",
+      "url": "https://gaming.scyrox.net/models.js?v=1.0.61",
+      "sha256": "81b289dfbbf8b7bb2417b0868e820a3ce6b5c8d19a26a1c7285a1c6ee2fc855d",
+      "bytes": 1849
+    },
+    {
+      "path": "2.5/products.js",
+      "url": "https://gaming.scyrox.net/products.js?v=1.0.61",
+      "sha256": "a02cd2872fdda469948e7c5c5746f697aeba8b7db7332ec6798b354550e145e7",
+      "bytes": 7093
+    },
+    {
+      "path": "2.5/profile-defaults.js",
+      "url": "https://gaming.scyrox.net/profile-defaults.js?v=1.0.61",
+      "sha256": "e31e75f6dad71f58fa2b32b5ecf9f9fbc377286f5f19d3dd88a8280ce771c27f",
+      "bytes": 730
+    },
+    {
+      "path": "2.5/profile-recovery.js",
+      "url": "https://gaming.scyrox.net/profile-recovery.js?v=1.0.61",
+      "sha256": "14810234563a10e3c09d45b3085324b3f27bf3379f50e429b206a31d31e99bbc",
+      "bytes": 642
+    },
+    {
+      "path": "2.5/protocol.js",
+      "url": "https://gaming.scyrox.net/protocol.js?v=1.0.61",
+      "sha256": "eccefddc0b3a7515de8c53eacd26ea9182080de70aeac7257442a9f13de6c26f",
+      "bytes": 15176
+    },
+    {
+      "path": "2.5/receiver-lighting.js",
+      "url": "https://gaming.scyrox.net/receiver-lighting.js?v=1.0.61",
+      "sha256": "eeee5301e88ab06808d30914e3062561ac61e6cdd886ad6fd937635cb2066c2e",
+      "bytes": 1155
+    },
+    {
+      "path": "2.5/reference-ui.css",
+      "url": "https://gaming.scyrox.net/reference-ui.css?v=1.0.61",
+      "sha256": "f0103c4163af9de4ee404b76eb45cf917bd2d82d22e3d2926d6a511aba2bd850",
+      "bytes": 100739
+    },
+    {
+      "path": "2.5/reference-ui.js",
+      "url": "https://gaming.scyrox.net/reference-ui.js?v=1.0.61",
+      "sha256": "4498e3abb715f11aa800b05ebc6aed907418b185f70cd9683d8d19276c491bfd",
+      "bytes": 319710
+    },
+    {
+      "path": "2.5/release-notes.js",
+      "url": "https://gaming.scyrox.net/release-notes.js?v=1.0.61",
+      "sha256": "4cbca07757116a5665e9807e0998259c0a562f936cc330eb75dcbfb68f90021d",
+      "bytes": 402
+    },
+    {
+      "path": "2.5/scene-catalog.js",
+      "url": "https://gaming.scyrox.net/scene-catalog.js?v=1.0.61",
+      "sha256": "02e9b0cf7242596f65c85164bf7f31b367dfa3a8b9ed128ff6283aba6eb1c891",
+      "bytes": 2026
+    },
+    {
+      "path": "2.5/scenes.js",
+      "url": "https://gaming.scyrox.net/scenes.js?v=1.0.61",
+      "sha256": "490aafc9a66d34bece63242fd03035dd9de0486bbf6f0e5f6ec40bbab4cee016",
+      "bytes": 7318
+    },
+    {
+      "path": "2.5/scyrox-buttons.js",
+      "url": "https://gaming.scyrox.net/scyrox-buttons.js?v=1.0.61",
+      "sha256": "a45af7c1514d9246c3de818327a36caae5510a3233617cf1c0ec2a9fc03cf48a",
+      "bytes": 297
+    },
+    {
+      "path": "2.5/scyrox-dpi.js",
+      "url": "https://gaming.scyrox.net/scyrox-dpi.js?v=1.0.61",
+      "sha256": "45f4fa6971bc8e88ffff26bd0635abcad75243968e850e0588712c33b946c7c4",
+      "bytes": 831
+    },
+    {
+      "path": "2.5/setting-limits.js",
+      "url": "https://gaming.scyrox.net/setting-limits.js?v=1.0.61",
+      "sha256": "97a4f5786334577cac39a6d3fda9d02f3079fb9f8e51f1297d5d6b4be3ae8b2f",
+      "bytes": 846
+    },
+    {
+      "path": "2.5/settings-diagnostics.js",
+      "url": "https://gaming.scyrox.net/settings-diagnostics.js?v=1.0.61",
+      "sha256": "855dd05777c38125e367f1c8b2b115b7eaa558a473b859acd9102af19770613c",
+      "bytes": 3276
+    },
+    {
+      "path": "2.5/settings-entrance.css",
+      "url": "https://gaming.scyrox.net/settings-entrance.css?v=1.0.61",
+      "sha256": "1760060f5989ae95b4e9f74c8f057c086be58e9aa4a9dea1d3127efe639efafc",
+      "bytes": 3058
+    },
+    {
+      "path": "2.5/settings-entrance.js",
+      "url": "https://gaming.scyrox.net/settings-entrance.js?v=1.0.61",
+      "sha256": "d0f91ed8cbad52aa3109d4038643b0b196b0aaecea567ae3eee565e9c09c564f",
+      "bytes": 10269
+    },
+    {
+      "path": "2.5/style.css",
+      "url": "https://gaming.scyrox.net/style.css?v=1.0.61",
+      "sha256": "56d4f3dd6f397f46c6aa689bb4f2e08a878e94d075ae996b60b527e9cb5792c6",
+      "bytes": 53968
+    },
+    {
+      "path": "2.5/update-client.js",
+      "url": "https://gaming.scyrox.net/update-client.js?v=1.0.61",
+      "sha256": "49e1b4734161029f062adf9a7d184085e2045666ef6432c7a5b6aa81fb7fd126",
+      "bytes": 5976
+    },
+    {
+      "path": "2.5/upgrade-ownership.js",
+      "url": "https://gaming.scyrox.net/upgrade-ownership.js?v=1.0.61",
+      "sha256": "a2519f54eef3c747c2909ec4350fdcf15ffbaa98150f359a33adfda6484945ca",
+      "bytes": 2303
+    },
+    {
+      "path": "2.5/upgrade-ui.js",
+      "url": "https://gaming.scyrox.net/upgrade-ui.js?v=1.0.61",
+      "sha256": "84575511d056be6882b5d1104a374d79f7c4c8ff62c416f48432b9e029906d66",
+      "bytes": 34488
+    },
+    {
+      "path": "2.5/upgrade.css",
+      "url": "https://gaming.scyrox.net/upgrade.css?v=1.0.61",
+      "sha256": "cac23490f4e7b09e897e41021e31026ed93b9a385cd43c875e1af606e15591ff",
+      "bytes": 9123
+    },
+    {
+      "path": "2.5/version.js",
+      "url": "https://gaming.scyrox.net/version.js?v=1.0.61",
+      "sha256": "7c1e942f04d1f2504ebb1dc7e8aadb9216ca148af9cc8728504c491097ab5b8b",
+      "bytes": 98
+    },
+    {
+      "path": "2.5/view.js",
+      "url": "https://gaming.scyrox.net/view.js?v=1.0.61",
+      "sha256": "1841ec809a703448f6b9ebfc776c18f569d8b0246c8322be2355688983e60d2f",
+      "bytes": 12487
+    },
+    {
+      "path": "legacy/assets/index-ByhL7u3M.css",
+      "url": "https://scyrox.net/assets/index-ByhL7u3M.css",
+      "sha256": "03a7a3e7222625e514244336a4894b5200b47ed22badc09fdfaf0992d9e4b0de",
+      "bytes": 712822
+    },
+    {
+      "path": "legacy/assets/index-C4DCWS0A.js",
+      "url": "https://scyrox.net/assets/index-C4DCWS0A.js",
+      "sha256": "15ca5c151ba71b6beba17c96eb5c836d813a43ea244e41e33f0132404860c551",
+      "bytes": 753136
+    },
+    {
+      "path": "legacy/cfg.json",
+      "url": "https://scyrox.net/cfg.json",
+      "sha256": "4b1c96ed8338f07e97509a041f2b336ac1e9652b017e7697824cd4be24c5d324",
+      "bytes": 15836
+    },
+    {
+      "path": "legacy/index.html",
+      "url": "https://scyrox.net/",
+      "sha256": "819e88845603be7e1419f6770fa0a3852abb122dd0c351504202f2b56e0ce58a",
+      "bytes": 647
+    },
+    {
+      "path": "legacy/lang/en.json",
+      "url": "https://scyrox.net/lang/en.json",
+      "sha256": "92a45f74040c1ce54daa7d9efd36111b39e04b697f17f4b1d615ca0e7dfbd39e",
+      "bytes": 25729
+    },
+    {
+      "path": "legacy/lang/zh-CN.json",
+      "url": "https://scyrox.net/lang/zh-CN.json",
+      "sha256": "3a56f5881dc6ade7241defa3b5af998bf22032c072df7cacf4faa658bf5bef32",
+      "bytes": 24002
+    },
+    {
+      "path": "legacy/root.css",
+      "url": "https://scyrox.net/root.css",
+      "sha256": "d69211d1649c46633a7aea7ca66d1d789b5117754e94a67ce08d664e102342b3",
+      "bytes": 192
+    },
+    {
+      "path": "legacy/sensor.json",
+      "url": "https://scyrox.net/sensor.json",
+      "sha256": "3a196093618870116babea5cdd14cb9f0f192acef45e55da9e577ad16b27dba0",
+      "bytes": 11591
+    }
+  ]
+}

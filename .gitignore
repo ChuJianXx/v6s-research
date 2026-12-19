@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local-only upstream/vendor material (not part of the public archive)
+/reference/
+/handoff/
+/review_src/
+/offline/vendor/
+/offline/generated/
+/offline/settings-2.5/
+
+# Binary firmware, vendor installers and build outputs
+*.bin
+*.hex
+*.exe
+*.dll
+*.zip
+/build/
+/dist/
+
+# Raw device captures / personal evidence
+/audit/user-evidence-*/
+/audit/post-web-baseline-*/
+/audit/readonly-baseline-*/
+/audit/legacy-v6-upgrade-tool/
+/audit/official-v8s/
+*.jsonl
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,136 @@
+{
+  "source_mouse_nordic_sha256": "26f150f4f90ea438f4d10b59300926ddaa838fe9cee7cdc9d01437df00e8f26a",
+  "scope": "Synthetic GPIO data and isolated callback execution only. No physical GPIO or sensor measurements.",
+  "interpretation": "Slots 0x68 and 0x6c are registration/configuration-like in the 0x53 branch. Slot 0x70 reads an inverted pin-2 level in that branch. Their physical purpose is not certified.",
+  "cases": [
+    {
+      "sensor_id": "0x6e",
+      "table_slot": "0x68",
+      "entry": "0x356e3",
+      "synthetic_raw_input": 0,
+      "return_value": 0,
+      "intercepted_gpio_calls": []
+    },
+    {
+      "sensor_id": "0x6e",
+      "table_slot": "0x6c",
+      "entry": "0x356e5",
+      "synthetic_raw_input": 0,
+      "return_value": 0,
+      "intercepted_gpio_calls": []
+    },
+    {
+      "sensor_id": "0x6e",
+      "table_slot": "0x70",
+      "entry": "0x35773",
+      "synthetic_raw_input": 0,
+      "return_value": 0,
+      "intercepted_gpio_calls": []
+    },
+    {
+      "sensor_id": "0x6e",
+      "table_slot": "0x70",
+      "entry": "0x35773",
+      "synthetic_raw_input": 4,
+      "return_value": 0,
+      "intercepted_gpio_calls": []
+    },
+    {
+      "sensor_id": "0x53",
+      "table_slot": "0x68",
+      "entry": "0x24179",
+      "synthetic_raw_input": 0,
+      "return_value": 0,
+      "intercepted_gpio_calls": [
+        {
+          "function": "callback_registration",
+          "args": [
+            "0x38008",
+            "0x2000167c",
+            "0x1",
+            "0x36f03"
+          ]
+        },
+        {
+          "function": "interrupt_configuration",
+          "args": [
+            "0x38008",
+            "0x2",
+            "0x1400000",
+            "0x6000000"
+          ]
+        }
+      ]
+    },
+    {
+      "sensor_id": "0x53",
+      "table_slot": "0x6c",
+      "entry": "0x241bd",
+      "synthetic_raw_input": 0,
+      "return_value": 0,
+      "intercepted_gpio_calls": [
+        {
+          "function": "interrupt_configuration",
+          "args": [
+            "0x38008",
+            "0x2",
+            "0x200000",
+            "0x0"
+          ]
+        },
+        {
+          "function": "callback_registration",
+          "args": [
+            "0x38008",
+            "0x2000167c",
+            "0x0",
+            "0x36f03"
+          ]
+        }
+      ]
+    },
+    {
+      "sensor_id": "0x53",
+      "table_slot": "0x70",
+      "entry": "0x24845",
+      "synthetic_raw_input": 0,
+      "return_value": 1,
+      "intercepted_gpio_calls": [
+        {
+          "function": "port_read",
+          "args": [
+            "0x38008",
+            "0x2000eff4",
+            "0x0",
+            "0x36ef7"
+          ]
+        }
+      ]
+    },
+    {
+      "sensor_id": "0x53",
+      "table_slot": "0x70",
+      "entry": "0x24845",
+      "synthetic_raw_input": 4,
+      "return_value": 0,
+      "intercepted_gpio_calls": [
+        {
+          "function": "port_read",
+          "args": [
+            "0x38008",
+            "0x2000eff4",
+            "0x0",
+            "0x36ef7"
+          ]
+        }
+      ]
+    }
+  ],
+  "findings": {
+    "sensor_0x6e_selected_slots_do_not_capture_edges": true,
+    "sensor_0x53_selected_read_slot_uses_gpio_bit2": true,
+    "physical_motion_pin_confirmed": false,
+    "sensor_0x6e_cannot_have_motion_pin": false,
+    "frame_edge_capture_hardware_certified": false
+  }
+}

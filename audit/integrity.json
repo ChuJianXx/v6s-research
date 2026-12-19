@@ -1,0 +1,1630 @@
+{
+  "source_mouse": "26f150f4f90ea438f4d10b59300926ddaa838fe9cee7cdc9d01437df00e8f26a",
+  "source_receiver": "e94827d66d33bd17b1d9c7e7c310bf9b3be55d670f80c2abd463f34895fc10e5",
+  "source_ch": "4b0f75eb1429d40b7cebf2694908597c44013bae67f17e7826b5abe931c21bcb",
+  "candidate_functions": {
+    "plan_prefix": "b271ccbd322a58bfd72a5439702aeeda30a99be907ec8786681c264dcb1a228e",
+    "scale_report": "a10abd62d447c2beab3b6a9b88a8af395df24e8d6cbb91e4f26d8fd1fbfc7d77",
+    "split_if_owned": "2009f90087de7c99858ba6662e994848410846766fb9a6764c97c182e731b0a2",
+    "separate_report": "84925ae0c67ceece05286dd7ec5bcd824c82acdd7b3d41f54c2bdfa83b54c998"
+  },
+  "scope": "Offline ARM and RV32 callbacks, immutable snapshots and synthetic completion. No measured clock, SPI, RF, operating system or hardware. Candidate not installed. No packet transmitted.",
+  "semantics": "A successful handoff consumes one prefix. The owner retains a failed one. Signed X/Y conserved per stable button and wheel segment. Movement within one segment may coalesce. -128 wheel may require a residual report.",
+  "baseline": {
+    "range_examples": [
+      {
+        "hz": 1000,
+        "delta": 5461,
+        "nominal_group": 6,
+        "stock": {
+          "taken": 6,
+          "xy": [
+            32766,
+            -32766
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 6,
+          "xy": [
+            32766,
+            -32766
+          ],
+          "policy": "stock"
+        }
+      },
+      {
+        "hz": 1000,
+        "delta": 5462,
+        "nominal_group": 6,
+        "stock": {
+          "taken": 6,
+          "xy": [
+            -32764,
+            32764
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 5,
+          "xy": [
+            27310,
+            -27310
+          ],
+          "policy": "range"
+        }
+      },
+      {
+        "hz": 1000,
+        "delta": 4500,
+        "nominal_group": 6,
+        "stock": {
+          "taken": 6,
+          "xy": [
+            27000,
+            -27000
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 6,
+          "xy": [
+            27000,
+            -27000
+          ],
+          "policy": "stock"
+        }
+      },
+      {
+        "hz": 2000,
+        "delta": 4095,
+        "nominal_group": 8,
+        "stock": {
+          "taken": 8,
+          "xy": [
+            32760,
+            -32760
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 8,
+          "xy": [
+            32760,
+            -32760
+          ],
+          "policy": "stock"
+        }
+      },
+      {
+        "hz": 2000,
+        "delta": 4096,
+        "nominal_group": 8,
+        "stock": {
+          "taken": 8,
+          "xy": [
+            -32768,
+            -32768
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 7,
+          "xy": [
+            28672,
+            -28672
+          ],
+          "policy": "range"
+        }
+      },
+      {
+        "hz": 2000,
+        "delta": 4500,
+        "nominal_group": 8,
+        "stock": {
+          "taken": 8,
+          "xy": [
+            -29536,
+            29536
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 7,
+          "xy": [
+            31500,
+            -31500
+          ],
+          "policy": "range"
+        }
+      },
+      {
+        "hz": 4000,
+        "delta": 3276,
+        "nominal_group": 10,
+        "stock": {
+          "taken": 10,
+          "xy": [
+            32760,
+            -32760
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 10,
+          "xy": [
+            32760,
+            -32760
+          ],
+          "policy": "stock"
+        }
+      },
+      {
+        "hz": 4000,
+        "delta": 3277,
+        "nominal_group": 10,
+        "stock": {
+          "taken": 10,
+          "xy": [
+            -32766,
+            32766
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 9,
+          "xy": [
+            29493,
+            -29493
+          ],
+          "policy": "range"
+        }
+      },
+      {
+        "hz": 4000,
+        "delta": 4500,
+        "nominal_group": 10,
+        "stock": {
+          "taken": 10,
+          "xy": [
+            -20536,
+            20536
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 7,
+          "xy": [
+            31500,
+            -31500
+          ],
+          "policy": "range"
+        }
+      },
+      {
+        "hz": 8000,
+        "delta": 2047,
+        "nominal_group": 16,
+        "stock": {
+          "taken": 16,
+          "xy": [
+            32752,
+            -32752
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 16,
+          "xy": [
+            32752,
+            -32752
+          ],
+          "policy": "stock"
+        }
+      },
+      {
+        "hz": 8000,
+        "delta": 2048,
+        "nominal_group": 16,
+        "stock": {
+          "taken": 16,
+          "xy": [
+            -32768,
+            -32768
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 15,
+          "xy": [
+            30720,
+            -30720
+          ],
+          "policy": "range"
+        }
+      },
+      {
+        "hz": 8000,
+        "delta": 4500,
+        "nominal_group": 16,
+        "stock": {
+          "taken": 16,
+          "xy": [
+            6464,
+            -6464
+          ],
+          "policy": "stock"
+        },
+        "guard": {
+          "taken": 7,
+          "xy": [
+            31500,
+            -31500
+          ],
+          "policy": "range"
+        }
+      }
+    ],
+    "mouse_depth_return_depth": [
+      [
+        699,
+        1,
+        700
+      ],
+      [
+        700,
+        0,
+        700
+      ]
+    ],
+    "usb_wheel_input": [
+      [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        -1,
+        0
+      ]
+    ],
+    "usb_wheel_stock": [
+      [
+        0,
+        3,
+        6,
+        1,
+        0
+      ]
+    ],
+    "usb_residual_stock": [
+      [
+        0,
+        32767,
+        -32767,
+        0,
+        0
+      ],
+      [
+        0,
+        3233,
+        -3233,
+        0,
+        0
+      ]
+    ]
+  },
+  "prefix": {
+    "probes": 4800,
+    "stock_byte_equal": 4576,
+    "mode_counts": {
+      "stock": 4576,
+      "range": 224
+    },
+    "batches_with_wheel": 0,
+    "directed": {
+      "small_reversal_stock": {
+        "groups": [
+          [
+            6,
+            "stock"
+          ],
+          [
+            2,
+            "stock"
+          ],
+          [
+            2,
+            "stock"
+          ],
+          [
+            2,
+            "stock"
+          ]
+        ],
+        "submits": 49,
+        "conserved": true
+      },
+      "large_reversal_overflow": {
+        "groups": [
+          [
+            3,
+            "range"
+          ],
+          [
+            2,
+            "stock"
+          ],
+          [
+            2,
+            "stock"
+          ],
+          [
+            2,
+            "stock"
+          ]
+        ],
+        "submits": 50,
+        "conserved": true
+      },
+      "button_edge_before_overflow": {
+        "groups": [
+          [
+            3,
+            "stock"
+          ],
+          [
+            2,
+            "stock"
+          ],
+          [
+            2,
+            "stock"
+          ],
+          [
+            2,
+            "stock"
+          ]
+        ],
+        "submits": 50,
+        "conserved": true
+      },
+      "wheel_edge_before_overflow": {
+        "groups": [
+          [
+            3,
+            "stock"
+          ],
+          [
+            2,
+            "stock"
+          ],
+          [
+            2,
+            "stock"
+          ],
+          [
+            2,
+            "stock"
+          ]
+        ],
+        "submits": 50,
+        "conserved": true
+      }
+    },
+    "stale_busy_duplicate_and_invalid": true
+  },
+  "scaling": {
+    "stock_input_narrowed_intended": [
+      [
+        26214,
+        32767,
+        32767
+      ],
+      [
+        26215,
+        -32768,
+        32768
+      ],
+      [
+        32767,
+        -24578,
+        40958
+      ],
+      [
+        -26215,
+        -32768,
+        -32768
+      ],
+      [
+        -26216,
+        32766,
+        -32770
+      ],
+      [
+        -32768,
+        24576,
+        -40960
+      ]
+    ],
+    "split": 348,
+    "stock": 676,
+    "total": 1024,
+    "examples": [
+      {
+        "tag": 32,
+        "xy": [
+          40958,
+          -40960
+        ],
+        "decoded": [
+          [
+            3,
+            20479,
+            -20480,
+            0,
+            0
+          ],
+          [
+            3,
+            20479,
+            -20480,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "receiver": {
+    "probes": 1088,
+    "conflicts_retained": 1088,
+    "full_retained_then_retried": 64,
+    "scope": "All writers must cooperate. Caller retains an unaccepted input. No measured ISR race."
+  },
+  "endpoint": {
+    "examples": {
+      "wheel_turns": {
+        "input": [
+          [
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            -1,
+            0
+          ]
+        ],
+        "stock": [
+          [
+            0,
+            3,
+            6,
+            1,
+            0
+          ]
+        ],
+        "modified": [
+          [
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            -1,
+            0
+          ]
+        ],
+        "consumed": [
+          1,
+          1,
+          1
+        ],
+        "extra_submits": 2
+      },
+      "cancel": {
+        "input": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1,
+            0
+          ]
+        ],
+        "stock": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "modified": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1,
+            0
+          ]
+        ],
+        "consumed": [
+          1,
+          1
+        ],
+        "extra_submits": 1
+      },
+      "pan_cancel": {
+        "input": [
+          [
+            0,
+            5,
+            -1,
+            0,
+            -1
+          ],
+          [
+            0,
+            4,
+            1,
+            0,
+            1
+          ]
+        ],
+        "stock": [
+          [
+            0,
+            9,
+            0,
+            0,
+            0
+          ]
+        ],
+        "modified": [
+          [
+            0,
+            5,
+            -1,
+            0,
+            -1
+          ],
+          [
+            0,
+            4,
+            1,
+            0,
+            1
+          ]
+        ],
+        "consumed": [
+          1,
+          1
+        ],
+        "extra_submits": 1
+      },
+      "button_tap": {
+        "input": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "stock": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "modified": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "consumed": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "extra_submits": 0
+      },
+      "move_wheel_move": {
+        "input": [
+          [
+            1,
+            4,
+            -7,
+            0,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            4,
+            3,
+            1,
+            0
+          ],
+          [
+            1,
+            9,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            4,
+            0,
+            0,
+            0
+          ]
+        ],
+        "stock": [
+          [
+            1,
+            27,
+            -3,
+            1,
+            0
+          ]
+        ],
+        "modified": [
+          [
+            1,
+            10,
+            -7,
+            0,
+            0
+          ],
+          [
+            1,
+            4,
+            3,
+            1,
+            0
+          ],
+          [
+            1,
+            13,
+            1,
+            0,
+            0
+          ]
+        ],
+        "consumed": [
+          2,
+          1,
+          2
+        ],
+        "extra_submits": 2
+      },
+      "residual": {
+        "input": [
+          [
+            0,
+            4500,
+            -4500,
+            0,
+            0
+          ],
+          [
+            0,
+            4500,
+            -4500,
+            0,
+            0
+          ],
+          [
+            0,
+            4500,
+            -4500,
+            0,
+            0
+          ],
+          [
+            0,
+            4500,
+            -4500,
+            0,
+            0
+          ],
+          [
+            0,
+            4500,
+            -4500,
+            0,
+            0
+          ],
+          [
+            0,
+            4500,
+            -4500,
+            0,
+            0
+          ],
+          [
+            0,
+            4500,
+            -4500,
+            0,
+            0
+          ],
+          [
+            0,
+            4500,
+            -4500,
+            0,
+            0
+          ]
+        ],
+        "stock": [
+          [
+            0,
+            32767,
+            -32767,
+            0,
+            0
+          ],
+          [
+            0,
+            3233,
+            -3233,
+            0,
+            0
+          ]
+        ],
+        "modified": [
+          [
+            0,
+            32767,
+            -32767,
+            0,
+            0
+          ],
+          [
+            0,
+            3233,
+            -3233,
+            0,
+            0
+          ]
+        ],
+        "consumed": [
+          8,
+          0
+        ],
+        "extra_submits": 0
+      },
+      "min_pan": {
+        "input": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -128
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            127
+          ]
+        ],
+        "stock": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ],
+        "modified": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -127
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            127
+          ]
+        ],
+        "consumed": [
+          1,
+          0,
+          1
+        ],
+        "extra_submits": 2
+      },
+      "simultaneous": {
+        "input": [
+          [
+            1,
+            10,
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            0,
+            2,
+            -1,
+            1
+          ]
+        ],
+        "stock": [
+          [
+            1,
+            10,
+            2,
+            0,
+            0
+          ]
+        ],
+        "modified": [
+          [
+            1,
+            10,
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            0,
+            2,
+            -1,
+            1
+          ]
+        ],
+        "consumed": [
+          1,
+          1
+        ],
+        "extra_submits": 1
+      },
+      "xy_only_turns": {
+        "input": [
+          [
+            0,
+            12,
+            -9,
+            0,
+            0
+          ],
+          [
+            0,
+            -12,
+            9,
+            0,
+            0
+          ]
+        ],
+        "stock": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "modified": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "consumed": [
+          2
+        ],
+        "extra_submits": 0
+      }
+    },
+    "busy_count_n_events_first_batch_submits": [
+      [
+        6,
+        0,
+        1,
+        6
+      ],
+      [
+        6,
+        1,
+        1,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        1
+      ],
+      [
+        6,
+        7,
+        6,
+        1
+      ],
+      [
+        6,
+        12,
+        6,
+        1
+      ],
+      [
+        6,
+        13,
+        6,
+        1
+      ],
+      [
+        6,
+        48,
+        6,
+        1
+      ],
+      [
+        6,
+        52,
+        6,
+        1
+      ],
+      [
+        6,
+        53,
+        6,
+        1
+      ],
+      [
+        6,
+        56,
+        6,
+        1
+      ],
+      [
+        12,
+        0,
+        1,
+        12
+      ],
+      [
+        12,
+        1,
+        1,
+        12
+      ],
+      [
+        12,
+        6,
+        6,
+        7
+      ],
+      [
+        12,
+        7,
+        7,
+        6
+      ],
+      [
+        12,
+        12,
+        12,
+        1
+      ],
+      [
+        12,
+        13,
+        12,
+        1
+      ],
+      [
+        12,
+        48,
+        12,
+        1
+      ],
+      [
+        12,
+        52,
+        12,
+        1
+      ],
+      [
+        12,
+        53,
+        12,
+        1
+      ],
+      [
+        12,
+        56,
+        12,
+        1
+      ],
+      [
+        13,
+        0,
+        1,
+        13
+      ],
+      [
+        13,
+        1,
+        1,
+        13
+      ],
+      [
+        13,
+        6,
+        6,
+        8
+      ],
+      [
+        13,
+        7,
+        7,
+        7
+      ],
+      [
+        13,
+        12,
+        12,
+        2
+      ],
+      [
+        13,
+        13,
+        13,
+        1
+      ],
+      [
+        13,
+        48,
+        13,
+        1
+      ],
+      [
+        13,
+        52,
+        13,
+        1
+      ],
+      [
+        13,
+        53,
+        13,
+        1
+      ],
+      [
+        13,
+        56,
+        13,
+        1
+      ]
+    ],
+    "random_cases": 320,
+    "rv_calls": 2514,
+    "stopped_merges": 2055
+  },
+  "chain": [
+    {
+      "hz": 1000,
+      "input": "ordinary",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 59,
+        "chronology_intact": true
+      },
+      "modified_radio_submits": 59,
+      "last_record_of_first_group": 6,
+      "usb_reports": 25,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 1000,
+      "input": "large",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 59,
+        "chronology_intact": true
+      },
+      "modified_radio_submits": 59,
+      "last_record_of_first_group": 6,
+      "usb_reports": 33,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 1000,
+      "input": "max16",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 59,
+        "chronology_intact": false
+      },
+      "modified_radio_submits": 111,
+      "last_record_of_first_group": 1,
+      "usb_reports": 160,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 1000,
+      "input": "reversing",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 59,
+        "chronology_intact": true
+      },
+      "modified_radio_submits": 59,
+      "last_record_of_first_group": 6,
+      "usb_reports": 25,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 1000,
+      "input": "wheel",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 81,
+        "chronology_intact": true
+      },
+      "modified_radio_submits": 81,
+      "last_record_of_first_group": 2,
+      "usb_reports": 160,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 1000,
+      "input": "mixed",
+      "records": 160,
+      "raw_vectors": null,
+      "stock_radio": {
+        "submits": 65,
+        "byte_identical": true
+      },
+      "modified_radio_submits": 65,
+      "reason": "mixed_or_special_8khz"
+    },
+    {
+      "hz": 2000,
+      "input": "ordinary",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 57,
+        "chronology_intact": true
+      },
+      "modified_radio_submits": 57,
+      "last_record_of_first_group": 8,
+      "usb_reports": 22,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 2000,
+      "input": "large",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 57,
+        "chronology_intact": false
+      },
+      "modified_radio_submits": 58,
+      "last_record_of_first_group": 7,
+      "usb_reports": 33,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 2000,
+      "input": "max16",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 57,
+        "chronology_intact": false
+      },
+      "modified_radio_submits": 111,
+      "last_record_of_first_group": 1,
+      "usb_reports": 160,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 2000,
+      "input": "reversing",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 57,
+        "chronology_intact": true
+      },
+      "modified_radio_submits": 57,
+      "last_record_of_first_group": 8,
+      "usb_reports": 22,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 2000,
+      "input": "wheel",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 81,
+        "chronology_intact": true
+      },
+      "modified_radio_submits": 81,
+      "last_record_of_first_group": 2,
+      "usb_reports": 160,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 2000,
+      "input": "mixed",
+      "records": 160,
+      "raw_vectors": null,
+      "stock_radio": {
+        "submits": 65,
+        "byte_identical": true
+      },
+      "modified_radio_submits": 65,
+      "reason": "mixed_or_special_8khz"
+    },
+    {
+      "hz": 4000,
+      "input": "ordinary",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 53,
+        "chronology_intact": true
+      },
+      "modified_radio_submits": 53,
+      "last_record_of_first_group": 10,
+      "usb_reports": 19,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 4000,
+      "input": "large",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 53,
+        "chronology_intact": false
+      },
+      "modified_radio_submits": 58,
+      "last_record_of_first_group": 7,
+      "usb_reports": 33,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 4000,
+      "input": "max16",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 53,
+        "chronology_intact": false
+      },
+      "modified_radio_submits": 111,
+      "last_record_of_first_group": 1,
+      "usb_reports": 160,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 4000,
+      "input": "reversing",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 53,
+        "chronology_intact": true
+      },
+      "modified_radio_submits": 53,
+      "last_record_of_first_group": 10,
+      "usb_reports": 19,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 4000,
+      "input": "wheel",
+      "records": 160,
+      "raw_vectors": 160,
+      "stock_radio": {
+        "submits": 81,
+        "chronology_intact": true
+      },
+      "modified_radio_submits": 81,
+      "last_record_of_first_group": 2,
+      "usb_reports": 160,
+      "net_xy_buttons_wheel_order": true
+    },
+    {
+      "hz": 4000,
+      "input": "mixed",
+      "records": 160,
+      "raw_vectors": null,
+      "stock_radio": {
+        "submits": 64,
+        "byte_identical": true
+      },
+      "modified_radio_submits": 64,
+      "reason": "mixed_or_special_8khz"
+    },
+    {
+      "hz": 8000,
+      "input": "ordinary",
+      "records": 160,
+      "raw_vectors": null,
+      "stock_radio": {
+        "submits": 36,
+        "byte_identical": true
+      },
+      "modified_radio_submits": 36,
+      "reason": "mixed_or_special_8khz"
+    },
+    {
+      "hz": 8000,
+      "input": "large",
+      "records": 160,
+      "raw_vectors": null,
+      "stock_radio": {
+        "submits": 36,
+        "byte_identical": true
+      },
+      "modified_radio_submits": 36,
+      "reason": "mixed_or_special_8khz"
+    },
+    {
+      "hz": 8000,
+      "input": "max16",
+      "records": 160,
+      "raw_vectors": null,
+      "stock_radio": {
+        "submits": 36,
+        "byte_identical": true
+      },
+      "modified_radio_submits": 36,
+      "reason": "mixed_or_special_8khz"
+    },
+    {
+      "hz": 8000,
+      "input": "reversing",
+      "records": 160,
+      "raw_vectors": null,
+      "stock_radio": {
+        "submits": 36,
+        "byte_identical": true
+      },
+      "modified_radio_submits": 36,
+      "reason": "mixed_or_special_8khz"
+    },
+    {
+      "hz": 8000,
+      "input": "wheel",
+      "records": 160,
+      "raw_vectors": null,
+      "stock_radio": {
+        "submits": 65,
+        "byte_identical": true
+      },
+      "modified_radio_submits": 65,
+      "reason": "mixed_or_special_8khz"
+    },
+    {
+      "hz": 8000,
+      "input": "mixed",
+      "records": 160,
+      "raw_vectors": null,
+      "stock_radio": {
+        "submits": 48,
+        "byte_identical": true
+      },
+      "modified_radio_submits": 48,
+      "reason": "mixed_or_special_8khz"
+    }
+  ],
+  "steady_traces": [
+    {
+      "input_sha256": "695424eb96db9a9b073615fce93066824bf991df8ebb945f0e2f422b70158e5c",
+      "hz": 1000,
+      "reports": 10268,
+      "nonzero_xy_checked": 10268,
+      "unmodified_payloads": 10268,
+      "zero_xy_excluded": 0
+    },
+    {
+      "input_sha256": "c5944b8202cdb1b8def685b54243b636055d302d5e747288d43d94ae6b6d3cc2",
+      "hz": 2000,
+      "reports": 12711,
+      "nonzero_xy_checked": 12710,
+      "unmodified_payloads": 12710,
+      "zero_xy_excluded": 1
+    },
+    {
+      "input_sha256": "90e349209c7d19098c2a2f6f94460c706aeb84cb286a597c8eee06d46021fe4f",
+      "hz": 2000,
+      "reports": 33578,
+      "nonzero_xy_checked": 33577,
+      "unmodified_payloads": 33577,
+      "zero_xy_excluded": 1
+    }
+  ]
+}

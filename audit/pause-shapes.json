@@ -1,0 +1,572 @@
+{
+  "recording": "c5944b8202cdb1b8def685b54243b636055d302d5e747288d43d94ae6b6d3cc2",
+  "mouse_nordic": "26f150f4f90ea438f4d10b59300926ddaa838fe9cee7cdc9d01437df00e8f26a",
+  "receiver_nordic": "e94827d66d33bd17b1d9c7e7c310bf9b3be55d670f80c2abd463f34895fc10e5",
+  "scope": "Independent V21.21 function tests only. The accumulation model is imposed, not observed in a device. No clock, RF, USB, confirmation feedback or old image.",
+  "baseline_inputs": "one increment per nominal 0.5 ms opportunity, single stable button state, both queues empty before each event, drain after the pause, no new input while draining",
+  "constant_step": [
+    6,
+    8
+  ],
+  "backlog_cases": [
+    {
+      "opportunities": 11,
+      "before_drain": 11,
+      "reads": 11,
+      "state_changes_tick_depth_state": [],
+      "first_drain": 2,
+      "receiver_items": 11,
+      "peak_multiple": 1.0
+    },
+    {
+      "opportunities": 12,
+      "before_drain": 12,
+      "reads": 12,
+      "state_changes_tick_depth_state": [],
+      "first_drain": 2,
+      "receiver_items": 12,
+      "peak_multiple": 1.0
+    },
+    {
+      "opportunities": 13,
+      "before_drain": 13,
+      "reads": 13,
+      "state_changes_tick_depth_state": [],
+      "first_drain": 2,
+      "receiver_items": 13,
+      "peak_multiple": 1.0
+    },
+    {
+      "opportunities": 14,
+      "before_drain": 14,
+      "reads": 14,
+      "state_changes_tick_depth_state": [],
+      "first_drain": 2,
+      "receiver_items": 14,
+      "peak_multiple": 1.0
+    },
+    {
+      "opportunities": 99,
+      "before_drain": 99,
+      "reads": 99,
+      "state_changes_tick_depth_state": [],
+      "first_drain": 2,
+      "receiver_items": 99,
+      "peak_multiple": 1.0
+    },
+    {
+      "opportunities": 100,
+      "before_drain": 100,
+      "reads": 100,
+      "state_changes_tick_depth_state": [],
+      "first_drain": 8,
+      "receiver_items": 97,
+      "peak_multiple": 1.6401
+    },
+    {
+      "opportunities": 101,
+      "before_drain": 101,
+      "reads": 101,
+      "state_changes_tick_depth_state": [
+        [
+          101,
+          101,
+          1
+        ]
+      ],
+      "first_drain": 8,
+      "receiver_items": 98,
+      "peak_multiple": 1.6401
+    },
+    {
+      "opportunities": 110,
+      "before_drain": 102,
+      "reads": 102,
+      "state_changes_tick_depth_state": [
+        [
+          101,
+          101,
+          1
+        ]
+      ],
+      "first_drain": 8,
+      "receiver_items": 99,
+      "peak_multiple": 9.0
+    },
+    {
+      "opportunities": 146,
+      "before_drain": 106,
+      "reads": 106,
+      "state_changes_tick_depth_state": [
+        [
+          101,
+          101,
+          1
+        ]
+      ],
+      "first_drain": 8,
+      "receiver_items": 103,
+      "peak_multiple": 9.0
+    },
+    {
+      "opportunities": 1001,
+      "before_drain": 201,
+      "reads": 201,
+      "state_changes_tick_depth_state": [
+        [
+          101,
+          101,
+          1
+        ],
+        [
+          1001,
+          201,
+          2
+        ]
+      ],
+      "first_drain": 8,
+      "receiver_items": 162,
+      "peak_multiple": 9.0
+    },
+    {
+      "opportunities": 1012,
+      "before_drain": 202,
+      "reads": 202,
+      "state_changes_tick_depth_state": [
+        [
+          101,
+          101,
+          1
+        ],
+        [
+          1001,
+          201,
+          2
+        ]
+      ],
+      "first_drain": 8,
+      "receiver_items": 163,
+      "peak_multiple": 11.0
+    }
+  ],
+  "observations": [
+    {
+      "peak_id": 1123,
+      "measured_xy": [
+        192,
+        64
+      ],
+      "measured_length": 202.3858,
+      "modeled_periods": 13,
+      "normal_reads_delayed_drain": {
+        "mouse_reads": 13,
+        "pending": 13,
+        "service_sizes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "receiver_count": 13,
+        "largest_step": 15.8114,
+        "net_xy": [
+          192,
+          64
+        ]
+      },
+      "coalesced_input": {
+        "mouse_reads": 1,
+        "pending": 1,
+        "service_sizes": [
+          1
+        ],
+        "receiver_count": 1,
+        "largest_step": 202.3858,
+        "net_xy": [
+          192,
+          64
+        ]
+      },
+      "relative_vector_error_percent_by_flank": {
+        "6": 0.699,
+        "12": 0.0,
+        "24": 0.0
+      }
+    },
+    {
+      "peak_id": 1314,
+      "measured_xy": [
+        74,
+        98
+      ],
+      "measured_length": 122.8007,
+      "modeled_periods": 13,
+      "normal_reads_delayed_drain": {
+        "mouse_reads": 13,
+        "pending": 13,
+        "service_sizes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "receiver_count": 13,
+        "largest_step": 10.0,
+        "net_xy": [
+          75,
+          98
+        ]
+      },
+      "coalesced_input": {
+        "mouse_reads": 1,
+        "pending": 1,
+        "service_sizes": [
+          1
+        ],
+        "receiver_count": 1,
+        "largest_step": 123.4058,
+        "net_xy": [
+          75,
+          98
+        ]
+      },
+      "relative_vector_error_percent_by_flank": {
+        "6": 1.152,
+        "12": 0.814,
+        "24": 0.814
+      }
+    },
+    {
+      "peak_id": 1913,
+      "measured_xy": [
+        -241,
+        -13
+      ],
+      "measured_length": 241.3504,
+      "modeled_periods": 13,
+      "normal_reads_delayed_drain": {
+        "mouse_reads": 13,
+        "pending": 13,
+        "service_sizes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "receiver_count": 13,
+        "largest_step": 19.0263,
+        "net_xy": [
+          -243,
+          -12
+        ]
+      },
+      "coalesced_input": {
+        "mouse_reads": 1,
+        "pending": 1,
+        "service_sizes": [
+          1
+        ],
+        "receiver_count": 1,
+        "largest_step": 243.2961,
+        "net_xy": [
+          -243,
+          -12
+        ]
+      },
+      "relative_vector_error_percent_by_flank": {
+        "6": 1.243,
+        "12": 0.926,
+        "24": 0.586
+      }
+    },
+    {
+      "peak_id": 3136,
+      "measured_xy": [
+        161,
+        77
+      ],
+      "measured_length": 178.4657,
+      "modeled_periods": 13,
+      "normal_reads_delayed_drain": {
+        "mouse_reads": 13,
+        "pending": 13,
+        "service_sizes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "receiver_count": 13,
+        "largest_step": 14.3178,
+        "net_xy": [
+          162,
+          77
+        ]
+      },
+      "coalesced_input": {
+        "mouse_reads": 1,
+        "pending": 1,
+        "service_sizes": [
+          1
+        ],
+        "receiver_count": 1,
+        "largest_step": 179.3683,
+        "net_xy": [
+          162,
+          77
+        ]
+      },
+      "relative_vector_error_percent_by_flank": {
+        "6": 1.253,
+        "12": 0.56,
+        "24": 0.792
+      }
+    },
+    {
+      "peak_id": 3319,
+      "measured_xy": [
+        68,
+        123
+      ],
+      "measured_length": 140.5454,
+      "modeled_periods": 13,
+      "normal_reads_delayed_drain": {
+        "mouse_reads": 13,
+        "pending": 13,
+        "service_sizes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "receiver_count": 13,
+        "largest_step": 11.6619,
+        "net_xy": [
+          68,
+          123
+        ]
+      },
+      "coalesced_input": {
+        "mouse_reads": 1,
+        "pending": 1,
+        "service_sizes": [
+          1
+        ],
+        "receiver_count": 1,
+        "largest_step": 140.5454,
+        "net_xy": [
+          68,
+          123
+        ]
+      },
+      "relative_vector_error_percent_by_flank": {
+        "6": 0.712,
+        "12": 0.0,
+        "24": 0.712
+      }
+    },
+    {
+      "peak_id": 3502,
+      "measured_xy": [
+        -42,
+        135
+      ],
+      "measured_length": 141.3825,
+      "modeled_periods": 12,
+      "normal_reads_delayed_drain": {
+        "mouse_reads": 12,
+        "pending": 12,
+        "service_sizes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "receiver_count": 12,
+        "largest_step": 12.6491,
+        "net_xy": [
+          -40,
+          136
+        ]
+      },
+      "coalesced_input": {
+        "mouse_reads": 1,
+        "pending": 1,
+        "service_sizes": [
+          1
+        ],
+        "receiver_count": 1,
+        "largest_step": 141.7604,
+        "net_xy": [
+          -40,
+          136
+        ]
+      },
+      "relative_vector_error_percent_by_flank": {
+        "6": 0.707,
+        "12": 1.582,
+        "24": 1.0
+      }
+    },
+    {
+      "peak_id": 5459,
+      "measured_xy": [
+        -92,
+        125
+      ],
+      "measured_length": 155.2063,
+      "modeled_periods": 12,
+      "normal_reads_delayed_drain": {
+        "mouse_reads": 12,
+        "pending": 12,
+        "service_sizes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "receiver_count": 12,
+        "largest_step": 13.6015,
+        "net_xy": [
+          -91,
+          124
+        ]
+      },
+      "coalesced_input": {
+        "mouse_reads": 1,
+        "pending": 1,
+        "service_sizes": [
+          1
+        ],
+        "receiver_count": 1,
+        "largest_step": 153.8083,
+        "net_xy": [
+          -91,
+          124
+        ]
+      },
+      "relative_vector_error_percent_by_flank": {
+        "6": 1.289,
+        "12": 0.911,
+        "24": 0.911
+      }
+    },
+    {
+      "peak_id": 11149,
+      "measured_xy": [
+        -171,
+        103
+      ],
+      "measured_length": 199.6246,
+      "modeled_periods": 12,
+      "normal_reads_delayed_drain": {
+        "mouse_reads": 12,
+        "pending": 12,
+        "service_sizes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "receiver_count": 12,
+        "largest_step": 17.4929,
+        "net_xy": [
+          -172,
+          104
+        ]
+      },
+      "coalesced_input": {
+        "mouse_reads": 1,
+        "pending": 1,
+        "service_sizes": [
+          1
+        ],
+        "receiver_count": 1,
+        "largest_step": 200.9975,
+        "net_xy": [
+          -172,
+          104
+        ]
+      },
+      "relative_vector_error_percent_by_flank": {
+        "6": 0.708,
+        "12": 0.708,
+        "24": 0.501
+      }
+    },
+    {
+      "peak_id": 12486,
+      "measured_xy": [
+        133,
+        60
+      ],
+      "measured_length": 145.9075,
+      "modeled_periods": 11,
+      "normal_reads_delayed_drain": {
+        "mouse_reads": 11,
+        "pending": 11,
+        "service_sizes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "receiver_count": 11,
+        "largest_step": 13.0,
+        "net_xy": [
+          124,
+          57
+        ]
+      },
+      "coalesced_input": {
+        "mouse_reads": 1,
+        "pending": 1,
+        "service_sizes": [
+          1
+        ],
+        "receiver_count": 1,
+        "largest_step": 136.4734,
+        "net_xy": [
+          124,
+          57
+        ]
+      },
+      "relative_vector_error_percent_by_flank": {
+        "6": 11.072,
+        "12": 6.502,
+        "24": 5.856
+      }
+    }
+  ],
+  "median_vector_error_pct": {
+    "6": 1.152,
+    "12": 0.814,
+    "24": 0.792
+  }
+}

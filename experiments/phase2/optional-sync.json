@@ -1,0 +1,590 @@
+{
+  "source_sha256": "bdadbfe6ea316acc0a2b06a064b293a3a443241018c462a275dc2b7f1bf2db51",
+  "compiler": "zig cc 0.14.1",
+  "flags": [
+    "-target",
+    "thumb-freestanding-eabi",
+    "-mcpu=cortex_m33",
+    "-Os",
+    "-ffreestanding",
+    "-fno-stack-protector",
+    "-fno-unwind-tables",
+    "-ffunction-sections",
+    "-c"
+  ],
+  "thumb_bytes": 2432,
+  "thumb_sha256": "3e073390cb6690be8f51b4ee01fc62103b8f0da8733c12e9c95ba238969fdc44",
+  "scope": "Isolated Thumb algorithm and synthetic actuator only. No V6S device capability certified. No MMIO, SPI, HID, radio, motion reads, reports, boot or firmware image.",
+  "hardware_defaults": {
+    "sensor_3955_actuator_certified": false,
+    "motion_capture_certified": false,
+    "baseline_readback_certified": false,
+    "execution_budget_certified": false
+  },
+  "switches": {
+    "default_off": {
+      "ticks": 64,
+      "actuator_proposals": 0,
+      "actuator_writes": 0,
+      "sensor_reads": 0,
+      "reports": 0,
+      "uncertified_capability_masks_rejected": 15
+    },
+    "calibration_checks": {
+      "supported_rate_hz": [
+        1000,
+        2000,
+        4000,
+        8000
+      ],
+      "invalid_cases": 6,
+      "coarse_1khz_20khz_rejected": true,
+      "nominal_13khz_and_40000over3_declined": true
+    },
+    "disable_before_start": {
+      "stale_proposal_rejected": true,
+      "busy_spi_nonblocking": true,
+      "physical_writes": 0
+    },
+    "disable_during_write": {
+      "restore_ack_required": true,
+      "old_completion_records_actual_value": true,
+      "stale_and_duplicate_completions_ignored": true,
+      "writes": 2
+    },
+    "missing_ack_timeout": {
+      "keeps_physical_owner_until_quiescent": true,
+      "effective_cleared": true,
+      "late_ack_then_restore": true
+    },
+    "repeated_disable": {
+      "same_restore_transaction": true
+    },
+    "mode_change": {
+      "restored": true,
+      "no_automatic_reenable": true
+    },
+    "reenable": {
+      "idempotent_preserves_physical_state": true,
+      "changed_calibration_requires_restore": true
+    },
+    "observation_epochs": {
+      "stale_epoch_rejected": true,
+      "out_of_order_sequence_rejected": true
+    },
+    "readback_mismatch": {
+      "effective_cleared": true,
+      "baseline_recovered": true,
+      "fault_retained": true
+    },
+    "write_rejections": {
+      "rejected": 3,
+      "fault": 6,
+      "no_motion_path_dependency": true
+    },
+    "holdover_stop_start": {
+      "holdover_states": [
+        4
+      ],
+      "paused_after": 9,
+      "further_idle_writes": 0,
+      "reacquired_on_fresh_edge": true
+    },
+    "stuck_phase": {
+      "fail_open": true,
+      "baseline_restored": true
+    }
+  },
+  "transition_fuzz": {
+    "transitions": 9600,
+    "cases": 80,
+    "max_started_transactions": 28,
+    "single_owner_epoch_and_disable_invariants": true
+  },
+  "virtual_control": {
+    "cases": [
+      {
+        "hz": 1000,
+        "virtual_frame_ns": 50000,
+        "quantum_ns": 500,
+        "ppm": -1500,
+        "off": {
+          "mean_ns": 24985.54,
+          "p99_ns": 49425,
+          "maximum_ns": 49900,
+          "minimum_ns": 0,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 14994.44,
+          "p99_ns": 19925,
+          "maximum_ns": 19925,
+          "minimum_ns": 10425,
+          "writes": 731,
+          "proposals": 731,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            50,
+            51
+          ]
+        }
+      },
+      {
+        "hz": 1000,
+        "virtual_frame_ns": 50000,
+        "quantum_ns": 500,
+        "ppm": 0,
+        "off": {
+          "mean_ns": 33500.0,
+          "p99_ns": 33500,
+          "maximum_ns": 33500,
+          "minimum_ns": 33500,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 14927.78,
+          "p99_ns": 23000,
+          "maximum_ns": 23000,
+          "minimum_ns": 13500,
+          "writes": 1030,
+          "proposals": 1030,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            49,
+            50,
+            51
+          ]
+        }
+      },
+      {
+        "hz": 1000,
+        "virtual_frame_ns": 50000,
+        "quantum_ns": 500,
+        "ppm": 1500,
+        "off": {
+          "mean_ns": 24988.76,
+          "p99_ns": 49525,
+          "maximum_ns": 50025,
+          "minimum_ns": 0,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 15000.0,
+          "p99_ns": 19575,
+          "maximum_ns": 19575,
+          "minimum_ns": 10075,
+          "writes": 724,
+          "proposals": 724,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            49,
+            50
+          ]
+        }
+      },
+      {
+        "hz": 2000,
+        "virtual_frame_ns": 50000,
+        "quantum_ns": 1000,
+        "ppm": -1500,
+        "off": {
+          "mean_ns": 24975.51,
+          "p99_ns": 49400,
+          "maximum_ns": 49900,
+          "minimum_ns": 0,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 14997.22,
+          "p99_ns": 19925,
+          "maximum_ns": 20175,
+          "minimum_ns": 10425,
+          "writes": 373,
+          "proposals": 373,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            50,
+            51
+          ]
+        }
+      },
+      {
+        "hz": 2000,
+        "virtual_frame_ns": 50000,
+        "quantum_ns": 1000,
+        "ppm": 0,
+        "off": {
+          "mean_ns": 33500.0,
+          "p99_ns": 33500,
+          "maximum_ns": 33500,
+          "minimum_ns": 33500,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 14927.78,
+          "p99_ns": 22500,
+          "maximum_ns": 22500,
+          "minimum_ns": 13500,
+          "writes": 1032,
+          "proposals": 1032,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            49,
+            50,
+            51
+          ]
+        }
+      },
+      {
+        "hz": 2000,
+        "virtual_frame_ns": 50000,
+        "quantum_ns": 1000,
+        "ppm": 1500,
+        "off": {
+          "mean_ns": 25011.6,
+          "p99_ns": 49550,
+          "maximum_ns": 50050,
+          "minimum_ns": 0,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 14997.22,
+          "p99_ns": 19325,
+          "maximum_ns": 19575,
+          "minimum_ns": 9825,
+          "writes": 371,
+          "proposals": 371,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            49,
+            50
+          ]
+        }
+      },
+      {
+        "hz": 4000,
+        "virtual_frame_ns": 62500,
+        "quantum_ns": 1250,
+        "ppm": -1500,
+        "off": {
+          "mean_ns": 31510.04,
+          "p99_ns": 61750,
+          "maximum_ns": 62375,
+          "minimum_ns": 0,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 15003.92,
+          "p99_ns": 17406,
+          "maximum_ns": 17531,
+          "minimum_ns": 12656,
+          "writes": 369,
+          "proposals": 369,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            50,
+            51
+          ]
+        }
+      },
+      {
+        "hz": 4000,
+        "virtual_frame_ns": 62500,
+        "quantum_ns": 1250,
+        "ppm": 0,
+        "off": {
+          "mean_ns": 41875.0,
+          "p99_ns": 41875,
+          "maximum_ns": 41875,
+          "minimum_ns": 41875,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 15000.0,
+          "p99_ns": 16875,
+          "maximum_ns": 16875,
+          "minimum_ns": 11875,
+          "writes": 2320,
+          "proposals": 2320,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            49,
+            50,
+            51
+          ]
+        }
+      },
+      {
+        "hz": 4000,
+        "virtual_frame_ns": 62500,
+        "quantum_ns": 1250,
+        "ppm": 1500,
+        "off": {
+          "mean_ns": 31671.1,
+          "p99_ns": 61938,
+          "maximum_ns": 62562,
+          "minimum_ns": 0,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 14993.31,
+          "p99_ns": 17219,
+          "maximum_ns": 17219,
+          "minimum_ns": 12594,
+          "writes": 375,
+          "proposals": 375,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            49,
+            50
+          ]
+        }
+      },
+      {
+        "hz": 8000,
+        "virtual_frame_ns": 62500,
+        "quantum_ns": 1250,
+        "ppm": -1500,
+        "off": {
+          "mean_ns": 32034.51,
+          "p99_ns": 61719,
+          "maximum_ns": 62375,
+          "minimum_ns": 0,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 15000.69,
+          "p99_ns": 16156,
+          "maximum_ns": 16156,
+          "minimum_ns": 13781,
+          "writes": 368,
+          "proposals": 368,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            50,
+            51
+          ]
+        }
+      },
+      {
+        "hz": 8000,
+        "virtual_frame_ns": 62500,
+        "quantum_ns": 1250,
+        "ppm": 0,
+        "off": {
+          "mean_ns": 41875.0,
+          "p99_ns": 41875,
+          "maximum_ns": 41875,
+          "minimum_ns": 41875,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 15000.0,
+          "p99_ns": 15625,
+          "maximum_ns": 15625,
+          "minimum_ns": 14375,
+          "writes": 1785,
+          "proposals": 1785,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            49,
+            50,
+            51
+          ]
+        }
+      },
+      {
+        "hz": 8000,
+        "virtual_frame_ns": 62500,
+        "quantum_ns": 1250,
+        "ppm": 1500,
+        "off": {
+          "mean_ns": 32073.23,
+          "p99_ns": 61875,
+          "maximum_ns": 62562,
+          "minimum_ns": 0,
+          "writes": 0,
+          "proposals": 0,
+          "effective": false,
+          "fault": 0,
+          "track_reads": 0,
+          "samples": 1800,
+          "values": [
+            50
+          ]
+        },
+        "on": {
+          "mean_ns": 14999.31,
+          "p99_ns": 16156,
+          "maximum_ns": 16219,
+          "minimum_ns": 13781,
+          "writes": 370,
+          "proposals": 370,
+          "effective": true,
+          "fault": 0,
+          "track_reads": 1800,
+          "samples": 1800,
+          "values": [
+            49,
+            50
+          ]
+        }
+      }
+    ],
+    "nonresponsive_negative_control": {
+      "off": {
+        "mean_ns": 30717.76,
+        "p99_ns": 61875,
+        "maximum_ns": 62500,
+        "minimum_ns": 0,
+        "writes": 0,
+        "proposals": 0,
+        "effective": false,
+        "fault": 0,
+        "track_reads": 0,
+        "samples": 1800,
+        "values": [
+          50
+        ]
+      },
+      "on": {
+        "mean_ns": 30717.76,
+        "p99_ns": 61875,
+        "maximum_ns": 62500,
+        "minimum_ns": 0,
+        "writes": 116,
+        "proposals": 116,
+        "effective": false,
+        "fault": 4,
+        "track_reads": 0,
+        "samples": 1800,
+        "values": [
+          50
+        ]
+      },
+      "frame_times_identical": true,
+      "no_inferred_physical_benefit": true
+    }
+  }
+}

@@ -1,0 +1,1265 @@
+{
+  "scope": "Offline instruction slices and synthetic service timing only. Not a repaired firmware or validated 3554 migration.",
+  "original_mouse_sha256": "26f150f4f90ea438f4d10b59300926ddaa838fe9cee7cdc9d01437df00e8f26a",
+  "original_receiver_sha256": "e94827d66d33bd17b1d9c7e7c310bf9b3be55d670f80c2abd463f34895fc10e5",
+  "original_ch564_sha256": "4b0f75eb1429d40b7cebf2694908597c44013bae67f17e7826b5abe931c21bcb",
+  "patches": [
+    {
+      "kind": "mouse_nordic",
+      "scope": "Private emulator memory only. No boot or hardware compatibility claim.",
+      "input_sha256": "26f150f4f90ea438f4d10b59300926ddaa838fe9cee7cdc9d01437df00e8f26a",
+      "candidate_sha256": "6c367f38f7de1d4a91547c489142aae02b44dfcbf64cbba121c54aaf8f8c05d2",
+      "edits": [
+        {
+          "address": "0x20d5e",
+          "part_offset": "0x1d5e",
+          "original": "40f35681",
+          "candidate": "00f056b9",
+          "reason": "Use the original low-depth initialization at every source depth"
+        },
+        {
+          "address": "0x21022",
+          "part_offset": "0x2022",
+          "original": "5bdd",
+          "candidate": "5be0",
+          "reason": "Always take the original one-record path, retaining six/ten-byte encoding"
+        }
+      ],
+      "changed_byte_count": 4
+    },
+    {
+      "kind": "mouse_nordic",
+      "scope": "Private emulator memory only. No boot or hardware compatibility claim.",
+      "input_sha256": "26f150f4f90ea438f4d10b59300926ddaa838fe9cee7cdc9d01437df00e8f26a",
+      "candidate_sha256": "2578341aab8a25de299e04440bdfa9bcb5f0bf0432000634bfdba70c719c5e0b",
+      "edits": [
+        {
+          "address": "0x20d5e",
+          "part_offset": "0x1d5e",
+          "original": "40f35681",
+          "candidate": "00f056b9",
+          "reason": "Use the original low-depth initialization at every source depth"
+        },
+        {
+          "address": "0x21022",
+          "part_offset": "0x2022",
+          "original": "5bdd",
+          "candidate": "5be0",
+          "reason": "Always take the original one-record path, retaining six/ten-byte encoding"
+        },
+        {
+          "address": "0x202b0",
+          "part_offset": "0x12b0",
+          "original": "52d5",
+          "candidate": "0ad5",
+          "reason": "Successful completion with cleared pending flag reaches the existing rate-gated semaphore give"
+        },
+        {
+          "address": "0x202b8",
+          "part_offset": "0x12b8",
+          "original": "4ee0",
+          "candidate": "06e0",
+          "reason": "Successful completion after pending cleanup reaches the same semaphore give"
+        }
+      ],
+      "changed_byte_count": 6
+    },
+    {
+      "kind": "receiver_ch564",
+      "scope": "Private emulator memory only. No boot or hardware compatibility claim.",
+      "input_sha256": "4b0f75eb1429d40b7cebf2694908597c44013bae67f17e7826b5abe931c21bcb",
+      "candidate_sha256": "d1aa3d00f87902fb09d2c691168223f46d8ab13608d6340f0c832ffa6e62eaff",
+      "edits": [
+        {
+          "address": "0xe3d8",
+          "part_offset": "0x33d8",
+          "original": "9e23",
+          "candidate": "8547",
+          "reason": "One original queue item per USB submission, preserving original residual continuation"
+        }
+      ],
+      "changed_byte_count": 2
+    }
+  ],
+  "packing": {
+    "queue_scenarios": 320,
+    "original_records_preserved": 55168,
+    "decoded_vectors": 64400,
+    "unchanged_source_rings": 320,
+    "tag_counts": {
+      "48": 9258,
+      "32": 36630,
+      "64": 9280
+    },
+    "rates": [
+      125,
+      250,
+      500,
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "coverage": "Queue depths 1..700, physical wrap, sequence wrap, signed extremes, buttons, wheel, pan, paired source records, 8 kHz competitive flag"
+  },
+  "endpoint": {
+    "scenarios": 186,
+    "submissions": 3562,
+    "examples": {
+      "ordinary": {
+        "source": [
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ]
+        ],
+        "reports": [
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0,
+            0
+          ]
+        ],
+        "consumed": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "wheel_turns": {
+        "source": [
+          [
+            0,
+            12,
+            -3,
+            1,
+            0
+          ],
+          [
+            0,
+            12,
+            -3,
+            1,
+            0
+          ],
+          [
+            0,
+            12,
+            -3,
+            -1,
+            0
+          ]
+        ],
+        "reports": [
+          [
+            0,
+            12,
+            -3,
+            1,
+            0
+          ],
+          [
+            0,
+            12,
+            -3,
+            1,
+            0
+          ],
+          [
+            0,
+            12,
+            -3,
+            -1,
+            0
+          ]
+        ],
+        "consumed": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pan_turns": {
+        "source": [
+          [
+            0,
+            2,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            2,
+            1,
+            0,
+            1
+          ]
+        ],
+        "reports": [
+          [
+            0,
+            2,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            2,
+            1,
+            0,
+            1
+          ]
+        ],
+        "consumed": [
+          1,
+          1,
+          1
+        ]
+      },
+      "minimum_signed": {
+        "source": [
+          [
+            3,
+            -32768,
+            32767,
+            -128,
+            127
+          ],
+          [
+            3,
+            5,
+            -7,
+            127,
+            -128
+          ]
+        ],
+        "reports": [
+          [
+            3,
+            -32767,
+            32767,
+            -127,
+            127
+          ],
+          [
+            3,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          [
+            3,
+            5,
+            -7,
+            127,
+            -127
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ],
+        "consumed": [
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "button_taps": {
+        "source": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            31,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "reports": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            31,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "consumed": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse": {
+        "source": [
+          [
+            0,
+            1000,
+            -1000,
+            0,
+            0
+          ],
+          [
+            0,
+            -1000,
+            1000,
+            0,
+            0
+          ]
+        ],
+        "reports": [
+          [
+            0,
+            1000,
+            -1000,
+            0,
+            0
+          ],
+          [
+            0,
+            -1000,
+            1000,
+            0,
+            0
+          ]
+        ],
+        "consumed": [
+          1,
+          1
+        ]
+      }
+    },
+    "chains": [
+      {
+        "hz": 1000,
+        "source_records": 128,
+        "receiver_vectors": 150,
+        "usb_reports": 169,
+        "net_xy_buttons_wheel_pan_exact": true
+      },
+      {
+        "hz": 2000,
+        "source_records": 128,
+        "receiver_vectors": 150,
+        "usb_reports": 169,
+        "net_xy_buttons_wheel_pan_exact": true
+      },
+      {
+        "hz": 4000,
+        "source_records": 128,
+        "receiver_vectors": 150,
+        "usb_reports": 169,
+        "net_xy_buttons_wheel_pan_exact": true
+      },
+      {
+        "hz": 8000,
+        "source_records": 128,
+        "receiver_vectors": 150,
+        "usb_reports": 169,
+        "net_xy_buttons_wheel_pan_exact": true
+      }
+    ],
+    "residual_note": "Original CH564 limits -32767/-127 require ordered residual reports for minimum signed inputs"
+  },
+  "recovery": [
+    {
+      "hz": 1000,
+      "imposed_completion_us": 80,
+      "policy": "fifo",
+      "input_period_us": 1000,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12093,
+      "first_no_backlog_us": null,
+      "retained_at_end": 6,
+      "produced": 47,
+      "delivered": 41,
+      "peak_source_depth": 7,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 593,
+      "max_completion_gap_after_first_us": 1000,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 1000,
+      "imposed_completion_us": 80,
+      "policy": "wake",
+      "input_period_us": 1000,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 6980,
+      "first_no_backlog_us": 6980,
+      "retained_at_end": 0,
+      "produced": 47,
+      "delivered": 47,
+      "peak_source_depth": 6,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 80,
+      "max_completion_gap_after_first_us": 1000,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 1000,
+      "imposed_completion_us": 125,
+      "policy": "fifo",
+      "input_period_us": 1000,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12138,
+      "first_no_backlog_us": null,
+      "retained_at_end": 6,
+      "produced": 47,
+      "delivered": 41,
+      "peak_source_depth": 7,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 638,
+      "max_completion_gap_after_first_us": 1000,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 1000,
+      "imposed_completion_us": 125,
+      "policy": "wake",
+      "input_period_us": 1000,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 7250,
+      "first_no_backlog_us": 7375,
+      "retained_at_end": 0,
+      "produced": 47,
+      "delivered": 47,
+      "peak_source_depth": 6,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 125,
+      "max_completion_gap_after_first_us": 1000,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 1000,
+      "imposed_completion_us": 1000,
+      "policy": "fifo",
+      "input_period_us": 1000,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 13013,
+      "first_no_backlog_us": null,
+      "retained_at_end": 7,
+      "produced": 47,
+      "delivered": 40,
+      "peak_source_depth": 7,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 1000,
+      "max_completion_gap_after_first_us": 1513,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 1000,
+      "imposed_completion_us": 1000,
+      "policy": "wake",
+      "input_period_us": 1000,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12500,
+      "first_no_backlog_us": null,
+      "retained_at_end": 6,
+      "produced": 47,
+      "delivered": 41,
+      "peak_source_depth": 6,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 1000,
+      "max_completion_gap_after_first_us": 1000,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 1000,
+      "imposed_completion_us": 1025,
+      "policy": "fifo",
+      "input_period_us": 1000,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 18038,
+      "first_no_backlog_us": null,
+      "retained_at_end": 26,
+      "produced": 47,
+      "delivered": 21,
+      "peak_source_depth": 26,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 1538,
+      "max_completion_gap_after_first_us": 2000,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 1000,
+      "imposed_completion_us": 1025,
+      "policy": "wake",
+      "input_period_us": 1000,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12650,
+      "first_no_backlog_us": null,
+      "retained_at_end": 7,
+      "produced": 47,
+      "delivered": 40,
+      "peak_source_depth": 7,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 1025,
+      "max_completion_gap_after_first_us": 1025,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 2000,
+      "imposed_completion_us": 80,
+      "policy": "fifo",
+      "input_period_us": 500,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12093,
+      "first_no_backlog_us": null,
+      "retained_at_end": 12,
+      "produced": 93,
+      "delivered": 81,
+      "peak_source_depth": 13,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 93,
+      "max_completion_gap_after_first_us": 500,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 2000,
+      "imposed_completion_us": 80,
+      "policy": "wake",
+      "input_period_us": 500,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 7460,
+      "first_no_backlog_us": 7700,
+      "retained_at_end": 0,
+      "produced": 93,
+      "delivered": 93,
+      "peak_source_depth": 12,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 80,
+      "max_completion_gap_after_first_us": 500,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 2000,
+      "imposed_completion_us": 125,
+      "policy": "fifo",
+      "input_period_us": 500,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12138,
+      "first_no_backlog_us": null,
+      "retained_at_end": 12,
+      "produced": 93,
+      "delivered": 81,
+      "peak_source_depth": 13,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 138,
+      "max_completion_gap_after_first_us": 500,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 2000,
+      "imposed_completion_us": 125,
+      "policy": "wake",
+      "input_period_us": 500,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 8000,
+      "first_no_backlog_us": 8500,
+      "retained_at_end": 0,
+      "produced": 93,
+      "delivered": 93,
+      "peak_source_depth": 12,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 125,
+      "max_completion_gap_after_first_us": 500,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 2000,
+      "imposed_completion_us": 500,
+      "policy": "fifo",
+      "input_period_us": 500,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12513,
+      "first_no_backlog_us": null,
+      "retained_at_end": 13,
+      "produced": 93,
+      "delivered": 80,
+      "peak_source_depth": 13,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 500,
+      "max_completion_gap_after_first_us": 513,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 2000,
+      "imposed_completion_us": 500,
+      "policy": "wake",
+      "input_period_us": 500,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12500,
+      "first_no_backlog_us": null,
+      "retained_at_end": 12,
+      "produced": 93,
+      "delivered": 81,
+      "peak_source_depth": 12,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 500,
+      "max_completion_gap_after_first_us": 500,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 2000,
+      "imposed_completion_us": 525,
+      "policy": "fifo",
+      "input_period_us": 500,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 18038,
+      "first_no_backlog_us": null,
+      "retained_at_end": 52,
+      "produced": 93,
+      "delivered": 41,
+      "peak_source_depth": 52,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 538,
+      "max_completion_gap_after_first_us": 1000,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 2000,
+      "imposed_completion_us": 525,
+      "policy": "wake",
+      "input_period_us": 500,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12800,
+      "first_no_backlog_us": null,
+      "retained_at_end": 16,
+      "produced": 93,
+      "delivered": 77,
+      "peak_source_depth": 16,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 525,
+      "max_completion_gap_after_first_us": 525,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 4000,
+      "imposed_completion_us": 80,
+      "policy": "fifo",
+      "input_period_us": 250,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12593,
+      "first_no_backlog_us": null,
+      "retained_at_end": 25,
+      "produced": 186,
+      "delivered": 161,
+      "peak_source_depth": 26,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 93,
+      "max_completion_gap_after_first_us": 250,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 4000,
+      "imposed_completion_us": 80,
+      "policy": "wake",
+      "input_period_us": 250,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 8500,
+      "first_no_backlog_us": 9460,
+      "retained_at_end": 0,
+      "produced": 186,
+      "delivered": 186,
+      "peak_source_depth": 25,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 80,
+      "max_completion_gap_after_first_us": 250,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 4000,
+      "imposed_completion_us": 125,
+      "policy": "fifo",
+      "input_period_us": 250,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12638,
+      "first_no_backlog_us": null,
+      "retained_at_end": 25,
+      "produced": 186,
+      "delivered": 161,
+      "peak_source_depth": 26,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 138,
+      "max_completion_gap_after_first_us": 250,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 4000,
+      "imposed_completion_us": 125,
+      "policy": "wake",
+      "input_period_us": 250,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 9625,
+      "first_no_backlog_us": 12750,
+      "retained_at_end": 0,
+      "produced": 186,
+      "delivered": 186,
+      "peak_source_depth": 25,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 125,
+      "max_completion_gap_after_first_us": 250,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 4000,
+      "imposed_completion_us": 250,
+      "policy": "fifo",
+      "input_period_us": 250,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12763,
+      "first_no_backlog_us": null,
+      "retained_at_end": 26,
+      "produced": 186,
+      "delivered": 160,
+      "peak_source_depth": 26,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 250,
+      "max_completion_gap_after_first_us": 263,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 4000,
+      "imposed_completion_us": 250,
+      "policy": "wake",
+      "input_period_us": 250,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12750,
+      "first_no_backlog_us": null,
+      "retained_at_end": 25,
+      "produced": 186,
+      "delivered": 161,
+      "peak_source_depth": 25,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 250,
+      "max_completion_gap_after_first_us": 250,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 4000,
+      "imposed_completion_us": 275,
+      "policy": "fifo",
+      "input_period_us": 250,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 18788,
+      "first_no_backlog_us": null,
+      "retained_at_end": 105,
+      "produced": 186,
+      "delivered": 81,
+      "peak_source_depth": 105,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 288,
+      "max_completion_gap_after_first_us": 500,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 4000,
+      "imposed_completion_us": 275,
+      "policy": "wake",
+      "input_period_us": 250,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 13375,
+      "first_no_backlog_us": null,
+      "retained_at_end": 40,
+      "produced": 186,
+      "delivered": 146,
+      "peak_source_depth": 40,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 275,
+      "max_completion_gap_after_first_us": 275,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 8000,
+      "imposed_completion_us": 80,
+      "policy": "fifo",
+      "input_period_us": 125,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 10580,
+      "first_no_backlog_us": 17860,
+      "retained_at_end": 0,
+      "produced": 372,
+      "delivered": 372,
+      "peak_source_depth": 51,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 80,
+      "max_completion_gap_after_first_us": 125,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 8000,
+      "imposed_completion_us": 80,
+      "policy": "wake",
+      "input_period_us": 125,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 10580,
+      "first_no_backlog_us": 17860,
+      "retained_at_end": 0,
+      "produced": 372,
+      "delivered": 372,
+      "peak_source_depth": 51,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 80,
+      "max_completion_gap_after_first_us": 125,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 8000,
+      "imposed_completion_us": 125,
+      "policy": "fifo",
+      "input_period_us": 125,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12875,
+      "first_no_backlog_us": null,
+      "retained_at_end": 51,
+      "produced": 372,
+      "delivered": 321,
+      "peak_source_depth": 51,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 125,
+      "max_completion_gap_after_first_us": 125,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 8000,
+      "imposed_completion_us": 125,
+      "policy": "wake",
+      "input_period_us": 125,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 12875,
+      "first_no_backlog_us": null,
+      "retained_at_end": 51,
+      "produced": 372,
+      "delivered": 321,
+      "peak_source_depth": 51,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 125,
+      "max_completion_gap_after_first_us": 125,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 8000,
+      "imposed_completion_us": 150,
+      "policy": "fifo",
+      "input_period_us": 125,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 14150,
+      "first_no_backlog_us": null,
+      "retained_at_end": 105,
+      "produced": 372,
+      "delivered": 267,
+      "peak_source_depth": 105,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 150,
+      "max_completion_gap_after_first_us": 150,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    },
+    {
+      "hz": 8000,
+      "imposed_completion_us": 150,
+      "policy": "wake",
+      "input_period_us": 125,
+      "block_until_us": 6500,
+      "first_delivery_us": 6500,
+      "last_old_delivery_us": 14150,
+      "first_no_backlog_us": null,
+      "retained_at_end": 105,
+      "produced": 372,
+      "delivered": 267,
+      "peak_source_depth": 105,
+      "observation_end_us": 46500,
+      "min_completion_gap_us": 150,
+      "max_completion_gap_after_first_us": 150,
+      "max_decoded_step": 10.0,
+      "pressure_state": 0,
+      "scope": "Synthetic RF completion budget and zero-cost foreground. Inputs are not derived from captured gaps. No RF/CPU/USB time measured."
+    }
+  ],
+  "limitations": [
+    "Successful completion timing is imposed, not generated by a radio model",
+    "Foreground, SPI and USB service costs are not measured",
+    "No finite queue can guarantee lossless delivery through an unbounded stall",
+    "Removing coalescing requires spare delivery capacity to eliminate accumulated age",
+    "Original pressure gates and connection-loss reset behavior remain unchanged"
+  ]
+}

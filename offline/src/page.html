@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@SCRIPT_HASH@@' 'sha256-@@DATA_HASH@@'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>V6S 离线固件升级 · 本地工具</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header class="bar"><div class="wrap top">
+  <img class="logo" alt="Scyrox" src="data:image/png;base64,@@BRAND@@">
+  <span class="separator"></span><span class="utility">本地固件工具</span>
+  <div class="right"><span class="offline"><i></i>离线运行</span><button id="guide" class="link">使用说明</button></div>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <div>
+      <p class="kicker">V6S &nbsp; / &nbsp; FIRMWARE</p>
+      <h1>离线固件升级</h1>
+      <p class="sub">连接接收器和有线鼠标，核对设备与固件后再写入。</p>
+    </div>
+    <div class="poster" aria-hidden="true"><span>V6S</span><img src="data:image/png;base64,@@MOUSE@@" alt=""></div>
+  </div>
+  <div id="unsupported" class="notice warn" hidden></div>
+  <div class="notice"><svg viewBox="0 0 24 24" class="icon"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/></svg><div><strong>设备兼容性</strong>　395A 通道支持本地烧录。出厂版 3554 仅可读取版本，不能直刷 V21.21。</div></div>
+  <div class="work">
+    <div class="left">
+      <section class="panel devices">
+        <div class="head"><h2><span>01</span>设备连接</h2><button id="reset" class="link" disabled>清除连接</button></div>
+        <p class="caption">先在无线状态读取接收器，再将鼠标插线读取。请关闭其他驱动。</p>
+        <div id="devices"></div>
+        <div class="migration-sim"><div class="head"><h3>3554 → 395A 双端迁移模拟</h3><button id="migrationSim" class="link">运行模拟</button></div><label class="caption migration-profile">模拟假设<select id="migrationProfile"><option value="allowlist">只加页面白名单</option><option value="session">再假设改造会话和 64B 管报文</option><option value="all">假设完整跨通道适配已实现</option></select></label><p id="migrationStatus" class="caption">使用当前设备记录与官方双端包，纯软件演练，不连接设备、不发送 HID 命令。</p><div id="migrationSteps" class="migration-steps" aria-live="polite"></div></div>
+      </section>
+      <section class="panel packages">
+        <div class="head"><h2><span>02</span>本地固件</h2><button class="link" id="restore">恢复内置包</button></div>
+        <p class="caption">内置官方 V21.21 配套包，也可逐个选择本地 .bin 文件。</p>
+        <div id="packages"></div>
+      </section>
+    </div>
+    <div class="rightcol">
+      <section class="panel action">
+        <div class="head"><h2><span>03</span>烧录计划</h2></div>
+        <div class="mode" role="group" aria-label="升级目标">
+          <button data-mode="both" aria-pressed="true">双 USB</button>
+          <button data-mode="mouse" aria-pressed="false">仅鼠标</button>
+          <button data-mode="receiver" aria-pressed="false">仅接收器</button>
+        </div>
+        <div id="modeNote" class="caption"></div>
+        <label class="experiment-toggle"><input id="forceRewrite" type="checkbox"> 维护模式，仅允许 395A V6S 有线鼠标同版本重写官方原版。FIFO 实验已暂停，帧同步固件尚未就绪。</label>
+        <div class="checks" id="checks"></div>
+        <div id="status" role="status" aria-live="polite">
+          <div class="head"><strong id="state">初始化</strong><span class="mono" id="percent">0%</span></div>
+          <progress id="progress" max="100" value="0" aria-label="整体进度"></progress>
+          <div id="reason">正在校验内置包…</div>
+        </div>
+        <button id="start" class="main" disabled>确认烧录计划 <span>→</span></button>
+      </section>
+      <section class="panel logs">
+        <div class="head"><h2>操作记录</h2><button id="save" class="link">导出日志</button></div>
+        <ol aria-label="操作记录" id="events"></ol>
+      </section>
+    </div>
+  </div>
+  <footer>V6S 专用 · 本地离线界面 <span>S-Center 2.5 原升级引擎 / v1.0.61 &nbsp; · &nbsp; WebHID</span></footer>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle">
+  <div class="head"><h2 id="dialogTitle"></h2><button id="close" aria-label="关闭对话框">×</button></div>
+  <div id="body"></div>
+  <div class="actions"><button id="cancel">关闭</button><button id="commit" class="danger" hidden>开始烧录</button></div>
+</dialog>
+<template id="deviceRow"><article class="row">
+ <div class="glyph"></div><div class="info"><div class="label"><strong></strong><span class="pill"></span></div>
+ <div class="meta"></div><div class="extra" hidden></div></div>
+ <div class="device-actions"><button class="boot-probe" type="button">只读探测引导</button><button class="connect">连接并读取</button></div>
+</article></template>
+<template id="packageRow"><article class="row file">
+ <div class="doc mono">BIN</div><div class="info"><div class="label"><strong></strong><span class="pill"></span></div>
+ <div class="meta filename"></div><button class="hash link"></button></div>
+ <button class="browse">选择文件</button><input type="file" accept=".bin" hidden>
+</article></template>
+<noscript>请启用 JavaScript 后重新打开。</noscript>
+<script type="application/json" id="bundle">@@PACKAGES@@</script>
+<script>@@SCRIPT@@</script>
+</body></html>

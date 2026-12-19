@@ -1,0 +1,424 @@
+{
+  "source_mouse_nordic_sha256": "26f150f4f90ea438f4d10b59300926ddaa838fe9cee7cdc9d01437df00e8f26a",
+  "scope": "Existing callback and synthetic RAM only. No physical sensor identity, frame rate, frame phase, or timing measurement.",
+  "input": "HID command handling is outside this test. The callback receives the already decoded boolean.",
+  "cases": [
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 125,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 250,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 500,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 1000,
+      "off_write_calls": [],
+      "on_write_calls": [],
+      "different": false
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 2000,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 4000,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    },
+    {
+      "sensor_id": "0x6e",
+      "rate_hz": 8000,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 125,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 250,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 500,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 1000,
+      "off_write_calls": [],
+      "on_write_calls": [],
+      "different": false
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 2000,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 4000,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    },
+    {
+      "sensor_id": "0x53",
+      "rate_hz": 8000,
+      "off_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          252
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "on_write_calls": [
+        [
+          127,
+          13
+        ],
+        [
+          72,
+          253
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "different": true
+    }
+  ],
+  "conclusions": {
+    "sensor_0x6e_1khz_callback_has_no_register_write": true,
+    "sensor_0x6e_other_rate_callbacks_select_0x0d_0x48_fc_or_fd": true,
+    "frame_period_actuator_certified": false,
+    "physical_sensor_3955_identity_observed": false,
+    "new_optional_frame_sync_enabled": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "Emulator-only callback. Does not contain original firmware or a loader.",
+  "compiler": "zig cc 0.14.1",
+  "flags": [
+    "-target",
+    "thumb-freestanding-eabi",
+    "-mcpu=cortex_m33",
+    "-Os",
+    "-ffreestanding",
+    "-fno-stack-protector",
+    "-fno-unwind-tables",
+    "-c"
+  ],
+  "source_sha256_lf": "04bf22f60e09678e3a85244d3f11a4db9e21cc9bf2b7858cd612cb8de71ff272",
+  "text_sha256": "6ff66a2d45ae8548032615ba70a6f929d939f57dca975dee13c216a602c3f184",
+  "thumb_hex": "10b5b3f57a7f044602d0b3f5fa7f1ad19a4218d29808904215d8e068884212d020680278012a0ed12269e160511c21610021017060688047a0688047a1690843a061012010bd606901306061002010bd"
+}

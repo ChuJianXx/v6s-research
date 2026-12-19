@@ -1,0 +1,121 @@
+{
+  "source_sha256": "e94827d66d33bd17b1d9c7e7c310bf9b3be55d670f80c2abd463f34895fc10e5",
+  "simulator": "Unicorn, isolated Thumb routines, synthetic RAM",
+  "chip": "V21.21 receiver Nordic only",
+  "queue_entries": 600,
+  "item_bytes": 7,
+  "split_sanity_cases": 80,
+  "split_scenarios": [
+    {
+      "before": 0,
+      "after": 4,
+      "request": [
+        9,
+        -5,
+        4
+      ],
+      "enqueued_xy": [
+        [
+          3,
+          -2
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "increments": [
+        4,
+        4
+      ]
+    },
+    {
+      "before": 599,
+      "after": 600,
+      "request": [
+        9,
+        -5,
+        4
+      ],
+      "enqueued_xy": [
+        [
+          3,
+          -2
+        ]
+      ],
+      "increments": [
+        4,
+        4
+      ]
+    },
+    {
+      "before": 600,
+      "after": 600,
+      "request": [
+        9,
+        -5,
+        4
+      ],
+      "enqueued_xy": [],
+      "increments": [
+        4,
+        4
+      ]
+    }
+  ],
+  "feedback_byte": {
+    "299": 0,
+    "300": 128,
+    "301": 128
+  },
+  "synthetic_a3_value_and_gate": [
+    [
+      30,
+      0
+    ],
+    [
+      31,
+      0
+    ],
+    [
+      249,
+      0
+    ],
+    [
+      250,
+      1
+    ],
+    [
+      249,
+      1
+    ],
+    [
+      31,
+      1
+    ],
+    [
+      30,
+      0
+    ]
+  ],
+  "gated_dequeue_branch_passes": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+  ],
+  "tick_flag_after_three_callbacks": 1,
+  "limitation": "No device measured. Synthetic depths do not establish field frequency."
+}

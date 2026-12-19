@@ -1,0 +1,41 @@
+{
+  "kind": "mouse",
+  "source_official": "v6s_ms_v21_21_merge.bin",
+  "source_sha256": "82c7018b0dafaed908dc9637bccdedee5e60888f0d78026172651684502ee828",
+  "candidate_sha256": "d5be3c2d984f81421583164689118040b1b462f067555a9613fd50d1a24c3438",
+  "nordic_source_sha256": "26f150f4f90ea438f4d10b59300926ddaa838fe9cee7cdc9d01437df00e8f26a",
+  "nordic_candidate_sha256": "2578341aab8a25de299e04440bdfa9bcb5f0bf0432000634bfdba70c719c5e0b",
+  "nordic_checksum": 11400338,
+  "nordic_size": 113964,
+  "edits": [
+    {
+      "address": "0x20d5e",
+      "part_offset": "0x1d5e",
+      "original": "40f35681",
+      "candidate": "00f056b9",
+      "reason": "Use the original low-depth initialization at every source depth"
+    },
+    {
+      "address": "0x21022",
+      "part_offset": "0x2022",
+      "original": "5bdd",
+      "candidate": "5be0",
+      "reason": "Always take the original one-record path, retaining six/ten-byte encoding"
+    },
+    {
+      "address": "0x202b0",
+      "part_offset": "0x12b0",
+      "original": "52d5",
+      "candidate": "0ad5",
+      "reason": "Successful completion with cleared pending flag reaches the existing rate-gated semaphore give"
+    },
+    {
+      "address": "0x202b8",
+      "part_offset": "0x12b8",
+      "original": "4ee0",
+      "candidate": "06e0",
+      "reason": "Successful completion after pending cleanup reaches the same semaphore give"
+    }
+  ],
+  "scope": "Experimental offline candidate only. Not approved for writing or use with 3554:F515/F517. CH564 slot unchanged. Requires compatibility, recovery and real-device validation."
+}

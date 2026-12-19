@@ -1,0 +1,662 @@
+{
+  "code": "38e8345e031b910d67018fce5702b4dc3bd3425963e54419f0eb3519a558b9d7",
+  "oracle": {
+    "cases": 1480,
+    "outcomes": {
+      "paired": 1181,
+      "stock": 299
+    },
+    "max_executed_candidate_instructions": {
+      "paired": 2452,
+      "stock": 1794
+    }
+  },
+  "limits": "A/B over 160 queued records. No interleaved new production. Slots count successful submissions, not elapsed time. Payload bytes exclude on-air overhead. Model only. Additional executable instructions are VM counts, not cycles. No CPU budget assumed.",
+  "results": [
+    {
+      "hz": 1000,
+      "case": "steady",
+      "basic": {
+        "first_group": 6,
+        "first_bytes": 7,
+        "submits": 59,
+        "payload_bytes": 641,
+        "max_decoded_axis": 10,
+        "usb_submits": 25
+      },
+      "twin": {
+        "first_group": 6,
+        "first_bytes": 7,
+        "submits": 59,
+        "payload_bytes": 641,
+        "max_decoded_axis": 10,
+        "usb_submits": 25
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 0,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 1000,
+      "case": "extreme",
+      "basic": {
+        "first_group": 6,
+        "first_bytes": 7,
+        "submits": 59,
+        "payload_bytes": 641,
+        "max_decoded_axis": 5400,
+        "usb_submits": 33
+      },
+      "twin": {
+        "first_group": 6,
+        "first_bytes": 7,
+        "submits": 59,
+        "payload_bytes": 641,
+        "max_decoded_axis": 5400,
+        "usb_submits": 33
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 0,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 1000,
+      "case": "full_scale",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 32768,
+        "usb_submits": 188
+      },
+      "twin": {
+        "first_group": 2,
+        "first_bytes": 10,
+        "submits": 81,
+        "payload_bytes": 898,
+        "max_decoded_axis": 32768,
+        "usb_submits": 188
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 159,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 1000,
+      "case": "single_turn",
+      "basic": {
+        "first_group": 4,
+        "first_bytes": 7,
+        "submits": 60,
+        "payload_bytes": 653,
+        "max_decoded_axis": 240,
+        "usb_submits": 26
+      },
+      "twin": {
+        "first_group": 6,
+        "first_bytes": 10,
+        "submits": 59,
+        "payload_bytes": 644,
+        "max_decoded_axis": 800,
+        "usb_submits": 25
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 116,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 1000,
+      "case": "zigzag",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 12,
+        "usb_submits": 28
+      },
+      "twin": {
+        "first_group": 2,
+        "first_bytes": 10,
+        "submits": 81,
+        "payload_bytes": 898,
+        "max_decoded_axis": 12,
+        "usb_submits": 28
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 159,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 1000,
+      "case": "wheel",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 1,
+        "usb_submits": 160
+      },
+      "twin": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 1,
+        "usb_submits": 160
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 0,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 1000,
+      "case": "mixed",
+      "basic": {
+        "first_group": 3,
+        "first_bytes": 7,
+        "submits": 75,
+        "payload_bytes": 758,
+        "max_decoded_axis": 8200,
+        "usb_submits": 87
+      },
+      "twin": {
+        "first_group": 6,
+        "first_bytes": 10,
+        "submits": 68,
+        "payload_bytes": 730,
+        "max_decoded_axis": 24600,
+        "usb_submits": 81
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 157,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 2000,
+      "case": "steady",
+      "basic": {
+        "first_group": 8,
+        "first_bytes": 7,
+        "submits": 57,
+        "payload_bytes": 632,
+        "max_decoded_axis": 13,
+        "usb_submits": 22
+      },
+      "twin": {
+        "first_group": 8,
+        "first_bytes": 7,
+        "submits": 57,
+        "payload_bytes": 632,
+        "max_decoded_axis": 13,
+        "usb_submits": 22
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 0,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 2000,
+      "case": "extreme",
+      "basic": {
+        "first_group": 7,
+        "first_bytes": 7,
+        "submits": 58,
+        "payload_bytes": 645,
+        "max_decoded_axis": 6300,
+        "usb_submits": 33
+      },
+      "twin": {
+        "first_group": 8,
+        "first_bytes": 10,
+        "submits": 57,
+        "payload_bytes": 656,
+        "max_decoded_axis": 18000,
+        "usb_submits": 29
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 132,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 2000,
+      "case": "full_scale",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 32768,
+        "usb_submits": 188
+      },
+      "twin": {
+        "first_group": 2,
+        "first_bytes": 10,
+        "submits": 81,
+        "payload_bytes": 898,
+        "max_decoded_axis": 32768,
+        "usb_submits": 188
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 159,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 2000,
+      "case": "single_turn",
+      "basic": {
+        "first_group": 4,
+        "first_bytes": 7,
+        "submits": 56,
+        "payload_bytes": 615,
+        "max_decoded_axis": 320,
+        "usb_submits": 22
+      },
+      "twin": {
+        "first_group": 8,
+        "first_bytes": 10,
+        "submits": 57,
+        "payload_bytes": 635,
+        "max_decoded_axis": 800,
+        "usb_submits": 21
+      },
+      "later_than_basic": 94,
+      "earlier_than_basic": 32,
+      "worst_relative_service_slots": 1
+    },
+    {
+      "hz": 2000,
+      "case": "zigzag",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 12,
+        "usb_submits": 28
+      },
+      "twin": {
+        "first_group": 2,
+        "first_bytes": 10,
+        "submits": 81,
+        "payload_bytes": 898,
+        "max_decoded_axis": 12,
+        "usb_submits": 28
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 159,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 2000,
+      "case": "wheel",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 1,
+        "usb_submits": 160
+      },
+      "twin": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 1,
+        "usb_submits": 160
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 0,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 2000,
+      "case": "mixed",
+      "basic": {
+        "first_group": 3,
+        "first_bytes": 7,
+        "submits": 75,
+        "payload_bytes": 758,
+        "max_decoded_axis": 8200,
+        "usb_submits": 87
+      },
+      "twin": {
+        "first_group": 6,
+        "first_bytes": 10,
+        "submits": 68,
+        "payload_bytes": 730,
+        "max_decoded_axis": 24600,
+        "usb_submits": 81
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 157,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 4000,
+      "case": "steady",
+      "basic": {
+        "first_group": 10,
+        "first_bytes": 7,
+        "submits": 53,
+        "payload_bytes": 589,
+        "max_decoded_axis": 16,
+        "usb_submits": 19
+      },
+      "twin": {
+        "first_group": 10,
+        "first_bytes": 7,
+        "submits": 53,
+        "payload_bytes": 589,
+        "max_decoded_axis": 16,
+        "usb_submits": 19
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 0,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 4000,
+      "case": "extreme",
+      "basic": {
+        "first_group": 7,
+        "first_bytes": 7,
+        "submits": 58,
+        "payload_bytes": 645,
+        "max_decoded_axis": 6300,
+        "usb_submits": 33
+      },
+      "twin": {
+        "first_group": 10,
+        "first_bytes": 10,
+        "submits": 53,
+        "payload_bytes": 610,
+        "max_decoded_axis": 22500,
+        "usb_submits": 28
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 148,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 4000,
+      "case": "full_scale",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 32768,
+        "usb_submits": 188
+      },
+      "twin": {
+        "first_group": 2,
+        "first_bytes": 10,
+        "submits": 81,
+        "payload_bytes": 898,
+        "max_decoded_axis": 32768,
+        "usb_submits": 188
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 159,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 4000,
+      "case": "single_turn",
+      "basic": {
+        "first_group": 4,
+        "first_bytes": 7,
+        "submits": 56,
+        "payload_bytes": 625,
+        "max_decoded_axis": 400,
+        "usb_submits": 21
+      },
+      "twin": {
+        "first_group": 10,
+        "first_bytes": 10,
+        "submits": 53,
+        "payload_bytes": 592,
+        "max_decoded_axis": 1200,
+        "usb_submits": 19
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 132,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 4000,
+      "case": "zigzag",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 12,
+        "usb_submits": 28
+      },
+      "twin": {
+        "first_group": 2,
+        "first_bytes": 10,
+        "submits": 81,
+        "payload_bytes": 898,
+        "max_decoded_axis": 12,
+        "usb_submits": 28
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 159,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 4000,
+      "case": "wheel",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 1,
+        "usb_submits": 160
+      },
+      "twin": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 111,
+        "payload_bytes": 960,
+        "max_decoded_axis": 1,
+        "usb_submits": 160
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 0,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 4000,
+      "case": "mixed",
+      "basic": {
+        "first_group": 3,
+        "first_bytes": 7,
+        "submits": 75,
+        "payload_bytes": 758,
+        "max_decoded_axis": 8200,
+        "usb_submits": 87
+      },
+      "twin": {
+        "first_group": 6,
+        "first_bytes": 10,
+        "submits": 68,
+        "payload_bytes": 730,
+        "max_decoded_axis": 24600,
+        "usb_submits": 81
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 157,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 8000,
+      "case": "steady",
+      "basic": {
+        "first_group": 16,
+        "first_bytes": 7,
+        "submits": 36,
+        "payload_bytes": 604,
+        "max_decoded_axis": 26,
+        "usb_submits": 17
+      },
+      "twin": {
+        "first_group": 16,
+        "first_bytes": 7,
+        "submits": 36,
+        "payload_bytes": 604,
+        "max_decoded_axis": 26,
+        "usb_submits": 17
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 0,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 8000,
+      "case": "extreme",
+      "basic": {
+        "first_group": 7,
+        "first_bytes": 7,
+        "submits": 42,
+        "payload_bytes": 645,
+        "max_decoded_axis": 6300,
+        "usb_submits": 33
+      },
+      "twin": {
+        "first_group": 14,
+        "first_bytes": 10,
+        "submits": 35,
+        "payload_bytes": 590,
+        "max_decoded_axis": 31500,
+        "usb_submits": 28
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 153,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 8000,
+      "case": "full_scale",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 94,
+        "payload_bytes": 960,
+        "max_decoded_axis": 32768,
+        "usb_submits": 188
+      },
+      "twin": {
+        "first_group": 2,
+        "first_bytes": 10,
+        "submits": 65,
+        "payload_bytes": 898,
+        "max_decoded_axis": 32768,
+        "usb_submits": 188
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 159,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 8000,
+      "case": "single_turn",
+      "basic": {
+        "first_group": 4,
+        "first_bytes": 7,
+        "submits": 37,
+        "payload_bytes": 587,
+        "max_decoded_axis": 640,
+        "usb_submits": 17
+      },
+      "twin": {
+        "first_group": 16,
+        "first_bytes": 10,
+        "submits": 36,
+        "payload_bytes": 607,
+        "max_decoded_axis": 2400,
+        "usb_submits": 16
+      },
+      "later_than_basic": 31,
+      "earlier_than_basic": 49,
+      "worst_relative_service_slots": 1
+    },
+    {
+      "hz": 8000,
+      "case": "zigzag",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 94,
+        "payload_bytes": 960,
+        "max_decoded_axis": 12,
+        "usb_submits": 28
+      },
+      "twin": {
+        "first_group": 2,
+        "first_bytes": 10,
+        "submits": 65,
+        "payload_bytes": 898,
+        "max_decoded_axis": 12,
+        "usb_submits": 28
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 159,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 8000,
+      "case": "wheel",
+      "basic": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 94,
+        "payload_bytes": 960,
+        "max_decoded_axis": 1,
+        "usb_submits": 160
+      },
+      "twin": {
+        "first_group": 1,
+        "first_bytes": 6,
+        "submits": 94,
+        "payload_bytes": 960,
+        "max_decoded_axis": 1,
+        "usb_submits": 160
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 0,
+      "worst_relative_service_slots": 0
+    },
+    {
+      "hz": 8000,
+      "case": "mixed",
+      "basic": {
+        "first_group": 3,
+        "first_bytes": 7,
+        "submits": 59,
+        "payload_bytes": 758,
+        "max_decoded_axis": 8200,
+        "usb_submits": 87
+      },
+      "twin": {
+        "first_group": 6,
+        "first_bytes": 10,
+        "submits": 52,
+        "payload_bytes": 730,
+        "max_decoded_axis": 24600,
+        "usb_submits": 81
+      },
+      "later_than_basic": 0,
+      "earlier_than_basic": 157,
+      "worst_relative_service_slots": 0
+    }
+  ]
+}
+

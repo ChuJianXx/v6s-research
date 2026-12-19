@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V6S Control Center · UI 设计预览</title>
+<style>
+:root{
+  --bg:#121215; --bg-elev:#17171a; --surface:#18181c; --surface-2:#1e1e24; --surface-3:#24242b;
+  --line:#2b2b32; --line-soft:rgba(255,255,255,.075); --text:#fafafc; --text-2:#b9b9c3; --muted:#7e7e8b;
+  --accent:#06bdfa; --accent-2:#65dcff; --accent-dim:rgba(6,189,250,.12); --accent-line:rgba(6,189,250,.42);
+  --ok:#42d997; --ok-dim:rgba(66,217,151,.11); --warn:#ffb84d; --warn-dim:rgba(255,184,77,.12); --bad:#ff6b7a; --bad-dim:rgba(255,107,122,.12);
+  --radius:18px; --radius-s:12px; --sidebar:224px; --right:328px;
+  --shadow:0 24px 60px rgba(0,0,0,.34);
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:Inter,"Segoe UI Variable","Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;background:
+  radial-gradient(1100px 620px at 28% -10%,rgba(6,189,250,.09),transparent 62%),
+  radial-gradient(900px 600px at 102% 102%,rgba(75,96,255,.07),transparent 60%),var(--bg);
+  color:var(--text);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow:hidden}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+::selection{background:rgba(6,189,250,.3)}
+::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:#32323c;border-radius:8px;border:2px solid transparent;background-clip:padding-box}
+::-webkit-scrollbar-track{background:transparent}
+
+.app{height:100vh;display:grid;grid-template-columns:var(--sidebar) minmax(0,1fr) var(--right);position:relative}
+/* Sidebar */
+.sidebar{background:rgba(19,19,23,.92);border-right:1px solid var(--line-soft);padding:24px 16px 18px;display:flex;flex-direction:column;min-height:0;z-index:3}
+.brand{display:flex;align-items:center;gap:12px;padding:2px 8px 24px}
+.brand-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#0d3442,#0b1e28);border:1px solid rgba(6,189,250,.36);display:grid;place-items:center;box-shadow:0 0 26px rgba(6,189,250,.12)}
+.brand-mark svg{width:23px;height:23px}
+.brand-name{font-size:17px;font-weight:760;letter-spacing:.06em}
+.brand-sub{font-size:9.5px;color:var(--muted);letter-spacing:.19em;font-weight:650;margin-top:1px}
+.nav-label{font-size:10px;color:#686875;letter-spacing:.16em;text-transform:uppercase;font-weight:700;padding:14px 12px 8px}
+.nav{display:flex;flex-direction:column;gap:5px}
+.nav-item{appearance:none;border:1px solid transparent;background:transparent;color:#a6a6b2;display:flex;align-items:center;gap:12px;width:100%;padding:11px 12px;border-radius:12px;text-align:left;font-weight:560;position:relative;transition:.18s ease}
+.nav-item svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;opacity:.9;flex:none}
+.nav-item:hover{color:var(--text);background:rgba(255,255,255,.035)}
+.nav-item.active{color:#dff8ff;background:linear-gradient(90deg,rgba(6,189,250,.14),rgba(6,189,250,.045));border-color:rgba(6,189,250,.18)}
+.nav-item.active::before{content:"";position:absolute;left:-17px;top:10px;bottom:10px;width:3px;border-radius:0 3px 3px 0;background:var(--accent);box-shadow:0 0 14px rgba(6,189,250,.55)}
+.nav-item.active svg{color:var(--accent);opacity:1}
+.nav-item .mini{margin-left:auto;font-size:9.5px;color:var(--accent);background:var(--accent-dim);border:1px solid rgba(6,189,250,.18);border-radius:20px;padding:1px 7px;letter-spacing:.04em}
+.sidebar-spacer{flex:1;min-height:18px}
+.side-card{border:1px solid var(--line-soft);background:linear-gradient(160deg,rgba(255,255,255,.035),rgba(255,255,255,.012));border-radius:15px;padding:13px 13px 12px;margin-bottom:12px}
+.side-card .tiny{font-size:10px;color:var(--muted);letter-spacing:.08em;margin-bottom:7px}
+.side-card .ver{display:flex;align-items:center;gap:8px;font-weight:650;font-size:12.5px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(66,217,151,.11)}
+.dot.pulse{animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(66,217,151,0)}}
+.side-card p{font-size:10.5px;color:var(--muted);margin:6px 0 0;line-height:1.55}
+.side-foot{font-size:10px;color:#5d5d69;padding:0 8px;display:flex;justify-content:space-between}
+
+/* Main */
+.main{min-width:0;overflow:auto;padding:0 34px 40px;scroll-behavior:smooth}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px;position:sticky;top:0;z-index:5;background:linear-gradient(to bottom,rgba(18,18,21,.96) 0%,rgba(18,18,21,.86) 72%,rgba(18,18,21,0) 100%);backdrop-filter:blur(10px)}
+.page-id{display:flex;flex-direction:column;gap:1px}
+.page-eyebrow{font-size:9.5px;color:var(--accent);letter-spacing:.17em;font-weight:750}
+.page-title{font-size:21px;font-weight:720;letter-spacing:.01em}
+.top-actions{display:flex;align-items:center;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-soft);border-radius:999px;padding:6px 11px;font-size:11px;color:var(--text-2);background:rgba(255,255,255,.025);white-space:nowrap}
+.chip svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:1.8}
+.chip.accent{color:#bfefff;border-color:rgba(6,189,250,.24);background:var(--accent-dim)}
+.chip.ok{color:#8ce9c1;border-color:rgba(66,217,151,.22);background:var(--ok-dim)}
+.chip.warn{color:#ffd391;border-color:rgba(255,184,77,.25);background:var(--warn-dim)}
+.preview-strip{display:flex;align-items:center;gap:9px;font-size:11px;color:#a9b3ba;border:1px solid rgba(255,184,77,.16);background:linear-gradient(90deg,rgba(255,184,77,.075),rgba(255,184,77,.018));padding:8px 13px;border-radius:11px;margin:2px 0 20px}
+.preview-strip b{color:#ffd391;font-weight:650}
+.preview-strip .sep{width:1px;height:11px;background:rgba(255,255,255,.12);margin:0 3px}
+
+.section{display:none;animation:fade .24s ease}
+.section.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.grid-2{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+
+.hero{position:relative;border:1px solid var(--line-soft);border-radius:22px;padding:24px 26px 22px;background:
+  radial-gradient(560px 230px at 94% -12%,rgba(6,189,250,.12),transparent 62%),
+  linear-gradient(145deg,#1b1b21 0%,#17171c 65%,#15151a 100%);overflow:hidden;box-shadow:var(--shadow)}
+.hero::after{content:"";position:absolute;right:-78px;top:-76px;width:310px;height:310px;border-radius:50%;border:1px solid rgba(6,189,250,.10);box-shadow:0 0 0 34px rgba(6,189,250,.022),0 0 0 70px rgba(6,189,250,.018);pointer-events:none}
+.hero-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;position:relative;z-index:1}
+.overline{font-size:10px;font-weight:700;letter-spacing:.15em;color:#7c92a0;text-transform:uppercase;margin-bottom:8px}
+.recipe-name-row{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.recipe-name{font-size:29px;letter-spacing:-.025em;line-height:1.12;font-weight:730;margin:0}
+.status-pill{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;padding:4px 9px;border-radius:999px;color:#8ce9c1;background:var(--ok-dim);border:1px solid rgba(66,217,151,.2);font-weight:620}
+.status-pill.amber{color:#ffd391;background:var(--warn-dim);border-color:rgba(255,184,77,.22)}
+.status-pill.red{color:#ffa6b0;background:var(--bad-dim);border-color:rgba(255,107,122,.22)}
+.status-pill.cyan{color:#bceeff;background:var(--accent-dim);border-color:rgba(6,189,250,.22)}
+.hero-sub{color:#9d9daa;margin:7px 0 0;font-size:12.5px}
+.ghost-btn,.primary-btn,.soft-btn{appearance:none;border-radius:11px;height:36px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:12px;font-weight:620;white-space:nowrap;transition:.16s ease}
+.ghost-btn{border:1px solid var(--line);background:rgba(255,255,255,.025);color:#c4c4ce}
+.ghost-btn:hover{border-color:#484853;background:rgba(255,255,255,.05);color:#fff}
+.ghost-btn svg,.primary-btn svg,.soft-btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ghost-btn:disabled,.primary-btn:disabled,.soft-btn:disabled{opacity:.42;cursor:default}
+.primary-btn{border:1px solid rgba(6,189,250,.48);background:linear-gradient(180deg,#23c8ff,#06b4ee);color:#03141c;box-shadow:0 8px 24px rgba(6,189,250,.18)}
+.primary-btn:hover:not(:disabled){filter:brightness(1.08);transform:translateY(-1px)}
+.soft-btn{border:1px solid rgba(6,189,250,.22);background:var(--accent-dim);color:#bceeff}
+.soft-btn:hover{border-color:rgba(6,189,250,.42);background:rgba(6,189,250,.17)}
+.metric-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px;position:relative;z-index:1}
+.metric{background:rgba(12,13,17,.55);border:1px solid rgba(255,255,255,.065);border-radius:14px;padding:13px 15px 12px;min-width:0}
+.metric .k{font-size:9.5px;color:#747987;text-transform:uppercase;letter-spacing:.12em;font-weight:680;display:flex;justify-content:space-between;align-items:center}
+.metric .k code{font-family:"Cascadia Mono","Consolas",monospace;color:#8f99a6;text-transform:none;letter-spacing:0;font-size:9px;background:rgba(255,255,255,.045);padding:1px 5px;border-radius:5px}
+.metric .v{font-size:29px;line-height:1.15;font-weight:720;letter-spacing:-.025em;margin-top:7px;font-variant-numeric:tabular-nums}
+.metric .v small{font-size:11px;color:#8f8f9b;font-weight:540;letter-spacing:0;margin-left:3px}
+.metric .h{font-size:10.5px;margin-top:4px;color:#858591}
+.metric.accent .v{color:#55d7ff}
+.range-visual{margin-top:17px;padding-top:15px;border-top:1px solid rgba(255,255,255,.065);display:flex;align-items:center;gap:12px;position:relative;z-index:1}
+.range-visual .caption{font-size:10px;color:#777b88;width:78px;flex:none;letter-spacing:.03em}
+.range-track{flex:1;height:6px;border-radius:6px;background:linear-gradient(90deg,#0689b7,#06bdfa 58%,#75deff);position:relative;box-shadow:0 0 14px rgba(6,189,250,.15)}
+.range-track::before,.range-track::after{content:"";position:absolute;top:50%;width:11px;height:11px;border-radius:50%;background:#d9f7ff;border:2px solid #129fce;transform:translateY(-50%);box-shadow:0 0 0 3px rgba(6,189,250,.13)}
+.range-track::before{left:-1px}.range-track::after{right:-1px}
+.range-text{font-size:10.5px;color:#989daa;min-width:150px;text-align:right;font-variant-numeric:tabular-nums}
+
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:25px 2px 13px}
+.section-head h3{margin:0;font-size:15px;font-weight:670;letter-spacing:.005em}
+.section-head p{margin:3px 0 0;font-size:11px;color:var(--muted)}
+.tabs{display:inline-flex;align-items:center;gap:3px;padding:3px;border-radius:11px;background:#19191e;border:1px solid var(--line-soft)}
+.tab{appearance:none;background:transparent;border:0;color:#838390;font-size:11px;font-weight:600;border-radius:8px;padding:6px 11px;transition:.15s}
+.tab:hover{color:#d7d7e0}
+.tab.active{color:#dff8ff;background:#232c34;box-shadow:inset 0 0 0 1px rgba(6,189,250,.16)}
+.preset-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.preset{appearance:none;position:relative;text-align:left;border:1px solid var(--line-soft);background:linear-gradient(150deg,rgba(29,29,35,.94),rgba(23,23,28,.94));border-radius:15px;padding:14px 15px 13px;color:var(--text);transition:.16s ease;min-width:0}
+.preset:hover{transform:translateY(-1px);border-color:#3a3d46;background:#1d1d24}
+.preset.preview{border-color:var(--accent-line);box-shadow:0 0 0 1px rgba(6,189,250,.08),inset 0 0 26px rgba(6,189,250,.035)}
+.preset.applied::after{content:"已应用";position:absolute;top:12px;right:12px;font-size:9px;color:#8ce9c1;background:var(--ok-dim);border:1px solid rgba(66,217,151,.18);padding:1px 6px;border-radius:99px}
+.preset-top{display:flex;align-items:center;gap:7px;padding-right:44px}
+.preset-name{font-weight:690;font-size:14px;letter-spacing:-.005em}
+.preset-kind{font-size:8.5px;letter-spacing:.08em;color:#8a96a2;border:1px solid rgba(255,255,255,.09);border-radius:5px;padding:1px 5px;text-transform:uppercase}
+.preset-kind.fixed{color:#89e6ff;border-color:rgba(6,189,250,.2);background:rgba(6,189,250,.075)}
+.preset-kind.dynamic{color:#c6b8ff;border-color:rgba(153,128,255,.23);background:rgba(153,128,255,.08)}
+.preset-value{font-size:22px;font-weight:710;letter-spacing:-.02em;margin-top:10px;font-variant-numeric:tabular-nums}
+.preset-value small{font-size:10.5px;color:#898e9a;font-weight:540;letter-spacing:0;margin-left:4px}
+.preset-regs{font-family:"Cascadia Mono","Consolas",monospace;color:#858d9b;font-size:10px;margin-top:5px;letter-spacing:.015em}
+.preview-bar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:12px;border:1px solid var(--line-soft);background:#17171c;border-radius:15px;padding:12px 14px 12px 16px}
+.preview-info{display:flex;align-items:center;gap:11px;min-width:0}
+.preview-icon{width:32px;height:32px;border-radius:10px;background:var(--accent-dim);color:#72ddff;display:grid;place-items:center;flex:none}
+.preview-icon svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+.preview-text{min-width:0}.preview-text b{display:block;font-size:12px;font-weight:640;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.preview-text span{display:block;font-size:10.5px;color:var(--muted);margin-top:1px}
+.preview-actions{display:flex;gap:8px;flex:none;align-items:center}
+.preview-actions .primary-btn{height:36px}
+
+/* Custom builder */
+.custom-box{border:1px solid var(--line-soft);background:linear-gradient(150deg,#1a1a20,#17171b);border-radius:16px;padding:18px 19px;margin-top:12px}
+.custom-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.custom-head h4{margin:0;font-size:13px}.custom-head p{margin:4px 0 0;color:var(--muted);font-size:11px}
+.form-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin-top:16px}
+.field label{display:flex;align-items:center;justify-content:space-between;font-size:10.5px;color:#a3a8b3;margin-bottom:5px}.field label code{font-family:"Cascadia Mono",Consolas,monospace;color:#758594;font-size:9.5px}
+.field input{width:100%;height:40px;border-radius:10px;border:1px solid #30303a;background:#121216;color:#f6f6fa;padding:0 12px;outline:none;font-family:"Cascadia Mono",Consolas,monospace;font-size:14px;font-weight:600}
+.field input:focus{border-color:rgba(6,189,250,.7);box-shadow:0 0 0 3px rgba(6,189,250,.1)}
+.switch-row{display:flex;align-items:center;gap:10px;margin-top:13px;color:#b8bdc8;font-size:11.5px}
+.switch{width:33px;height:19px;border-radius:20px;background:#2b2b34;border:0;position:relative;padding:0}.switch::after{content:"";position:absolute;top:3px;left:3px;width:13px;height:13px;border-radius:50%;background:#9595a3;transition:.18s}.switch.on{background:rgba(6,189,250,.28);box-shadow:inset 0 0 0 1px rgba(6,189,250,.26)}.switch.on::after{left:17px;background:var(--accent);box-shadow:0 0 10px rgba(6,189,250,.45)}
+.custom-result{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:16px;padding-top:15px;border-top:1px solid var(--line-soft)}
+.result-copy{font-size:11px;color:#9da4b0}.result-copy b{color:#f4f4f8;font-weight:650}.result-copy .err{color:#ff9aa7}.result-copy .nominal{color:#8bdfed}
+
+/* Right panel */
+.right-rail{padding:26px 22px 24px 8px;min-width:0;overflow:auto}
+.panel{border:1px solid var(--line-soft);background:linear-gradient(170deg,rgba(28,28,34,.91),rgba(22,22,27,.94));border-radius:19px;padding:18px 17px 16px;box-shadow:0 18px 50px rgba(0,0,0,.17)}
+.panel + .panel{margin-top:13px}
+.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.panel-head h3{margin:0;font-size:12px;color:#d9d9e2;font-weight:650;letter-spacing:.01em}
+.panel-head .live{font-size:9px;color:#6edeb2;letter-spacing:.13em;font-weight:700;display:flex;align-items:center;gap:6px}
+.conn{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line-soft)}
+.conn-icon{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(6,189,250,.085);border:1px solid rgba(6,189,250,.15);color:#62d9ff;flex:none}
+.conn-icon svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6}
+.conn-name{font-weight:670;font-size:13px}.conn-sub{font-size:10.5px;color:var(--muted);margin-top:2px}
+.conn .signal{margin-left:auto;display:flex;align-items:flex-end;gap:2px;height:15px}
+.signal i{display:block;width:3px;border-radius:2px;background:#36434b}.signal i:nth-child(1){height:4px}.signal i:nth-child(2){height:7px}.signal i:nth-child(3){height:10px}.signal i:nth-child(4){height:14px}.signal i:nth-child(3),.signal i:nth-child(4){background:var(--accent)}
+.status-list{display:flex;flex-direction:column;gap:0;margin-top:7px}
+.status-line{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.045);font-size:11px}
+.status-line:last-child{border-bottom:0;padding-bottom:2px}
+.status-line .l{color:#878c98}.status-line .r{color:#d8d9e1;font-weight:590;text-align:right}
+.status-line code{font-family:"Cascadia Mono",Consolas,monospace;font-size:10px;color:#d4f5ff;background:rgba(6,189,250,.08);border:1px solid rgba(6,189,250,.13);border-radius:5px;padding:1px 6px}
+.good{color:#72dfb3!important}.amber{color:#ffc66f!important}.red{color:#ff909d!important}
+.rail-recipe{text-align:center;padding:4px 0 2px}
+.rail-recipe .bigfps{font-size:36px;line-height:1.05;font-weight:740;letter-spacing:-.045em;font-variant-numeric:tabular-nums;color:#f5fcff}
+.rail-recipe .bigfps small{font-size:11px;font-weight:560;color:#7d8a96;letter-spacing:.02em;margin-left:4px}
+.rail-recipe .sub{font-size:10.5px;color:#818692;margin-top:5px}
+.reg-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}
+.reg-cell{border:1px solid rgba(255,255,255,.06);background:#141419;border-radius:10px;padding:8px 4px 7px;text-align:center}
+.reg-cell .rk{font-family:"Cascadia Mono",Consolas,monospace;color:#73808d;font-size:8.5px;letter-spacing:.03em}.reg-cell .rv{font-family:"Cascadia Mono",Consolas,monospace;color:#d9f8ff;font-size:16px;font-weight:650;line-height:1.35}
+.rail-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:15px}
+.rail-actions button{height:34px;font-size:11px;padding:0 9px}
+.footnote{font-size:9.8px;color:#666d79;line-height:1.55;margin-top:12px;padding-top:11px;border-top:1px solid var(--line-soft)}
+.footnote b{color:#929dab;font-weight:590}
+.mini-tip{display:flex;gap:9px;align-items:flex-start;border:1px solid rgba(6,189,250,.12);background:rgba(6,189,250,.045);border-radius:12px;padding:11px 12px;color:#8ea7b5;font-size:10.5px;line-height:1.6;margin-top:13px}
+.mini-tip svg{width:15px;height:15px;flex:none;color:#55d7ff;margin-top:1px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* Generic content pages */
+.content-card{border:1px solid var(--line-soft);border-radius:19px;background:linear-gradient(150deg,#1b1b21,#17171b);padding:22px 24px;box-shadow:var(--shadow)}
+.content-card + .content-card{margin-top:14px}
+.content-card h2{font-size:19px;margin:0 0 6px;letter-spacing:-.01em}.content-card p.lead{color:#9a9aa8;font-size:12.5px;margin:0;max-width:670px}
+.big-actions{display:flex;gap:9px;margin-top:18px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.stat{border:1px solid var(--line-soft);border-radius:14px;background:#15151a;padding:14px 15px}.stat .k{font-size:10px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}.stat .v{font-size:19px;font-weight:690;margin-top:5px}.stat .h{font-size:10.5px;color:#7d8490;margin-top:3px}
+.table{width:100%;border-collapse:collapse;margin-top:16px;font-size:11.5px}.table th{text-align:left;color:#757d8a;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:650;padding:0 11px 9px;border-bottom:1px solid var(--line-soft)}.table td{padding:11px 11px;border-bottom:1px solid rgba(255,255,255,.045);color:#c3c7d0}.table tr:last-child td{border-bottom:0}.mono{font-family:"Cascadia Mono",Consolas,monospace;color:#d7f5ff;font-size:11px}.table .role{color:#838c98;font-size:10.5px}.status-dot{display:inline-flex;align-items:center;gap:5px}.status-dot::before{content:"";width:6px;height:6px;border-radius:50%;background:#555b67}.status-dot.ok::before{background:var(--ok);box-shadow:0 0 8px rgba(66,217,151,.4)}
+.rawbox{margin-top:15px;border:1px solid rgba(6,189,250,.13);background:#111116;border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;gap:12px;align-items:center}.rawbox code{font-family:"Cascadia Mono",Consolas,monospace;color:#9dc6d5;font-size:10.5px;overflow-wrap:anywhere}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.kv .item{border:1px solid var(--line-soft);border-radius:12px;padding:12px 13px;background:#15151a}.kv .item .k{font-size:9.5px;color:#727b88;letter-spacing:.08em;text-transform:uppercase}.kv .item .v{font-size:13px;font-weight:620;margin-top:4px}
+.pill-line{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.pill{font-size:10px;border:1px solid var(--line-soft);border-radius:99px;padding:4px 9px;color:#9ca5b1}.pill.on{color:#9be8c7;border-color:rgba(66,217,151,.22);background:var(--ok-dim)}.pill.off{color:#767d89}.pill.design{color:#ffd391;border-color:rgba(255,184,77,.22);background:var(--warn-dim)}
+.saved-list{display:grid;gap:9px;margin-top:15px}.saved{display:flex;align-items:center;gap:12px;border:1px solid var(--line-soft);border-radius:13px;padding:12px 13px;background:#15151a}.saved-ico{width:32px;height:32px;border-radius:9px;background:rgba(255,255,255,.04);display:grid;place-items:center;color:#7d8d9b}.saved-ico svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.7}.saved b{font-size:11.5px;font-weight:600}.saved span{display:block;font-size:10px;color:#79808d;margin-top:2px}.saved .right{margin-left:auto;color:#73808d;font-size:10px}
+
+/* Modal + toast */
+.modal-backdrop{position:fixed;inset:0;background:rgba(4,6,10,.7);backdrop-filter:blur(8px);z-index:30;display:none;align-items:center;justify-content:center;padding:24px}.modal-backdrop.open{display:flex}
+.modal{width:min(470px,100%);border:1px solid #343640;background:linear-gradient(155deg,#202027,#18181d);border-radius:20px;padding:23px 23px 19px;box-shadow:0 32px 90px rgba(0,0,0,.55);animation:fade .18s ease}
+.modal h3{margin:0;font-size:17px;font-weight:690}.modal p{color:#9c9ca9;font-size:12px;line-height:1.65;margin:8px 0 0}
+.modal-recipe{margin:17px 0 0;border:1px solid var(--line-soft);background:#131317;border-radius:13px;padding:13px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px}.modal-recipe b{font-size:14px}.modal-recipe code{font-family:"Cascadia Mono",Consolas,monospace;font-size:11px;color:#a5eaff}.modal-note{display:flex;gap:8px;align-items:flex-start;font-size:11px;color:#a7a9b5;background:rgba(255,184,77,.07);border:1px solid rgba(255,184,77,.15);border-radius:10px;padding:9px 11px;margin-top:13px}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:19px}
+.toast{position:fixed;right:28px;bottom:26px;z-index:40;background:#202028;border:1px solid #383b46;color:#e6e6ee;padding:11px 15px;border-radius:12px;font-size:12px;box-shadow:0 16px 45px rgba(0,0,0,.35);opacity:0;transform:translateY(8px);pointer-events:none;transition:.2s}.toast.show{opacity:1;transform:none}.toast b{color:#79e2ff;font-weight:640}
+@media(max-width:1250px){:root{--sidebar:196px;--right:286px}.main{padding-left:25px;padding-right:24px}.preset-grid{gap:9px}.hero{padding:22px}.metric .v{font-size:26px}}
+@media(max-width:1000px){:root{--right:0px;--sidebar:186px}.right-rail{display:none}.app{grid-template-columns:var(--sidebar) minmax(0,1fr)}}
+@media(max-width:720px){.app{display:block;overflow:auto}.sidebar{display:none}.main{padding:0 16px 28px}.preset-grid{grid-template-columns:1fr 1fr}.metric-row{grid-template-columns:1fr}.topbar{position:relative}.dataset .stats{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.6 20.1 7v10L12 21.4 3.9 17V7L12 2.6Z" stroke="#55d7ff" stroke-width="1.45"/><path d="m7.3 9 4.7 8 4.7-8-4.7 2.7L7.3 9Z" fill="#55d7ff" fill-opacity=".9"/></svg></div>
+      <div><div class="brand-name">V6S</div><div class="brand-sub">CONTROL CENTER</div></div>
+    </div>
+    <div class="nav-label">工作台</div>
+    <nav class="nav" id="nav">
+      <button class="nav-item" data-page="overview"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg><span>概览</span></button>
+      <button class="nav-item active" data-page="timing"><svg viewBox="0 0 24 24"><path d="M3 12h4l2.2-6.3L13 18l2.4-6H21"/><circle cx="12" cy="12" r="9.1" opacity=".35"/></svg><span>帧时序</span><span class="mini">LAB</span></button>
+      <button class="nav-item" data-page="sensor"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 2.8v2M15 2.8v2M9 19.2v2M15 19.2v2M2.8 9h2M2.8 15h2M19.2 9h2M19.2 15h2"/><circle cx="12" cy="12" r="2.1"/></svg><span>传感器快照</span></button>
+      <button class="nav-item" data-page="profiles"><svg viewBox="0 0 24 24"><path d="M4 6.5h10M4 12h16M4 17.5h7"/><circle cx="17" cy="6.5" r="2"/><circle cx="8" cy="17.5" r="2"/></svg><span>本地预设</span></button>
+    </nav>
+    <div class="nav-label">设备与支持</div>
+    <nav class="nav">
+      <button class="nav-item" data-page="device"><svg viewBox="0 0 24 24"><path d="M12 3.3c3.6 0 6.2 2.8 6.2 6.4v4.6c0 3.6-2.6 6.4-6.2 6.4s-6.2-2.8-6.2-6.4V9.7c0-3.6 2.6-6.4 6.2-6.4Z"/><path d="M12 3.6v8.2M7.5 9.8h3.1M9.1 8.3v3"/></svg><span>固件与恢复</span></button>
+    </nav>
+    <div class="sidebar-spacer"></div>
+    <div class="side-card">
+      <div class="tiny">LAB FIRMWARE</div>
+      <div class="ver"><span class="dot pulse"></span><span>v21.21 · 扩展层模拟</span></div>
+      <p>官方基线保持不变。仅鼠标端实验功能，接收器维持官方 v21.21。</p>
+    </div>
+    <div class="side-foot"><span>DESIGN PREVIEW</span><span>0.1</span></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="page-id"><span class="page-eyebrow" id="eyebrow">PERFORMANCE / OPEN-LOOP TIMING</span><span class="page-title" id="pageTitle">帧时序</span></div>
+      <div class="top-actions">
+        <span class="chip accent"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>名义系数 1.25 µs</span>
+        <span class="chip warn" title="设计演示">预览模式</span>
+      </div>
+    </header>
+    <div class="preview-strip"><b>离线设计预览</b><span class="sep"></span>下面显示的是模拟状态，不连接真实设备，不产生固件或传感器写入。<span style="margin-left:auto;color:#747b86;font-size:10px">V6S CONTROL CENTER · UI / 01</span></div>
+
+    <!-- OVERVIEW -->
+    <section class="section" data-section="overview">
+      <div class="content-card">
+        <div class="overline">SUPER-LITE FOR V6S</div>
+        <h2>把复杂的时序放进清晰的控制面板。</h2>
+        <p class="lead">参考 LanZu Aurora 的深色石墨底、亮青强调色、左导航与右侧常驻状态区的组织方式；为 V6S 重建自己的品牌与信息层级。首版只开放高可行性的开环帧率配方和手动寄存器快照。</p>
+        <div class="big-actions"><button class="primary-btn" data-goto="timing">打开帧时序工作台 <svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button><button class="ghost-btn" data-goto="sensor">查看传感器快照</button></div>
+        <div class="stats">
+          <div class="stat"><div class="k">功能 M1</div><div class="v">37 组扩展配方</div><div class="h">固定帧率 + 动态范围，均基于 U / slow / fast</div></div>
+          <div class="stat"><div class="k">功能 M2</div><div class="v">8 寄存器快照</div><div class="h">手动触发 · 原生 worker · 整包校验</div></div>
+          <div class="stat"><div class="k">基线</div><div class="v">官方 v21.21</div><div class="h">鼠标端实验补丁，接收器保持原厂</div></div>
+        </div>
+      </div>
+      <div class="content-card"><h3 style="margin:0 0 12px;font-size:14px">首版范围与门禁</h3><div class="pill-line"><span class="pill on">M1 帧率配方 · 高可行</span><span class="pill on">M2 寄存器快照 · 中高可行</span><span class="pill on">本地预设 · 宿主侧</span><span class="pill off">设备端持久化 · 未纳入</span><span class="pill off">无线 LOCK · 未纳入</span><span class="pill off">ABS / direct · 未纳入</span><span class="pill off">传感器帧同步 · 独立课题</span></div><p style="font-size:11px;color:#7d8490;line-height:1.75;margin:14px 0 0">配方是开环设定帧周期，不保证实际物理 FPS、功耗或端到端延迟收益；界面始终区分“名义值 / 实测估算 / SPI 读回已验证”。任何真机步骤仍以恢复路径与外部测量为前提。</p></div>
+    </section>
+
+    <!-- TIMING -->
+    <section class="section active" data-section="timing">
+      <div class="hero">
+        <div class="hero-head">
+          <div><div class="overline">ACTIVE SENSOR RECIPE</div><div class="recipe-name-row"><h2 class="recipe-name" id="heroName">16k</h2><span class="status-pill" id="heroStatus"><span class="dot" style="width:5px;height:5px;box-shadow:none;background:#8ce9c1"></span>已应用 · 读回一致</span><span class="status-pill cyan" id="heroKind">固定帧率</span></div><p class="hero-sub" id="heroSub">传感器每帧 62.5 µs · 慢速倍率与快速倍率相等</p></div>
+          <button class="ghost-btn" id="restoreBtn"><svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2.3 6.2M4 5.5V11h5.4"/></svg>恢复官方配方</button>
+        </div>
+        <div class="metric-row">
+          <div class="metric accent"><div class="k"><span>周期单位</span><code>07:42 · U</code></div><div class="v" id="mU">0x19<small>25</small></div><div class="h">设定帧周期的基准刻度</div></div>
+          <div class="metric"><div class="k"><span>慢速倍率</span><code>06:53 · slow</code></div><div class="v" id="mSlow">0x02<small>2</small></div><div class="h">动态范围的下限频率端</div></div>
+          <div class="metric"><div class="k"><span>快速倍率</span><code>06:62 · fast</code></div><div class="v" id="mFast">0x02<small>2</small></div><div class="h">固定帧率时 slow == fast</div></div>
+        </div>
+        <div class="range-visual"><span class="caption">名义帧周期</span><div class="range-track" id="rangeBar"></div><span class="range-text" id="rangeText">62.50 µs · 16.00 kFPS</span></div>
+      </div>
+
+      <div class="section-head"><div><h3>帧率配方</h3><p>点选卡片只会预览；确认应用后由原生 sensor worker 写三寄存器并逐项读回。</p></div><div class="tabs" id="tabs"><button class="tab active" data-filter="featured">推荐</button><button class="tab" data-filter="fixed">固定帧率</button><button class="tab" data-filter="dynamic">动态范围</button><button class="tab" data-filter="custom">自定义</button></div></div>
+      <div id="presetGrid" class="preset-grid"></div>
+      <div id="customWrap" style="display:none">
+        <div class="custom-box">
+          <div class="custom-head"><div><h4>自定义 U / slow / fast</h4><p>三个字段均为 1–255 的整数；动态范围要求 slow ≥ fast。固定帧率时 slow 与 fast 同步。</p></div><span class="status-pill cyan">仅本次上电</span></div>
+          <div class="form-grid">
+            <div class="field"><label><span>周期单位 U</span><code>07:42</code></label><input id="inU" type="number" min="1" max="255" step="1" value="25"></div>
+            <div class="field"><label><span>慢速倍率 slow</span><code>06:53</code></label><input id="inSlow" type="number" min="1" max="255" step="1" value="2"></div>
+            <div class="field"><label><span>快速倍率 fast</span><code>06:62</code></label><input id="inFast" type="number" min="1" max="255" step="1" value="2"></div>
+          </div>
+          <div class="switch-row"><button class="switch on" id="fixedSwitch" aria-label="固定帧率"></button><span>固定帧率（slow = fast）</span></div>
+          <div class="custom-result"><div class="result-copy" id="customResult"></div><button class="soft-btn" id="customPreviewBtn">预览此配方</button></div>
+        </div>
+      </div>
+      <div class="preview-bar">
+        <div class="preview-info"><div class="preview-icon"><svg viewBox="0 0 24 24"><path d="M12 2.8 20 7v10l-8 4.2L4 17V7l8-4.2Z"/><path d="m8 12 2.7 2.7L16 9.4"/></svg></div><div class="preview-text"><b id="previewTitle">当前已应用：16k</b><span id="previewSub">选择其他配方后可在此确认应用。</span></div></div>
+        <div class="preview-actions"><span class="chip warn" id="tempChip" style="display:none">重启恢复官方配方</span><button class="primary-btn" id="applyBtn" disabled><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg><span id="applyLabel">已应用并验证</span></button></div>
+      </div>
+    </section>
+
+    <!-- SENSOR -->
+    <section class="section" data-section="sensor">
+      <div class="content-card">
+        <div class="overline">NATIVE SENSOR WORKER · READ ONLY SNAPSHOT</div>
+        <div style="display:flex;justify-content:space-between;gap:20px;align-items:flex-start"><div><h2>传感器快照</h2><p class="lead">一次点击，读取 8 个白名单寄存器。请求排队到原生 sensor worker；等待正在进行的 burst 结束后读取整包，带时间戳和成功/失败状态。不读取 motion burst，不进行连续轮询。</p></div><button class="primary-btn" id="snapBtn" style="flex:none;margin-top:3px"><svg viewBox="0 0 24 24"><path d="M3.5 12h4l2.2-6.3L13 18l2.4-6h5.1"/></svg><span>读取寄存器快照</span></button></div>
+        <div style="margin-top:17px"><span class="status-pill" id="snapStatus"><span style="width:5px;height:5px;border-radius:50%;background:currentColor"></span>尚未读取 · 点击右侧按钮开始</span></div>
+        <table class="table"><thead><tr><th style="width:150px">寄存器</th><th style="width:110px">读回值</th><th style="width:160px">语义</th><th>界面说明</th></tr></thead><tbody id="snapRows"><tr><td class="mono">—</td><td class="mono">—</td><td>—</td><td class="role">尚无快照。设计预览会生成模拟成功结果。</td></tr></tbody></table>
+        <div class="rawbox"><code id="rawHex">RAW  等待读取…</code><button class="ghost-btn" id="copyBtn" style="height:30px;flex:none">复制 JSON</button></div>
+        <div class="mini-tip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8v.2"/></svg><span>只有 8 项全部读取成功才发布数据；任何失败显示失败状态并清空结果，避免旧值或半包数据被误认为当前传感器状态。snapshot 的 bank 选择写属于原生总线事务。</span></div>
+      </div>
+      <div class="content-card"><h3 style="margin:0;font-size:13px">最近快照（仅本次页面会话）</h3><div class="saved-list" id="snapHistory"><div style="font-size:11px;color:#737b88;padding:8px 0">还没有记录。</div></div></div>
+    </section>
+
+    <!-- PROFILES -->
+    <section class="section" data-section="profiles">
+      <div class="content-card"><div class="overline">HOST-SIDE PRESET LIBRARY</div><h2>本地预设</h2><p class="lead">收藏保存在浏览器本地或导出为 JSON；属于主机侧功能，仅保存在浏览器本地，鼠标配置区保持原样。首版不在设备端持久化高级配方。</p><div class="saved-list"><div class="saved"><div class="saved-ico"><svg viewBox="0 0 24 24"><path d="M12 3 20 7v10l-8 4.2L4 17V7l8-4.2Z"/></svg></div><div><b>16k · 标准低延迟</b><span>U 25 / slow 2 / fast 2 · 固定 62.5 µs</span></div><span class="right">模拟收藏</span></div><div class="saved"><div class="saved-ico"><svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></div><div><b>8–16k · 动态范围</b><span>U 25 / slow 4 / fast 2 · 8000–16000 FPS</span></div><span class="right">模拟收藏</span></div></div><div class="big-actions"><button class="ghost-btn" id="exportBtn">导出预设 JSON（演示）</button><button class="ghost-btn" id="importBtn">导入预设（演示）</button></div></div>
+    </section>
+
+    <!-- DEVICE -->
+    <section class="section" data-section="device">
+      <div class="content-card"><div class="overline">DEVICE & RECOVERY</div><h2>固件与恢复</h2><p class="lead">控制中心不承担刷机，也不把官方升级器重包装。正式实现需要独立的型号/哈希核对、能力握手和可验证的恢复路径。</p><div class="kv"><div class="item"><div class="k">官方底包</div><div class="v">v21.21 · 鼠标 Nordic 段</div></div><div class="item"><div class="k">实验扩展</div><div class="v">M1 帧率配方 + M2 快照</div></div><div class="item"><div class="k">接收器</div><div class="v">官方 v21.21 · 原样</div></div><div class="item"><div class="k">恢复状态</div><div class="v" style="color:#ffd391">真机闭环尚未验证 · 门禁</div></div></div><p style="font-size:11px;color:#858e9b;line-height:1.8;margin:17px 0 0">正式版只有在固件回报 V6S-LAB 能力与版本匹配时才启用帧率和快照页；官方原版或不可识别设备仅显示“未安装扩展层”。出现待应用超时、读回不一致或断开重连时，界面先提示重新读取状态，不自动重复写入。</p></div>
+    </section>
+  </main>
+
+  <aside class="right-rail">
+    <div class="panel">
+      <div class="panel-head"><h3>设备状态</h3><span class="live"><span class="dot" style="width:5px;height:5px;box-shadow:none"></span>SIMULATED</span></div>
+      <div class="conn"><div class="conn-icon"><svg viewBox="0 0 24 24"><path d="M12 3.3c3.6 0 6.2 2.8 6.2 6.5v4.5c0 3.6-2.6 6.4-6.2 6.4s-6.2-2.8-6.2-6.4V9.8c0-3.7 2.6-6.5 6.2-6.5Z"/><path d="M12 3.6v8.1M7.7 9.8h2.8M9.1 8.4v2.8"/><path d="M9.4 15.4h5.2" opacity=".55"/></svg></div><div><div class="conn-name">V6S 395A</div><div class="conn-sub">000B · 无线连接</div></div><div class="signal"><i></i><i></i><i></i><i></i></div></div>
+      <div class="status-list"><div class="status-line"><span class="l">固件基线</span><span class="r">v21.21 <span style="color:#747b88;font-weight:450">+ LAB</span></span></div><div class="status-line"><span class="l">官方回报率</span><span class="r">2000 Hz <span style="color:#6d7582;font-weight:450">· 演示</span></span></div><div class="status-line"><span class="l">当前模式</span><span class="r">赛场模式 <span style="color:#6d7582;font-weight:450">· 演示</span></span></div><div class="status-line"><span class="l">电池</span><span class="r good">82%</span></div></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h3>当前已应用时序</h3><span class="status-pill" id="railStatus" style="font-size:9.5px;padding:3px 8px">已验证</span></div>
+      <div class="rail-recipe"><div class="bigfps" id="railFps">16.00<small>kFPS · 名义</small></div><div class="sub" id="railPeriod">周期 62.50 µs · 固定帧率</div></div>
+      <div class="reg-strip"><div class="reg-cell"><div class="rk">07:42 · U</div><div class="rv" id="railU">0x19</div></div><div class="reg-cell"><div class="rk">06:53 · slow</div><div class="rv" id="railSlow">0x02</div></div><div class="reg-cell"><div class="rk">06:62 · fast</div><div class="rv" id="railFast">0x02</div></div></div>
+      <div class="rail-actions"><button class="soft-btn" id="railSnap">读取快照</button><button class="ghost-btn" id="railRestore">恢复官方</button></div>
+      <div class="footnote"><b>生效范围：</b>本次上电周期。重启或掉电后恢复原厂配方；官方持久化配置保持原样。<br><b>数值口径：</b>名义按 1.25 µs/步计算，尚未代入 V6S 实测系数。</div>
+    </div>
+
+    <div class="mini-tip"><svg viewBox="0 0 24 24"><path d="M12 3 3.8 7.3v9.4L12 21l8.2-4.3V7.3L12 3Z"/><path d="m8.2 12 2.6 2.6 5-5.2"/></svg><span><b style="color:#a9d8e7;font-weight:600">这是开环帧率配方，不是帧同步。</b><br>真正把传感器帧锁到读节拍仍需要 V6S 自己的 MOTION / 等价相位观测源。</span></div>
+  </aside>
+</div>
+
+<div class="modal-backdrop" id="modal"><div class="modal"><h3 id="modalTitle">应用传感器时序配方</h3><p id="modalDesc">将通过扩展协议把请求交给鼠标固件；原生 worker 写三寄存器并逐项 SPI 读回，只有全部一致才标记为已验证。</p><div class="modal-recipe"><b id="modalName">16k</b><code id="modalRegs">U=25 · slow=2 · fast=2</code></div><div class="modal-note"><span>⏱</span><span>仅本次上电有效，重启恢复原厂配方。该操作属于实验室功能，设计预览不会发送任何数据。</span></div><div class="modal-actions"><button class="ghost-btn" id="modalCancel">取消</button><button class="primary-btn" id="modalConfirm">确认并应用（模拟）</button></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const PRESETS=[
+{id:0,name:'官方原厂',kind:'stock',u:20,slow:3,fast:2,stock:true,featured:true},
+{id:1,name:'20k',kind:'fixed',u:20,slow:2,fast:2,featured:true},
+{id:2,name:'19k',kind:'fixed',u:21,slow:2,fast:2},
+{id:3,name:'18k',kind:'fixed',u:22,slow:2,fast:2},
+{id:4,name:'17k',kind:'fixed',u:24,slow:2,fast:2},
+{id:5,name:'16k',kind:'fixed',u:25,slow:2,fast:2,featured:true},
+{id:6,name:'15k',kind:'fixed',u:27,slow:2,fast:2},
+{id:7,name:'14k',kind:'fixed',u:29,slow:2,fast:2},
+{id:8,name:'13k',kind:'fixed',u:31,slow:2,fast:2},
+{id:9,name:'12k',kind:'fixed',u:33,slow:2,fast:2},
+{id:10,name:'11k',kind:'fixed',u:36,slow:2,fast:2},
+{id:11,name:'10k',kind:'fixed',u:20,slow:4,fast:4,featured:true},
+{id:12,name:'9k',kind:'fixed',u:22,slow:4,fast:4},
+{id:13,name:'8k',kind:'fixed',u:20,slow:5,fast:5,featured:true},
+{id:14,name:'7k',kind:'fixed',u:38,slow:3,fast:3},
+{id:15,name:'6k',kind:'fixed',u:33,slow:4,fast:4},
+{id:16,name:'5k',kind:'fixed',u:20,slow:8,fast:8},
+{id:17,name:'4k',kind:'fixed',u:20,slow:10,fast:10},
+{id:18,name:'13–20k',kind:'dynamic',u:20,slow:3,fast:2,featured:true},
+{id:19,name:'10–20k',kind:'dynamic',u:20,slow:4,fast:2},
+{id:20,name:'8–20k',kind:'dynamic',u:20,slow:5,fast:2},
+{id:21,name:'6.7–20k',kind:'dynamic',u:20,slow:6,fast:2},
+{id:22,name:'5–20k',kind:'dynamic',u:20,slow:8,fast:2},
+{id:23,name:'8–16k',kind:'dynamic',u:25,slow:4,fast:2},
+{id:24,name:'8–13k',kind:'dynamic',u:20,slow:5,fast:3},
+{id:25,name:'8–12k',kind:'dynamic',u:33,slow:3,fast:2},
+{id:26,name:'9.2k',kind:'fixed',u:29,slow:3,fast:3},
+{id:27,name:'6.9k',kind:'fixed',u:29,slow:4,fast:4},
+{id:28,name:'5.5k',kind:'fixed',u:29,slow:5,fast:5},
+{id:29,name:'4.6k',kind:'fixed',u:29,slow:6,fast:6},
+{id:30,name:'9.2–13.8k',kind:'dynamic',u:29,slow:3,fast:2},
+{id:31,name:'6.9–13.8k',kind:'dynamic',u:29,slow:4,fast:2},
+{id:32,name:'5.5–13.8k',kind:'dynamic',u:29,slow:5,fast:2},
+{id:33,name:'4–8k',kind:'dynamic',u:20,slow:10,fast:5},
+{id:34,name:'13.3k',kind:'fixed',u:20,slow:3,fast:3},
+{id:35,name:'16k-cal',kind:'fixed',u:24,slow:2,fast:2,cal:true},
+{id:36,name:'16k-cal-fast',kind:'fixed',u:23,slow:2,fast:2,cal:true},
+{id:37,name:'13.3k-b',kind:'fixed',u:60,slow:1,fast:1}
+];
+const state={appliedId:5,previewId:5,filter:'featured',fixed:true,pending:false,stock:{u:20,slow:3,fast:2},custom:{u:25,slow:2,fast:2},snap:null,history:[]};
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const hex=n=>'0x'+Number(n).toString(16).toUpperCase().padStart(2,'0');
+const fmt=(n,d=2)=>Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+function metrics(p){
+  if(p.stock){return {fixed:false,nomLow:6666.67,nomHigh:20000,T:null,range:'约 6.67–20.00 kFPS',sub:'当前模式的官方原厂配方（预览用普通低 DPI 值示意）'}}
+  if(p.slow===p.fast){const T=p.u*p.fast*1.25;return {fixed:true,T,hz:1e6/T,nomLow:1e6/T,nomHigh:1e6/T,range:T.toFixed(2)+' µs · '+fmt(T?1e6/T/1000:0)+' kFPS',sub:'传感器每帧 '+T.toFixed(2)+' µs · 慢速倍率与快速倍率相等'}}
+  const lo=800000/(p.u*p.slow),hi=800000/(p.u*p.fast);return {fixed:false,nomLow:lo,nomHigh:hi,T:null,range:fmt(lo/1000)+'–'+fmt(hi/1000)+' kFPS',sub:'周期 '+fmt(1000/hi)+'–'+fmt(1000/lo)+' µs · 随动态帧率变化'}
+}
+function getPreview(){return state.previewId==='custom'?state.custom:PRESETS.find(p=>p.id===state.previewId)}
+function getApplied(){return state.appliedId==='custom'?state.custom:PRESETS.find(p=>p.id===state.appliedId)}
+function toast(msg){const t=$('#toast');t.innerHTML=msg;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),2400)}
+function pname(p){return p.name||'自定义配方'}
+function updateStatus(kind,text){
+  const hs=$('#heroStatus'),rs=$('#railStatus');
+  if(kind==='pending'){hs.className='status-pill amber';hs.innerHTML='<span style="width:5px;height:5px;border-radius:50%;background:currentColor"></span>等待原生 worker…';rs.className='status-pill amber';rs.textContent='应用中…';return}
+  hs.className='status-pill';hs.innerHTML='<span style="width:5px;height:5px;border-radius:50%;background:#8ce9c1"></span>'+(text||'已应用 · 读回一致');
+  rs.className='status-pill';rs.textContent=state.appliedId===0?'官方基线':'已验证';
+}
+function renderHero(){
+  const p=getApplied(),m=metrics(p);
+  $('#heroName').textContent=p.stock?'官方原厂配方':pname(p);
+  $('#heroKind').textContent=p.stock?'官方基线':(m.fixed?'固定帧率':'动态范围');
+  $('#heroSub').textContent=m.sub;
+  $('#mU').innerHTML=hex(p.u)+'<small>'+p.u+(p.stock?' · 示意':'')+'</small>';
+  $('#mSlow').innerHTML=hex(p.slow)+'<small>'+p.slow+'</small>';
+  $('#mFast').innerHTML=hex(p.fast)+'<small>'+p.fast+'</small>';
+  $('#rangeText').textContent=p.stock?'由当前模式决定 · 示意 '+m.range:m.range;
+  $('#rangeBar').style.background=m.fixed?'linear-gradient(90deg,#0689b7,#06bdfa 58%,#75deff)':'linear-gradient(90deg,#7561d6,#06bdfa 58%,#75deff)';
+  $('#railU').textContent=hex(p.u);$('#railSlow').textContent=hex(p.slow);$('#railFast').textContent=hex(p.fast);
+  if(p.stock){$('#railFps').innerHTML='STOCK<small>官方原样 · 示意</small>';$('#railPeriod').textContent='由当前官方模式脚本决定'}
+  else if(m.fixed){$('#railFps').innerHTML=(m.hz/1000).toFixed(2)+'<small>kFPS · 名义</small>';$('#railPeriod').textContent='周期 '+m.T.toFixed(2)+' µs · 固定帧率'}
+  else{$('#railFps').innerHTML=(m.nomLow/1000).toFixed(2)+'–'+(m.nomHigh/1000).toFixed(2)+'<small>kFPS · 名义</small>';$('#railPeriod').textContent='周期 '+fmt(1000/m.nomLow)+'–'+fmt(1000/m.nomHigh)+' µs · 动态范围'}
+  updateStatus('ok',p.stock?'已恢复官方配方 · 读回一致':undefined);
+}
+function renderCards(){
+  const grid=$('#presetGrid'),wrap=$('#customWrap');
+  if(state.filter==='custom'){grid.style.display='none';wrap.style.display='block';updateCustomResult();return}
+  grid.style.display='grid';wrap.style.display='none';
+  let list=PRESETS.filter(p=>state.filter==='featured'?p.featured:(state.filter==='fixed'?(p.kind==='fixed'&&!p.cal):p.kind==='dynamic'));
+  grid.innerHTML=list.map(p=>{
+    const m=metrics(p);let value='',regs='';
+    if(p.stock){value='官方基线<small>不覆盖当前脚本</small>';regs='原厂模式脚本 · 仅作参照'}
+    else if(m.fixed){value=fmt(m.hz/1000)+'<small>kFPS 名义 · '+fmt(m.T)+' µs</small>';regs='U '+p.u+' · slow '+p.slow+' · fast '+p.fast}
+    else{value=fmt(m.nomLow/1000)+'–'+fmt(m.nomHigh/1000)+'<small>kFPS 名义</small>';regs='U '+p.u+' · slow '+p.slow+' · fast '+p.fast}
+    return '<button class="preset '+(state.previewId===p.id?'preview ':'')+(state.appliedId===p.id?'applied':'')+'" data-id="'+p.id+'"><div class="preset-top"><span class="preset-name">'+pname(p)+'</span><span class="preset-kind '+(p.stock?'':p.kind)+'">'+(p.stock?'STOCK':(p.kind==='fixed'?'固定':'动态'))+'</span></div><div class="preset-value">'+value+'</div><div class="preset-regs">'+regs+'</div></button>';
+  }).join('');
+  $$('.preset',grid).forEach(btn=>btn.addEventListener('click',()=>{if(state.pending)return;state.previewId=Number(btn.dataset.id);renderCards();updatePreviewBar();}));
+}
+function sameRecipe(a,b){return a.stock===b.stock&&(a.stock||(a.u===b.u&&a.slow===b.slow&&a.fast===b.fast))}
+function updatePreviewBar(){
+  const p=getPreview(),a=getApplied(),m=metrics(p),same=state.previewId===state.appliedId&&(state.previewId!=='custom'||sameRecipe(p,a));
+  $('#tempChip').style.display=same?'none':'inline-flex';
+  if(state.pending){$('#previewTitle').textContent='正在应用：'+pname(p);$('#previewSub').textContent='已发送请求，等待原生 worker 写入并读回三个寄存器…';$('#applyBtn').disabled=true;$('#applyLabel').textContent='等待读回…';return}
+  if(same){$('#previewTitle').textContent='当前已应用：'+pname(p);$('#previewSub').textContent=p.stock?'官方模式脚本原样生效。':'三寄存器 SPI 读回一致 · 仅本次上电';$('#applyBtn').disabled=true;$('#applyLabel').textContent='已应用并验证';return}
+  $('#previewTitle').textContent='待应用预览：'+pname(p);$('#previewSub').textContent=p.stock?'恢复当前官方模式脚本设定的帧率配方。':'U='+p.u+' · slow='+p.slow+' · fast='+p.fast+' · '+(m.fixed?'固定 '+fmt(m.T)+' µs':fmt(m.nomLow/1000)+'–'+fmt(m.nomHigh/1000)+' kFPS');$('#applyBtn').disabled=false;$('#applyLabel').textContent='应用此配方';
+}
+function renderAll(){renderCards();renderHero();updatePreviewBar();updateCustomResult()}
+let modalAction='apply';
+function openModal(action){
+  if(state.pending)return;modalAction=action;
+  if(action==='restore'){$('#modalTitle').textContent='恢复官方原厂配方';$('#modalDesc').textContent='请求将丢弃当前临时配方，并让当前模式的原厂脚本重新生效。只有读回与官方脚本值一致后才显示成功。';$('#modalName').textContent='官方原厂配方';$('#modalRegs').textContent='由当前模式脚本决定';$('#modalConfirm').textContent='确认恢复（模拟）'}
+  else{const p=getPreview(),m=metrics(p);$('#modalTitle').textContent='应用传感器时序配方';$('#modalDesc').textContent='将通过扩展协议把请求交给鼠标固件；原生 worker 写三寄存器并逐项 SPI 读回，只有全部一致才标记为已验证。';$('#modalName').textContent=pname(p);$('#modalRegs').textContent=p.stock?'恢复官方脚本':'U='+p.u+' · slow='+p.slow+' · fast='+p.fast+' · '+(m.fixed?'固定':'动态');$('#modalConfirm').textContent='确认并应用（模拟）'}
+  $('#modal').classList.add('open');
+}
+function closeModal(){$('#modal').classList.remove('open')}
+function markSnapshotStale(){
+  if(!state.history.length)return;$('#snapStatus').className='status-pill amber';$('#snapStatus').innerHTML='<span style="width:5px;height:5px;border-radius:50%;background:currentColor"></span>时序已变更 · 上次快照已过期，请重新读取';
+}
+function commitModal(){
+  closeModal();const action=modalAction;state.pending=true;
+  if(action==='apply'){const target=getPreview();$('#previewTitle').textContent='正在应用：'+pname(target);$('#previewSub').textContent='已发送请求，等待原生 worker 写入并读回三个寄存器…';updateStatus('pending')}
+  else{updateStatus('pending');$('#railStatus').textContent='恢复中…'}
+  $('#applyBtn').disabled=true;$('#applyLabel').textContent='等待读回…';$('#restoreBtn').disabled=true;
+  setTimeout(()=>{
+    if(action==='restore'){state.appliedId=0;state.previewId=0;state.appliedCustom=null}
+    else if(state.previewId==='custom'){state.appliedCustom={...state.custom,name:'自定义配方',kind:'custom',stock:false};state.appliedId='custom'}
+    else{state.appliedId=state.previewId;state.appliedCustom=null}
+    state.pending=false;state.snap=null;$('#restoreBtn').disabled=false;renderAll();markSnapshotStale();
+    const a=getApplied();toast('<b>'+(action==='restore'?'官方配方已恢复':'配方已应用')+'</b> · SPI 读回一致（模拟）');
+  },900);
+}
+function validateRecipe(r){
+  if(![r.u,r.slow,r.fast].every(x=>Number.isInteger(x)&&x>=1&&x<=255))return '三个参数均须为 1–255 的整数';
+  if(r.slow<r.fast)return '动态范围要求 slow ≥ fast';
+  return '';
+}
+function updateCustomResult(){
+  const r=state.custom,err=validateRecipe(r),box=$('#customResult');let html='';
+  if(err){html='<span class="err">'+err+'</span>';$('#customPreviewBtn').disabled=true}
+  else{const m=metrics(r);html='固定时周期 <b>'+fmt(m.T)+' µs</b>，名义 <span class="nominal">'+fmt(m.hz/1000)+' kFPS</span>；等效寄存器三元组 <b>'+hex(r.u)+' / '+hex(r.slow)+' / '+hex(r.fast)+'</b>';$('#customPreviewBtn').disabled=false}
+  if(box)box.innerHTML=html;
+}
+function readCustom(){
+  const u=Number($('#inU').value),slow=Number($('#inSlow').value),fast=Number($('#inFast').value);
+  state.custom={u,slow,fast};updateCustomResult();
+}
+function syncFixed(source){
+  if(!state.fixed)return;
+  if(source==='slow')$('#inFast').value=$('#inSlow').value;
+  if(source==='fast')$('#inSlow').value=$('#inFast').value;
+  if(source==='switch'){$('#inFast').value=$('#inSlow').value}
+}
+function doSnapshot(){
+  if(state.pending){toast('时序请求处理中，稍后再读取快照');return}
+  const btn=$('#snapBtn');btn.disabled=true;$('#railSnap').disabled=true;
+  $('#snapStatus').className='status-pill amber';$('#snapStatus').innerHTML='<span style="width:5px;height:5px;border-radius:50%;background:currentColor"></span>请求排队 · 等待原生 sensor worker…';
+  const old=btn.querySelector('span');old.textContent='读取中…';
+  setTimeout(()=>{
+    const p=getApplied();const vals=[p.u,p.slow,p.fast,0x8F,0x70,0x41,0x00,0x83];
+    const rows=[
+      ['07:42','U 周期单位',vals[0],'帧周期配方 · 与当前应用一致'],
+      ['06:53','slow 慢速倍率',vals[1],'变速范围的下限一端'],
+      ['06:62','fast 快速倍率',vals[2],'固定配方要求 slow == fast'],
+      ['06:6D','上下文寄存器',vals[3],'保留当前模式预设值 · 语义未完全确认'],
+      ['06:6E','上下文寄存器',vals[4],'保留当前模式预设值 · 语义未完全确认'],
+      ['07:40','白名单快照项',vals[5],'仅显示原始值，不推断用途'],
+      ['07:43','白名单快照项',vals[6],'仅显示原始值，不推断用途'],
+      ['00:40','白名单快照项',vals[7],'仅显示原始值，不推断用途']
+    ];
+    const token=Math.floor(0x1000+Math.random()*0xfff),now=new Date();
+    state.snap={token,time:now.toLocaleTimeString('zh-CN',{hour12:false}),recipe:pname(p),vals,rows};
+    $('#snapRows').innerHTML=rows.map(r=>'<tr><td class="mono">'+r[0]+'</td><td class="mono" style="color:#a9edff;font-weight:650">0x'+r[2].toString(16).toUpperCase().padStart(2,'0')+'</td><td>'+r[1]+'</td><td class="role">'+r[3]+'</td></tr>').join('');
+    $('#rawHex').textContent='RAW  '+vals.map(v=>v.toString(16).toUpperCase().padStart(2,'0')).join(' ')+'  · token 0x'+token.toString(16).toUpperCase()+' · '+state.snap.time;
+    $('#snapStatus').className='status-pill';$('#snapStatus').innerHTML='<span style="width:5px;height:5px;border-radius:50%;background:#8ce9c1"></span>读取成功 · 8 项全部通过 · U/slow/fast 与当前应用一致';
+    state.history.unshift(state.snap);state.history=state.history.slice(0,5);
+    $('#snapHistory').innerHTML=state.history.map(h=>'<div class="saved"><div class="saved-ico"><svg viewBox="0 0 24 24"><path d="M5 12h4l2-6 2.2 12 2.3-6H19" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>'+h.time+' · '+h.recipe+'</b><span>token 0x'+h.token.toString(16).toUpperCase()+' · 8 项完整包</span></div><span class="right" style="color:#66d9b1">成功</span></div>').join('');
+    btn.disabled=false;$('#railSnap').disabled=false;old.textContent='再次读取快照';toast('<b>快照读取成功</b> · 8 个寄存器已整包发布（模拟）');
+  },700);
+}
+const pages={overview:['WORKBENCH / OVERVIEW','概览'],timing:['PERFORMANCE / OPEN-LOOP TIMING','帧时序'],sensor:['READ-ONLY INSTRUMENT','传感器快照'],profiles:['HOST-SIDE LIBRARY','本地预设'],device:['DEVICE & RECOVERY','固件与恢复']};
+function showPage(name){
+  if(!pages[name])return;
+  $$('.section').forEach(s=>s.classList.toggle('active',s.dataset.section===name));
+  $$('.nav-item[data-page]').forEach(n=>n.classList.toggle('active',n.dataset.page===name));
+  $('#pageTitle').textContent=pages[name][1];$('#eyebrow').textContent=pages[name][0];$('.main').scrollTop=0;
+}
+$$('.nav-item[data-page]').forEach(n=>n.addEventListener('click',()=>showPage(n.dataset.page)));
+$$('[data-goto]').forEach(n=>n.addEventListener('click',()=>showPage(n.dataset.goto)));
+$$('#tabs .tab').forEach(tab=>tab.addEventListener('click',()=>{if(state.pending)return;$$('#tabs .tab').forEach(t=>t.classList.toggle('active',t===tab));state.filter=tab.dataset.filter;renderCards();}));
+$('#inU').addEventListener('input',readCustom);
+$('#inSlow').addEventListener('input',()=>{syncFixed('slow');readCustom()});
+$('#inFast').addEventListener('input',()=>{syncFixed('fast');readCustom()});
+$('#fixedSwitch').addEventListener('click',()=>{state.fixed=!state.fixed;$('#fixedSwitch').classList.toggle('on',state.fixed);if(state.fixed)syncFixed('switch');readCustom()});
+$('#customPreviewBtn').addEventListener('click',()=>{const err=validateRecipe(state.custom);if(err)return;state.previewId='custom';renderCards();updatePreviewBar();toast('<b>自定义配方</b> 已进入待应用预览，尚未写入')});
+$('#applyBtn').addEventListener('click',()=>{if(!$('#applyBtn').disabled)openModal('apply')});
+$('#restoreBtn').addEventListener('click',()=>openModal('restore'));
+$('#railRestore').addEventListener('click',()=>openModal('restore'));
+$('#modalCancel').addEventListener('click',closeModal);
+$('#modalConfirm').addEventListener('click',commitModal);
+$('#modal').addEventListener('click',e=>{if(e.target===$('#modal'))closeModal()});
+$('#snapBtn').addEventListener('click',doSnapshot);
+$('#railSnap').addEventListener('click',()=>{showPage('sensor');doSnapshot()});
+$('#copyBtn').addEventListener('click',async()=>{if(!state.snap){toast('尚无快照可复制');return}const text=JSON.stringify(state.snap,null,2);try{await navigator.clipboard.writeText(text)}catch(e){}toast('<b>已复制</b> · 快照 JSON（模拟数据）')});
+$('#exportBtn').addEventListener('click',()=>toast('<b>设计预览</b> · 正式版将导出本地预设 JSON'));
+$('#importBtn').addEventListener('click',()=>toast('<b>设计预览</b> · 正式版将校验并导入预设 JSON'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+renderAll();
+updateStatus('ok');
+if(location.hash){showPage(location.hash.slice(1))}
+</script>
+</body>
+</html>

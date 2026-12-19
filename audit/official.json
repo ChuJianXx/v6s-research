@@ -1,0 +1,197 @@
+{
+  "manifest_sha256": "cdf5d378a5fe06945c75bf1b6934d11bd37e5c35a8f963a6e0c4ad795a8ecdc9",
+  "release": "925d2e95-b852-458b-9aec-c2d8538ab00b",
+  "published_at": "2026-12-01T18:57:18.547Z",
+  "packages": {
+    "mouse": {
+      "file": "v6s_ms_v21_21_merge.bin",
+      "bytes": 549280,
+      "sha256": "82c7018b0dafaed908dc9637bccdedee5e60888f0d78026172651684502ee828",
+      "project": "SCYROX-0x000B",
+      "magic": "MS-USB-UPGRADE",
+      "zero_gap": 410196,
+      "parts": [
+        {
+          "slot": 0,
+          "chip": "Nordic",
+          "version": 21,
+          "size": 113964,
+          "checksum": 11400490,
+          "offset": "0x80",
+          "end_exclusive": "0x1bdac",
+          "sha256": "26f150f4f90ea438f4d10b59300926ddaa838fe9cee7cdc9d01437df00e8f26a"
+        },
+        {
+          "slot": 1,
+          "chip": "CH564",
+          "version": 21,
+          "size": 24992,
+          "checksum": 2095921,
+          "offset": "0x80000",
+          "end_exclusive": "0x861a0",
+          "sha256": "52e9931889c6017914ce8fa6bee1c2a90d7482ef84864295ec252c6c1d0c3e2b"
+        }
+      ],
+      "nordic_sp": "0x2000ffc0",
+      "nordic_reset_vector": "0x2cdbd",
+      "usb_id": "395A:000B",
+      "label": "Scyrox V6S",
+      "bcdDevice": "0015"
+    },
+    "receiver": {
+      "file": "v6s_dongle_v21_21_merge.bin",
+      "bytes": 549280,
+      "sha256": "02627a236ba30d31aa1736f51321a6a432c2b817fe3c28013c1fdad339aa65cc",
+      "project": "SCYROX-0x000C",
+      "magic": "DO-USB-UPGRADE",
+      "zero_gap": 442764,
+      "parts": [
+        {
+          "slot": 0,
+          "chip": "Nordic",
+          "version": 21,
+          "size": 81396,
+          "checksum": 7741475,
+          "offset": "0x80",
+          "end_exclusive": "0x13e74",
+          "sha256": "e94827d66d33bd17b1d9c7e7c310bf9b3be55d670f80c2abd463f34895fc10e5"
+        },
+        {
+          "slot": 1,
+          "chip": "CH564",
+          "version": 21,
+          "size": 24992,
+          "checksum": 2097063,
+          "offset": "0x80000",
+          "end_exclusive": "0x861a0",
+          "sha256": "4b0f75eb1429d40b7cebf2694908597c44013bae67f17e7826b5abe931c21bcb"
+        }
+      ],
+      "nordic_sp": "0x20007178",
+      "nordic_reset_vector": "0x24575",
+      "usb_id": "395A:000C",
+      "label": "Scyrox Turbo 8K dongle",
+      "bcdDevice": "0015"
+    }
+  },
+  "ch564_differing_offsets_in_part": [
+    "0x6107",
+    "0x6108",
+    "0x6109",
+    "0x610a",
+    "0x610b",
+    "0x610c",
+    "0x610d",
+    "0x610e",
+    "0x610f",
+    "0x6110",
+    "0x6111",
+    "0x6112",
+    "0x6113",
+    "0x6114",
+    "0x6115",
+    "0x614a",
+    "0x618b"
+  ],
+  "official": {
+    "old_config": {
+      "url": "https://scyrox.net/cfg.json",
+      "status": 200,
+      "date": "Thu, 17 Dec 2026 16:34:10 GMT",
+      "sha256": "4b1c96ed8338f07e97509a041f2b336ac1e9652b017e7697824cd4be24c5d324",
+      "bytes": 15836,
+      "version": "3.1.0",
+      "vid": [
+        "0x3554"
+      ],
+      "mouse_pid": {
+        "wireless": [
+          "0xF5F4",
+          "0xF5F7",
+          "0xF517"
+        ],
+        "wired": [
+          "0xF5F6",
+          "0xF515"
+        ]
+      },
+      "offers": [
+        {
+          "device": "v2.22",
+          "link": "/download/V8 mouse Upgrade Tool.zip"
+        },
+        {
+          "device": "v2.24",
+          "link": "/download/V6 mouse Upgrade Tool.zip"
+        }
+      ]
+    },
+    "filters": {
+      "url": "https://gaming.scyrox.net/brand.json",
+      "status": 200,
+      "date": "Thu, 17 Dec 2026 16:34:07 GMT",
+      "sha256": "054481f7dc86504742b1823c7328a2c6c1cb0fc1664511bb1c96c51ace1ab3b6",
+      "bytes": 2201,
+      "by_model": {
+        "395A:000B": true,
+        "395A:000C": true,
+        "3554:F515": false,
+        "3554:F517": false
+      }
+    },
+    "mouse": {
+      "url": "https://gaming.scyrox.net/api/firmware/files/82c7018b0dafaed908dc9637bccdedee5e60888f0d78026172651684502ee828.bin",
+      "status": 200,
+      "date": "Thu, 17 Dec 2026 16:34:08 GMT",
+      "sha256": "82c7018b0dafaed908dc9637bccdedee5e60888f0d78026172651684502ee828",
+      "bytes": 549280,
+      "identical_to_local": true
+    },
+    "mouse_manifest": {
+      "url": "https://gaming.scyrox.net/api/firmware/latest?vid=14682&pid=11",
+      "status": 200,
+      "date": "Thu, 17 Dec 2026 16:34:09 GMT",
+      "sha256": "cdf5d378a5fe06945c75bf1b6934d11bd37e5c35a8f963a6e0c4ad795a8ecdc9",
+      "bytes": 1426,
+      "same_release_and_metadata": true
+    },
+    "mouse_legacy": {
+      "url": "https://gaming.scyrox.net/api/firmware/latest?vid=13652&pid=62741",
+      "status": 400,
+      "date": "Thu, 17 Dec 2026 16:34:10 GMT",
+      "sha256": "70a26bf657b1dfeaf6edf32a84cfe43528e95ca0ebbcd8c042912b09e5e48f8d",
+      "bytes": 54,
+      "response": {
+        "error": "该设备不属于已登记的SCYROX产品"
+      }
+    },
+    "receiver": {
+      "url": "https://gaming.scyrox.net/api/firmware/files/02627a236ba30d31aa1736f51321a6a432c2b817fe3c28013c1fdad339aa65cc.bin",
+      "status": 200,
+      "date": "Thu, 17 Dec 2026 16:34:10 GMT",
+      "sha256": "02627a236ba30d31aa1736f51321a6a432c2b817fe3c28013c1fdad339aa65cc",
+      "bytes": 549280,
+      "identical_to_local": true
+    },
+    "receiver_manifest": {
+      "url": "https://gaming.scyrox.net/api/firmware/latest?vid=14682&pid=12",
+      "status": 200,
+      "date": "Thu, 17 Dec 2026 16:34:13 GMT",
+      "sha256": "b105ac9d3f111ef95c0ce829308d45bd5502d0989901bf6d9458ce81ad3efb9f",
+      "bytes": 1426,
+      "same_release_and_metadata": true
+    },
+    "receiver_legacy": {
+      "url": "https://gaming.scyrox.net/api/firmware/latest?vid=13652&pid=62743",
+      "status": 400,
+      "date": "Thu, 17 Dec 2026 16:34:15 GMT",
+      "sha256": "70a26bf657b1dfeaf6edf32a84cfe43528e95ca0ebbcd8c042912b09e5e48f8d",
+      "bytes": 54,
+      "response": {
+        "error": "该设备不属于已登记的SCYROX产品"
+      }
+    }
+  },
+  "verified_at_utc": "2026-12-17T16:34:17.800357+00:00",
+  "scope": "File identity only. Does not establish hardware compatibility or safe rollback."
+}

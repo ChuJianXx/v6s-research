@@ -1,0 +1,6 @@
+# Optional dependencies for offline research scripts in this archive.
+# Verified in the original research environment with: unicorn 2.1.4, capstone 5.0.7.
+# Install: python -m pip install -r requirements-research.txt
+unicorn>=2.1.4
+capstone>=5.0.7
+pyelftools>=0.30

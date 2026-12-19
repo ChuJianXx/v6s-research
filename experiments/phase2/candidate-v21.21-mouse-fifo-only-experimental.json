@@ -1,0 +1,25 @@
+{
+  "kind": "mouse",
+  "variant": "fifo-only",
+  "source_sha256": "82c7018b0dafaed908dc9637bccdedee5e60888f0d78026172651684502ee828",
+  "candidate_sha256": "1c7f11e1eddd5c353b3388c3135b264a4372296cd58f230a81859b91369ef15a",
+  "nordic_sha256": "6c367f38f7de1d4a91547c489142aae02b44dfcbf64cbba121c54aaf8f8c05d2",
+  "nordic_checksum": 11400482,
+  "edits": [
+    {
+      "address": "0x20d5e",
+      "part_offset": "0x1d5e",
+      "original": "40f35681",
+      "candidate": "00f056b9",
+      "reason": "Use the original low-depth initialization at every source depth"
+    },
+    {
+      "address": "0x21022",
+      "part_offset": "0x2022",
+      "original": "5bdd",
+      "candidate": "5be0",
+      "reason": "Always take the original one-record path, retaining six/ten-byte encoding"
+    }
+  ],
+  "scope": "Offline experimental candidate. Only FIFO branch edits. Not authorized for 3554:F515/F517. Requires target compatibility, recovery and real-device validation."
+}
